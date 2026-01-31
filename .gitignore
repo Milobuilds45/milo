@@ -1,5 +1,6 @@
 # Secrets - never commit
 CREDENTIALS.md
+.credentials_internal
 
 # Test files
 memory/test.txt
