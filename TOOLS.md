@@ -19,9 +19,21 @@ Things like:
 
 ## Voice
 
-- **Service:** ElevenLabs
-- **Voice ID:** `iP95p4xoKVk53GoZ742B`
-- **Use for:** TTS responses when voice output is needed
+### Agent Voice Assignments
+| Agent | Voice | Provider | Speed | Voice ID |
+|-------|-------|----------|-------|----------|
+| **Milo** | Onyx | OpenAI TTS | 1.15x | onyx |
+| **Wendy** | Sage | OpenAI TTS | 1.15x | sage |
+| **Remy** | Ballard | OpenAI TTS | 1.15x | ballad |
+| **Bobby** | Eric | ElevenLabs | 1.0x | cjVigY5qzO86Huf0OWal |
+
+### Default (Edge TTS fallback)
+- **Voice:** `en-US-SteffanNeural` (Steffan)
+- **Use for:** Quick TTS when premium not needed
+
+### API Keys
+- OpenAI TTS: In CREDENTIALS.md
+- ElevenLabs: In CREDENTIALS.md
 
 ## Credentials
 
@@ -29,11 +41,28 @@ API keys and secrets are stored in `CREDENTIALS.md` (same directory). Keep that 
 
 ---
 
+## 🧠 Brain Architecture (Jan 31, 2026)
+
+| Function | Tool | Status |
+|----------|------|--------|
+| **Brain** | Claude Opus 4.5 | ✅ Default model |
+| **Coding** | Codex CLI | ✅ Ready |
+| **Web Search** | Gemini | ✅ Ready |
+| **Social Search** | Grok X Search | ✅ **WORKING** |
+
+## Grok X Search (Social/Twitter)
+
+```bash
+python scripts/grok_search.py "what's trending in AI"
+python scripts/grok_search.py "@elonmusk latest"
+python scripts/grok_search.py --web "news query"
+```
+- Real-time X/Twitter search
+- Use for: social sentiment, trending topics, account analysis
+- API key in CREDENTIALS.md
+
 ## Gemini Access
 
-I have access to Google Gemini via CLI for second opinions, multimodal work, and tasks where Gemini excels.
-
-**Usage:**
 ```bash
 gemini "prompt here"
 gemini --model gemini-2.0-flash "prompt"
@@ -46,7 +75,19 @@ gemini --model gemini-2.0-pro-exp "complex task"
 - Bulk/cheap processing (Flash is dirt cheap)
 - Tasks where Gemini has an edge
 
-**Note:** API key stored in CREDENTIALS.md. Rate limits apply on free tier.
+**Note:** API key stored in CREDENTIALS.md.
+
+## Agent API Access
+
+All agents now have scripts in their `scripts/` folder:
+
+| Agent | Grok (X Search) | Gemini (Web) | Voice |
+|-------|-----------------|--------------|-------|
+| Bobby | ✅ | ✅ | ✅ ElevenLabs Eric |
+| Wendy | ❌ | ❌ | ✅ OpenAI Sage |
+| Dax | ✅ | ✅ | ❌ |
+| Paula | ❌ | ✅ | ❌ |
+| Tony | ❌ | ✅ | ❌ |
 
 ---
 

@@ -119,6 +119,65 @@ This is non-negotiable. Wrong data = broken trust.
 
 ---
 
+## ⏰ CRON PATTERNS — MANDATORY (Learned 2026-01-31)
+
+**Bobby's 5pm BTC bet cron fired but did nothing.** Root cause: wrong pattern.
+
+### ❌ NEVER USE THIS PATTERN:
+```json
+{
+  "agentId": "bobby",
+  "sessionTarget": "main",
+  "payload": { "kind": "systemEvent", "text": "..." }
+}
+```
+This sends to an agent's main session as a systemEvent. If the session isn't active, it does nothing.
+
+### ✅ ALWAYS USE THIS PATTERN:
+```json
+{
+  "sessionTarget": "isolated",
+  "payload": {
+    "kind": "agentTurn",
+    "message": "Full instructions with persona, verification, etc.",
+    "deliver": true,
+    "channel": "telegram",
+    "to": "8276970791"
+  }
+}
+```
+- `isolated` → spawns a fresh session
+- `agentTurn` → actually runs the agent
+- `deliver: true` → sends result to Telegram
+- Target Derek's ID directly (group IDs change when upgraded to supergroup)
+
+**Full reference:** `memory/CRON-PATTERNS.md`
+
+---
+
+## ✅ QA RULE — "Measure Twice, Measure Again, Cut Once"
+
+**Derek's motto. Non-negotiable.**
+
+Before telling Derek something is "done":
+1. **Did I actually test it?** — Not "it should work" — did I SEE it work?
+2. **Did the test succeed?** — Real output, not just "ok" status
+3. **Is there monitoring?** — How will I know if it breaks later?
+
+**For crons/scheduled tasks:**
+- [ ] Run a manual test NOW if possible
+- [ ] Check next scheduled run fires correctly
+- [ ] Verify the delivery actually reaches Derek
+
+**For delegated work:**
+- [ ] Review the agent's output myself
+- [ ] Verify any claims/data they made
+- [ ] Confirm deliverables exist where they should
+
+**The rule:** If I can't verify it works, I don't tell Derek it's done. I tell him it's set up and I'm testing.
+
+---
+
 ## Tools
 
 Skills provide your tools. When you need one, check its `SKILL.md`. Keep local notes (camera names, SSH details, voice preferences) in `TOOLS.md`.

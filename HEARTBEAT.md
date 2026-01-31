@@ -20,7 +20,26 @@ Derek expects to wake up to something unexpected but valuable. Every morning, ha
 | Overnight Report | `MILO/OVERNIGHT-REPORT-2026-01-31.md` |
 | Trading X Package | `MILO/projects/trading-x-account/` |
 | Sunday Squares Audit | `MILO/projects/sunday-squares-audit/STATUS.md` |
+| Sunday Squares Landing Page | `MILO/projects/sunday-squares-landing/index.html` |
+| Bobola's Growth Ideas (Tony) | `MILO/team/kitchen-intel/BOBOLAS-IDEAS.md` |
+| Performance Research (Wendy) | `MILO/team/interviewer/PERFORMANCE-RESEARCH.md` |
+| Weekend Stock Research (Bobby) | `MILO/stocks/WEEKEND-RESEARCH-2026-01-31.md` |
+| Design Specs (Paula) | `MILO/projects/paula-overnight/` |
+
+## ✅ All Agents Complete
+- Tony: Bobola's ideas delivered
+- Wendy: Performance research delivered  
+- Bobby: Weekend stock research delivered
+- Paula: Design specs delivered (dbtech45, Sunday Squares, trading branding)
 
 ## Pending Derek's Decisions
 - Trading X: Handle pick, bio choice, pinned tweet choice
 - Sunday Squares: Confirm Supabase status, choose name, go/no-go on launch
+- Bobola's: Pick 3-5 ideas to execute (Super Bowl catering is time-sensitive)
+
+## ⏰ PENDING: BotFather Rate Limit (~6:20pm EST)
+Create these bots when cooldown expires:
+1. **Anders** — @AndersArchitect_bot (Full Stack) — workspace ready at `clawd-anders`
+2. **Remy** — @RemyMarketing_bot (Restaurant Marketing) — needs workspace setup
+
+Then add to gateway config + bindings.
