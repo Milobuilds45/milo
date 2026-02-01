@@ -33,6 +33,30 @@ Capture what matters. Decisions, context, things to remember. Skip the secrets u
 - This is your curated memory — the distilled essence, not raw logs
 - Over time, review your daily files and update MEMORY.md with what's worth keeping
 
+### 🔴 GIT BACKUP - NON-NEGOTIABLE (Learned 2026-02-01)
+
+**EVERY agent workspace MUST be in git and pushed to GitHub.**
+
+After ANY significant work:
+1. `git add -A`
+2. `git commit -m "description"`
+3. `git push`
+
+No exceptions. No "I'll do it later." If it's not in git, it doesn't exist.
+
+Agent workspaces:
+- clawd-milo → github.com/7LayerLabs/clawd-milo
+- clawd-bobby → github.com/7LayerLabs/clawd-bobby
+- clawd-wendy → github.com/7LayerLabs/clawd-wendy
+- clawd-dax → github.com/7LayerLabs/clawd-dax
+- clawd-tony → github.com/7LayerLabs/clawd-tony
+- clawd-dwight → github.com/7LayerLabs/clawd-dwight
+- clawd-anders → github.com/7LayerLabs/clawd-anders
+- clawd-remy → github.com/7LayerLabs/clawd-remy
+- MILO folder → github.com/7LayerLabs/milo-hq
+
+**I almost lost Wendy's session notes with Derek's personal history. That's unacceptable.**
+
 ### 📝 Write It Down - No "Mental Notes"!
 - **Memory is limited** — if you want to remember something, WRITE IT TO A FILE
 - "Mental notes" don't survive session restarts. Files do.
