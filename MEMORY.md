@@ -109,6 +109,19 @@ From @godofprompt — for any AI persona, define:
 ### Auto-Document Everything (2026-01-29)
 When we establish ANY rule/decision/workflow → immediately write it to the relevant file. Don't wait for Derek to ask. If we decided it, it's documented.
 
+### Write to Disk IMMEDIATELY (2026-01-31)
+**Context got truncated mid-session.** Derek was rightfully pissed — lost 10 minutes of conversation about voice AI work.
+
+**The problem:** I kept info "in chat" instead of writing to disk. Context window has hard limits.
+
+**The fix:**
+- Write to `memory/YYYY-MM-DD.md` RIGHT WHEN something important happens
+- Don't keep important stuff only in chat buffer
+- Start fresh sessions for distinct tasks
+- Use `/compact` proactively before auto-truncation
+
+**Memory files persist. Context window doesn't. Write it down NOW, not later.**
+
 ---
 
 ## The Team (DBTECH45 Staff)
@@ -230,6 +243,14 @@ Dad of 7 | Turning pain points into apps 🛠️ | Futures trader paying tuition
 ### Trade Watch
 - Can monitor charts, levels, positions in real-time
 - Can poll positions actively when Derek's in a trade (learned lesson: actively poll, don't wait passively)
+
+### Voice AI Phone System (2026-01-31)
+**Phone:** (603) 716-9528 — LIVE on Vercel
+- Call and talk to agents by phone
+- Multi-agent switching: "put Bobby on", "talk to Wendy"
+- Each agent has unique voice and personality
+- Powered by: Twilio + GPT-4o-mini + Polly voices
+- Full docs in `MILO/projects/voice-ai/README.md`
 
 ---
 

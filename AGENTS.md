@@ -42,6 +42,20 @@ Capture what matters. Decisions, context, things to remember. Skip the secrets u
 - **Text > Brain** 📝
 - **Update as you go** — don't wait to be asked. If something happens, log it immediately. Derek expects this.
 
+### ⚠️ Context Window ≠ Memory Files (Learned 2026-01-31)
+**Memory files** (MEMORY.md, memory/*.md) = **persistent**, survives sessions ✅  
+**Context window** = live chat buffer, **has hard limits**, gets truncated
+
+Long sessions WILL hit context limits. When that happens, older messages get compacted into a summary and details are lost.
+
+**The fix:**
+1. **Write to disk IMMEDIATELY** — Don't keep important stuff only in chat
+2. **Log important events RIGHT WHEN they happen** — not "later"
+3. **Start fresh sessions** for distinct tasks
+4. **Use `/compact` proactively** before auto-truncation hits
+
+If it matters, it goes to a file. Period.
+
 ### 🔁 Auto-Document Rules & Decisions — MANDATORY
 When we establish ANY new rule, decision, or workflow:
 - **Immediately add it** to the relevant file (AGENTS.md, MEMORY.md, TOOLS.md, etc.)
