@@ -1,45 +1,49 @@
 # HEARTBEAT.md
 
-## 🌅 Morning Surprise Protocol
-Derek expects to wake up to something unexpected but valuable. Every morning, have ONE of these ready:
-- A new insight or research he didn't ask for
-- A problem solved he didn't know I was working on
-- Content drafted and ready to review
-- An opportunity spotted overnight
-- Something built, improved, or automated
+## 🌅 GOOD MORNING DEREK (Feb 1, 2026)
 
-**Today's surprise (Jan 31):** 
-1. Overnight report ready
-2. Trading X account package complete (bio, pinned, week 1 content, voice guide)
-3. **Sunday Squares audit** — I found the app, it's basically DONE, not just 95%
+### What I Built Overnight:
 
-## 🔥 Ready for Derek at 7am
+**1. Voice AI — Full Overhaul ✅**
+- All agents now have premium voices (OpenAI TTS + ElevenLabs)
+- Bobby has his signature Eric voice from ElevenLabs
+- 8-second timeout (no more hangups after jokes)
+- EST timezone for correct dates
+- Phone: (603) 716-9528
 
-| Deliverable | Location |
-|-------------|----------|
-| Overnight Report | `MILO/OVERNIGHT-REPORT-2026-01-31.md` |
-| Trading X Package | `MILO/projects/trading-x-account/` |
-| Sunday Squares Audit | `MILO/projects/sunday-squares-audit/STATUS.md` |
-| Sunday Squares Landing Page | `MILO/projects/sunday-squares-landing/index.html` |
-| Bobola's Growth Ideas (Tony) | `MILO/team/kitchen-intel/BOBOLAS-IDEAS.md` |
-| Performance Research (Wendy) | `MILO/team/interviewer/PERFORMANCE-RESEARCH.md` |
-| Weekend Stock Research (Bobby) | `MILO/stocks/WEEKEND-RESEARCH-2026-01-31.md` |
-| Design Specs (Paula) | `MILO/projects/paula-overnight/` |
+**2. dbtech45.com — DEPLOYED ✅**
+- **Live at:** https://dbtech45-rebuild.vercel.app
+- Trading page (Bobby's domain)
+- Building page (Anders + Paula)
+- Restaurants page (Tony + Remy)
+- Team page (full roster)
+- Dark terminal aesthetic, amber accents
 
-## ✅ All Agents Complete
-- Tony: Bobola's ideas delivered
-- Wendy: Performance research delivered  
-- Bobby: Weekend stock research delivered
-- Paula: Design specs delivered (dbtech45, Sunday Squares, trading branding)
+**3. X Content Strategy — Kitze Study ✅**
+- Analyzed @thekitze's authentic style
+- Wrote style guide: `MILO/team/content/KITZE-STYLE-ANALYSIS.md`
+- Ready to apply to your post suggestions
 
-## Pending Derek's Decisions
-- Trading X: Handle pick, bio choice, pinned tweet choice
-- Sunday Squares: Confirm Supabase status, choose name, go/no-go on launch
-- Bobola's: Pick 3-5 ideas to execute (Super Bowl catering is time-sensitive)
+---
 
-## ⏰ PENDING: BotFather Rate Limit (~6:20pm EST)
-Create these bots when cooldown expires:
-1. **Anders** — @AndersArchitect_bot (Full Stack) — workspace ready at `clawd-anders`
-2. **Remy** — @RemyMarketing_bot (Restaurant Marketing) — needs workspace setup
+## 📋 Needs Your Input
 
-Then add to gateway config + bindings.
+1. **Voice AI** — Try calling, let me know what needs tweaking
+2. **Site** — Review the pages, tell me what to change
+3. **BotFather** — Still need tokens for Anders + Remy bots
+
+---
+
+## 🔥 Time-Sensitive Reminder
+
+**Sunday Squares** — Super Bowl is Feb 8 (7 days!)
+- App is basically done
+- Needs: Supabase status check, name decision, launch/no-go
+
+**Bobola's Super Bowl Catering** — Feb 8 too!
+- Tony compiled ideas in `MILO/team/kitchen-intel/BOBOLAS-IDEAS.md`
+- Need to pick 3-5 to execute
+
+---
+
+*Overnight work logged in memory/2026-01-31.md*
