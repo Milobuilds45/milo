@@ -1,49 +1,50 @@
 # HEARTBEAT.md
 
-## 🌅 GOOD MORNING DEREK (Feb 1, 2026)
+## 🌅 GOOD MORNING DEREK (Feb 2, 2026)
 
-### What I Built Overnight:
+### What Happened Last Night:
 
-**1. Voice AI — Full Overhaul ✅**
-- All agents now have premium voices (OpenAI TTS + ElevenLabs)
-- Bobby has his signature Eric voice from ElevenLabs
-- 8-second timeout (no more hangups after jokes)
-- EST timezone for correct dates
-- Phone: (603) 716-9528
+**1. Full Swarm Audit ✅**
+- All 8 agents documented in `MILO/team/AGENT-ROSTER.md`
+- All Telegram bots verified and working
+- Lane rules established (Bobby = stocks ONLY, etc.)
 
-**2. dbtech45.com — DEPLOYED ✅**
-- **Live at:** https://dbtech45-rebuild.vercel.app
-- Trading page (Bobby's domain)
-- Building page (Anders + Paula)
-- Restaurants page (Tony + Remy)
-- Team page (full roster)
-- Dark terminal aesthetic, amber accents
+**2. Cron Fixes ✅**
+- Morning Brief — fixed (was broken model string)
+- Market Intel — fixed (was broken model string)
+- Bobby 3pm & 8pm — fixed (wrong delivery target)
 
-**3. X Content Strategy — Kitze Study ✅**
-- Analyzed @thekitze's authentic style
-- Wrote style guide: `MILO/team/content/KITZE-STYLE-ANALYSIS.md`
-- Ready to apply to your post suggestions
+**3. Wendy Morning Affirmation ✅ NEW**
+- 7 AM daily — tested and verified last night
+- You should have just received it!
 
 ---
 
-## 📋 Needs Your Input
+## 📋 Today's Schedule
 
-1. **Voice AI** — Try calling, let me know what needs tweaking
-2. **Site** — Review the pages, tell me what to change
-3. **BotFather** — Still need tokens for Anders + Remy bots
+| Time | What |
+|------|------|
+| 7:00 AM | ☀️ Wendy affirmation + Daily brief |
+| 7:15 AM | X Trends (Morning) |
+| 7:45 AM | X Ideas (Morning) |
 
----
-
-## 🔥 Time-Sensitive Reminder
-
-**Sunday Squares** — Super Bowl is Feb 8 (7 days!)
-- App is basically done
-- Needs: Supabase status check, name decision, launch/no-go
-
-**Bobola's Super Bowl Catering** — Feb 8 too!
-- Tony compiled ideas in `MILO/team/kitchen-intel/BOBOLAS-IDEAS.md`
-- Need to pick 3-5 to execute
+*(Sunday — no market crons)*
 
 ---
 
-*Overnight work logged in memory/2026-01-31.md*
+## 🔥 Time-Sensitive (6 days!)
+
+**Super Bowl LX — Feb 8**
+- Sunday Squares app needs go/no-go decision
+- Bobola's catering needs 3-5 ideas picked
+
+---
+
+## ⏳ Still Need From You
+
+- Personality input for Paula, Anders, Remy
+- Schedules for Dax, Tony, Dwight, Remy
+
+---
+
+*The team is set. You're covered.*
