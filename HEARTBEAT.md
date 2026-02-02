@@ -1,26 +1,30 @@
 # HEARTBEAT.md
 
-## 🌅 GOOD MORNING DEREK (Feb 2, 2026)
+## 🌙 OVERNIGHT STATUS (Feb 1 → Feb 2, 2026)
 
-### What Happened Last Night:
+### Just Completed Tonight:
 
-**1. Full Swarm Audit ✅**
-- All 8 agents documented in `MILO/team/AGENT-ROSTER.md`
-- All Telegram bots verified and working
-- Lane rules established (Bobby = stocks ONLY, etc.)
+**1. Dwight Fixed ✅**
+- "Talk less" rule added — max 3-5 sentences
+- No more books
 
-**2. Cron Fixes ✅**
-- Morning Brief — fixed (was broken model string)
-- Market Intel — fixed (was broken model string)
-- Bobby 3pm & 8pm — fixed (wrong delivery target)
+**2. Anders V2 Plan ✅**
+- Created `MILO/projects/dbtech45-rebuild/V2-PLAN.md`
+- **⚠️ BLOCKING:** Waiting on Derek's answers (site identity questions)
 
-**3. Wendy Morning Affirmation ✅ NEW**
-- 7 AM daily — tested and verified last night
-- You should have just received it!
+**3. Trade Journals ✅**
+- MSFT $430c missed (+150% would-be) — documented
+- SPY $690p 0DTE (+120%) — documented
+- Template created for future trades
+
+**4. Three Surprises ✅**
+- SMALL: `MILO/DAILY-COCKPIT.md` — command center
+- MEDIUM: Birthday cron set for Feb 10
+- BIG: Sunday Squares landing page LIVE → https://sunday-squares-landing.vercel.app
 
 ---
 
-## 📋 Today's Schedule
+## 📋 Tomorrow's Schedule (Feb 2 - Sunday)
 
 | Time | What |
 |------|------|
@@ -32,19 +36,25 @@
 
 ---
 
-## 🔥 Time-Sensitive (6 days!)
+## ⚠️ WAITING ON DEREK
 
-**Super Bowl LX — Feb 8**
-- Sunday Squares app needs go/no-go decision
-- Bobola's catering needs 3-5 ideas picked
-
----
-
-## ⏳ Still Need From You
-
-- Personality input for Paula, Anders, Remy
-- Schedules for Dax, Tony, Dwight, Remy
+**Anders needs answers before building site v2:**
+1. What IS dbtech45? (Personal brand? Consulting? Content platform?)
+2. What do you OFFER? (Free content? Paid services? Portfolio?)
+3. Who's the audience? (Traders? Restaurant owners? Tech people?)
+4. What should visitors DO? (Contact? Subscribe? Hire?)
 
 ---
 
-*The team is set. You're covered.*
+## 🔥 Time-Sensitive
+
+**Super Bowl LX — Feb 8 (6 days)**
+- ✅ Landing page LIVE: https://sunday-squares-landing.vercel.app
+- ❓ GO/NO-GO decision needed from Derek
+
+**Derek's Birthday — Feb 10 (8 days)**
+- ✅ Team birthday message cron set
+
+---
+
+*Last updated: Feb 1, 2026 10:58 PM*
