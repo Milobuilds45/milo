@@ -22,6 +22,46 @@
 - MEDIUM: Birthday cron set for Feb 10
 - BIG: Sunday Squares landing page LIVE → https://sunday-squares-landing.vercel.app
 
+**5. Derek's Vision Captured ✅**
+- Saved to `MILO/projects/dbtech45-rebuild/DEREK-VISION.md`
+- dbtech45 = personal brand, his story, multiple audiences
+
+**6. Sunday Squares Updated ✅**
+- Name: "Sunday Squares" (not Gridiron)
+- Price: $5 per pool
+- Redeployed to Vercel
+
+**7. Bobby Watchlists ✅**
+- Investing watchlist (21 tickers, diversified sectors)
+- Day trading options watchlist (19 tickers, good chains)
+- Saved to clawd-bobby, pushed to GitHub
+
+---
+
+## 🔨 IN PROGRESS — OVERNIGHT BUILD
+
+**Big Project** — Started 11:32 PM, due by 7 AM
+- Derek doesn't want to know what it is
+- Must be polished and impressive
+
+**Sunday Squares — FULL BUILD** (Derek's final requests)
+- [x] Link "Create Your Pool" to actual signup flow
+- [x] Create "How It Works" page
+- [ ] Connect to existing app (7LayerLabs/SundaySquares on GitHub)
+- [x] Gumroad payment integration ($5)
+- [x] License key: `2E7FBFC0-93174408-A827ABBF-F9D70DB6`
+- [x] Mobile-first design (most users on phones)
+- [x] Seattle vs New England logos CLASHING on landing page
+- [x] Use Gemini image gen for the clash visual
+- [x] Full SEO build for tomorrow's push
+- [ ] Anders polishes cosmetics
+- [ ] Debug all bugs
+
+**App Location:** 
+- Existing: `C:\Users\derek\.gemini\antigravity\scratch\sbsquares`
+- GitHub: `7LayerLabs/SundaySquares`
+- Landing: `MILO/projects/sunday-squares-landing`
+
 ---
 
 ## 📋 Tomorrow's Schedule (Feb 2 - Sunday)
@@ -36,25 +76,21 @@
 
 ---
 
-## ⚠️ WAITING ON DEREK
-
-**Anders needs answers before building site v2:**
-1. What IS dbtech45? (Personal brand? Consulting? Content platform?)
-2. What do you OFFER? (Free content? Paid services? Portfolio?)
-3. Who's the audience? (Traders? Restaurant owners? Tech people?)
-4. What should visitors DO? (Contact? Subscribe? Hire?)
-
----
-
 ## 🔥 Time-Sensitive
 
 **Super Bowl LX — Feb 8 (6 days)**
 - ✅ Landing page LIVE: https://sunday-squares-landing.vercel.app
-- ❓ GO/NO-GO decision needed from Derek
+- ✅ Seattle vs New England team clash design
+- ✅ Full SEO (title, meta, Open Graph, Twitter cards, structured data)
+- ✅ Mobile-first responsive design
+- 🔨 Full app deployment in progress
+- ❓ GO/NO-GO decision needed from Derek in morning
 
 **Derek's Birthday — Feb 10 (8 days)**
 - ✅ Team birthday message cron set
 
 ---
 
-*Last updated: Feb 1, 2026 10:58 PM*
+*Last updated: Feb 2, 2026 1:10 AM*
+*Mode: Radio silence until 7 AM — BUILDING*
+*Derek's last words: "tomorrow be better"*
