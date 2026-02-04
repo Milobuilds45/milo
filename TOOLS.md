@@ -91,4 +91,32 @@ All agents now have scripts in their `scripts/` folder:
 
 ---
 
+## Remotion (Video Generation)
+
+**Location:** `C:\Users\derek\OneDrive\Desktop\MILO\remotion-studio`
+
+**What it does:** Create videos programmatically with React
+
+**Commands:**
+```bash
+cd C:\Users\derek\OneDrive\Desktop\MILO\remotion-studio
+npm run dev          # Launch studio (preview in browser)
+npx remotion render src/index.ts HelloWorld out/video.mp4
+```
+
+**Use cases:**
+- Market recap videos (animated charts, stats)
+- Personalized content (data-driven)
+- Social clips (quote cards, highlights)
+- Restaurant promos (menu spotlights)
+- Sunday Squares (pool reveals, winners)
+
+**Key concepts:**
+- `useCurrentFrame()` — current frame number
+- `useVideoConfig()` — fps, duration, dimensions
+- `interpolate()` — animate values over frames
+- Compositions = React component + video metadata
+
+---
+
 Add whatever helps you do your job. This is your cheat sheet.
