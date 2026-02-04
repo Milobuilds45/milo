@@ -6,6 +6,13 @@ Track every significant decision with rationale.
 
 ## 2026-02-03
 
+### Grant's Telegram Bot
+- **Decision:** Grant routes through @Dax45_bot
+- **Rationale:** Shared bot for now
+- **Who:** Derek
+- **Affects:** Agent routing for content/social tasks
+- **Status:** Active
+
 ### Stripe Account Strategy
 - **Decision:** One DBTECH45 Stripe account for all projects
 - **Rationale:** Simpler management, unified dashboard, easier accounting
