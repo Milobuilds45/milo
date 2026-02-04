@@ -25,11 +25,12 @@
 - Test prayer video rendered
 
 **Morning Deliverables (by 7 AM):**
-- [ ] Bobby's mindblowing market report
-- [ ] Anders' surprise project (live + GitHub)
-- [ ] Improved Soul Solace V2
-- [ ] Improved Boundless
+- [x] Bobby's mindblowing market report ✅ DONE - Wealth playbook ready
+- [x] Anders' surprise project ✅ DONE - TipSplit Pro LIVE: https://tipsplit-pro.vercel.app
+- [x] Improved Soul Solace V2 ✅ DONE - V2.5 pushed (onboarding, streaks, daily prayer, video styles, share buttons, premium gates)
+- [x] Improved Boundless ✅ DONE - 5 new features pushed
 - [ ] Morning brief ready
+- [ ] Soul Solace V2 deploy fix needed
 
 ---
 
