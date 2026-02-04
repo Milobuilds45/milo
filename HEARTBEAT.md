@@ -8,98 +8,67 @@
 
 ---
 
-## 🌙 OVERNIGHT STATUS (Feb 1 → Feb 2, 2026)
+## 📅 Current Status — Tuesday, February 3, 2026
 
-### Just Completed Tonight:
+### Tonight's Work (8:15 PM - 9:10 PM)
 
-**1. Dwight Fixed ✅**
-- "Talk less" rule added — max 3-5 sentences
-- No more books
+**Anders V2 ✅**
+- Full SOUL.md rewrite — Pieter Levels + George Hotz energy
+- Paula = Vision, Anders = Execution workflow
+- memory-bank.md created for project tracking
+- Pushed to GitHub
 
-**2. Anders V2 Plan ✅**
-- Created `MILO/projects/dbtech45-rebuild/V2-PLAN.md`
-- **⚠️ BLOCKING:** Waiting on Derek's answers (site identity questions)
+**Dwight Crons Fixed ✅**
+- Morning + Nightly crons updated with explicit SOUL.md read
+- 9 PM recap came through in proper Dwight voice
 
-**3. Trade Journals ✅**
-- MSFT $430c missed (+150% would-be) — documented
-- SPY $690p 0DTE (+120%) — documented
-- Template created for future trades
+**Wendy Miss Diagnosed**
+- Gateway wasn't running at 7:00 AM (started at 6:29 PM)
+- Need to fix scheduled task to start at system boot, not logon
 
-**4. Three Surprises ✅**
-- SMALL: `MILO/DAILY-COCKPIT.md` — command center
-- MEDIUM: Birthday cron set for Feb 10
-- BIG: Sunday Squares landing page LIVE → https://sunday-squares-landing.vercel.app
+**Stripe Decision**
+- One DBTECH45 account for all projects
+- Derek getting API keys — added to Monday TODO reminder
 
-**5. Derek's Vision Captured ✅**
-- Saved to `MILO/projects/dbtech45-rebuild/DEREK-VISION.md`
-- dbtech45 = personal brand, his story, multiple audiences
-
-**6. Sunday Squares Updated ✅**
-- Name: "Sunday Squares" (not Gridiron)
-- Price: $5 per pool
-- Redeployed to Vercel
-
-**7. Bobby Watchlists ✅**
-- Investing watchlist (21 tickers, diversified sectors)
-- Day trading options watchlist (19 tickers, good chains)
-- Saved to clawd-bobby, pushed to GitHub
-
----
-
-## 🔨 IN PROGRESS — OVERNIGHT BUILD
-
-**Big Project** — Started 11:32 PM, due by 7 AM
-- Derek doesn't want to know what it is
-- Must be polished and impressive
-
-**Sunday Squares — FULL BUILD** (Derek's final requests)
-- [x] Link "Create Your Pool" to actual signup flow
-- [x] Create "How It Works" page
-- [x] Connect to existing app (7LayerLabs/SundaySquares on GitHub)
-- [x] Gumroad payment integration ($5)
-- [x] License key: `2E7FBFC0-93174408-A827ABBF-F9D70DB6`
-- [x] Mobile-first design (most users on phones)
-- [x] Seattle vs New England logos CLASHING on landing page
-- [x] Use Gemini image gen for the clash visual
-- [x] Full SEO build for tomorrow's push
-- [ ] Anders polishes cosmetics
-- [ ] Debug all bugs
-
-**App Location:** 
-- Existing: `C:\Users\derek\.gemini\antigravity\scratch\sbsquares`
-- GitHub: `7LayerLabs/SundaySquares`
-- Landing: `MILO/projects/sunday-squares-landing`
-
----
-
-## 📋 Tomorrow's Schedule (Feb 2 - Sunday)
-
-| Time | What |
-|------|------|
-| 7:00 AM | ☀️ Wendy affirmation + Daily brief |
-| 7:15 AM | X Trends (Morning) |
-| 7:45 AM | X Ideas (Morning) |
-
-*(Sunday — no market crons)*
+**Monday TODO Cron ✅**
+- 8 AM every Monday — sends pending items list
 
 ---
 
 ## 🔥 Time-Sensitive
 
-**Super Bowl LX — Feb 8 (6 days)**
+**Super Bowl LX — Feb 8 (5 days)**
 - ✅ Landing page LIVE: https://sunday-squares-landing.vercel.app
 - ✅ Full app LIVE: https://sunday-squares.vercel.app
-- ✅ Seattle vs New England team clash design
-- ✅ Full SEO (title, meta, Open Graph, Twitter cards, structured data)
-- ✅ Mobile-first responsive design
-- ✅ $5 Gumroad integration ready
-- ❓ GO/NO-GO decision needed from Derek in morning
+- ❓ GO/NO-GO decision still needed
 
-**Derek's Birthday — Feb 10 (8 days)**
+**Derek's Birthday — Feb 10 (7 days)**
 - ✅ Team birthday message cron set
 
 ---
 
-*Last updated: Feb 2, 2026 1:11 AM*
-*Mode: Radio silence until 7 AM — BUILDING*
-*Derek's last words: "tomorrow be better"*
+## 🐛 Known Issues
+
+1. **Gateway auto-start** — Task set to "at logon" not "at startup"
+   - Morning crons miss if PC boots but gateway doesn't start
+   - Fix: Update scheduled task trigger
+
+2. **Sub-agent routing** — Spawned agents report back to Milo
+   - Should send from their own bots directly
+   - Crons work, spawns don't
+
+3. **Day of week accuracy** — I said Monday when it was Tuesday
+   - Always verify with system time
+
+---
+
+## 📋 Derek's Pending Items
+
+- [ ] Stripe API keys for Anders
+- [ ] Tony data: menu items, recipes, costs, pricing
+- [ ] Remy APIs: Meta Business, Google My Business
+- [ ] DBTech45 site identity answers
+
+---
+
+*Last updated: Feb 3, 2026 9:10 PM EST*
