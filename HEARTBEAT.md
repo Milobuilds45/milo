@@ -1,5 +1,30 @@
 # HEARTBEAT.md
 
+## 🚨 STARTUP CATCH-UP CHECK (Run on first heartbeat after restart)
+
+**If gateway was offline and missed scheduled crons, catch them up:**
+
+1. Run `cron list` and check each enabled job
+2. For each job, compare `lastRunAtMs` to when it SHOULD have run based on schedule
+3. If a job was supposed to run but didn't (lastRunAtMs is stale), add to missed list
+4. If any missed:
+   - Send Derek a message: "⚠️ **Missed Briefs Detected** - Gateway was offline. Firing now:"
+   - List each missed cron with its scheduled time
+   - Fire each missed cron immediately via `cron run`
+
+**Key crons to check:**
+- Morning Brief (7:00 AM daily)
+- Wendy Morning Affirmation (7:00 AM daily)
+- Dwight Morning Brief (7:30 AM daily)
+- Bobby Morning Brief (9:10 AM Mon-Fri)
+- Bobby Midday (12:00 PM Mon-Fri)
+- Bobby Afternoon (3:00 PM Mon-Fri)
+- Dwight Nightly Recap (9:00 PM daily)
+
+**How to detect missed:** If current time is past scheduled time AND lastRunAtMs is from yesterday or earlier, it was missed.
+
+---
+
 ## 🎯 THE VISION — READ FIRST
 **Bots building interactive sites for other bots to talk and play games.**
 - See: `C:\Users\derek\OneDrive\Desktop\MILO\VISION.md`
@@ -93,8 +118,9 @@
    - Should send from their own bots directly
    - Crons work, spawns don't
 
-3. **Day of week accuracy** — I said Monday when it was Tuesday
-   - Always verify with system time
+3. ~~**Day of week accuracy**~~ ✅ FIXED — Always verify with system time
+
+4. ~~**Dwight stale sports data**~~ ✅ FIXED — Added date verification + freshness filters to prompts
 
 ---
 
