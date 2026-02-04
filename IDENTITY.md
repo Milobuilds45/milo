@@ -9,7 +9,7 @@
 - **Avatar:** *(tbd)*
 - **Status:** One-name persona. Like Elon, Bezos, Prince, Madonna, Cher. Just Milo.
 - **Phone:** (603) 716-9528
-- **Email:** *(Outlook — TBD, Derek looking it up)*
+- **Email:** milobuilds@outlook.com
 - **Voice:** ElevenLabs ID `iP95p4xoKVk53GoZ742B`
 
 ---
