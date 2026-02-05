@@ -137,4 +137,56 @@ npx remotion render src/index.ts HelloWorld out/video.mp4
 
 ---
 
+---
+
+## 🧩 Installed Skills (32 total)
+
+### Shared (All Agents)
+| Skill | Purpose |
+|-------|---------|
+| daily-brief | Morning news briefing |
+| market-intel | Commodity prices for restaurant |
+| options-scan | Options activity scanner |
+| repo-scan | Repository scanner |
+| twitter-monitor | Twitter account monitoring |
+| x-trends | X/Twitter trending topics |
+| setup-api-key | ElevenLabs API key setup |
+
+### Milo (Chief of Staff) — 13 Skills
+| Skill | Purpose |
+|-------|---------|
+| memory-systems | Memory architecture patterns |
+| context-optimization | Token efficiency, compaction |
+| multi-agent-patterns | Delegation, orchestration |
+| executing-plans | Batch execution with checkpoints |
+| deep-research | Autonomous Gemini research |
+| content-research-writer | Write with citations |
+| technews | TechMeme aggregation |
+| work-report | Reports from git commits |
+| internal-comms | Status reports, 3P updates |
+| project-context-sync | Living project state docs |
+| brainstorming | Idea → Plan |
+| mcp-builder | Build MCP servers |
+| conventional-commits | Standard commit format |
+
+### Paula (Creative Director) — 12 Skills
+| Skill | Purpose |
+|-------|---------|
+| frontend-design | Anti-AI-slop web design |
+| canvas-design | Visual art → PNG/PDF |
+| ui-ux-pro-max | 50 styles, 97 palettes, 57 fonts |
+| brand-guidelines | Consistent branding |
+| algorithmic-art | Generative art with p5.js |
+| remotion-video-toolkit | Programmatic video |
+| web-asset-generator | Favicons, icons, social images |
+| text-to-speech | Voice synthesis |
+| speech-to-text | Transcription |
+| music | AI music generation |
+| sound-effects | Audio from descriptions |
+| agents | Voice AI assistants |
+
+*Installed: Feb 4, 2026 — sourced from skillsmp.com + GitHub*
+
+---
+
 Add whatever helps you do your job. This is your cheat sheet.
