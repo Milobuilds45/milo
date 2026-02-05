@@ -25,20 +25,8 @@
 
 ---
 
-## 🔄 HOURLY CHECK: Opus 4.6 Availability
-**Added Feb 5, 2026 1:55 PM**
-
-Every heartbeat, test if `anthropic/claude-opus-4-6-20260205` or `anthropic/claude-opus-4-6` is available through our OAuth auth.
-
-**How to check:** Use `session_status` and see if the model resolves, or try a config patch to `anthropic/claude-opus-4-6-20260205` and see if it works.
-
-**When available:**
-1. Patch config to `anthropic/claude-opus-4-6-20260205`
-2. Confirm gateway restarts cleanly
-3. Message Derek: "Opus 4.6 is live. All 9 agents upgraded."
-4. Remove this section from HEARTBEAT.md
-
-**If not available:** Do nothing, check again next heartbeat.
+## ✅ Opus 4.6 — LIVE (Feb 5, 2026 6:13 PM)
+Manually hacked model catalog + cold restart. All agents on claude-opus-4-6.
 
 ---
 
