@@ -101,7 +101,7 @@ All agents now have scripts in their `scripts/` folder:
 
 | Agent | Grok (X Search) | Gemini (Web) | Voice | Skills |
 |-------|-----------------|--------------|-------|--------|
-| Bobby | ✅ | ✅ | ✅ ElevenLabs Eric | 18 skills |
+| Bobby | ✅ | ✅ | ✅ ElevenLabs Eric | 25 skills |
 | Wendy | ❌ | ❌ | ✅ OpenAI Sage | 0 |
 | Dax | ✅ | ✅ | ❌ | 0 |
 | Paula | ❌ | ✅ | ❌ | 12 skills |
