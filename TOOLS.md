@@ -139,7 +139,7 @@ npx remotion render src/index.ts HelloWorld out/video.mp4
 
 ---
 
-## 🧩 Installed Skills (32 total)
+## 🧩 Installed Skills (34 total)
 
 ### Shared (All Agents)
 | Skill | Purpose |
@@ -151,6 +151,8 @@ npx remotion render src/index.ts HelloWorld out/video.mp4
 | twitter-monitor | Twitter account monitoring |
 | x-trends | X/Twitter trending topics |
 | setup-api-key | ElevenLabs API key setup |
+| soulstamp | History-based identity forging (Brandon Sanderson) |
+| soulcraft | Guided SOUL.md creation/improvement wizard |
 
 ### Milo (Chief of Staff) — 13 Skills
 | Skill | Purpose |
