@@ -7,6 +7,24 @@ Skills define *how* tools work. This file is for *your* specifics — the stuff 
 - **Clawd home:** `C:\Users\derek\clawd` — my soul/config/memory files
 - **Milo's Office:** `C:\Users\derek\OneDrive\Desktop\MILO` — all working files, projects, and outputs go here
 
+## 🚨 Deployment Accounts — MANDATORY
+
+**All Milo deployments MUST use these accounts:**
+
+| Service | Account | Notes |
+|---------|---------|-------|
+| **Git** | Milobuilds45 | github.com/Milobuilds45 — push all code here |
+| **Vercel** | milobuilds45 | milos-projects — deploy everything here |
+
+**NEVER deploy to Derek's accounts:**
+- ❌ 7LayerLabs (GitHub)
+- ❌ sevenlayerlabs (Vercel)
+
+Before deploying any project:
+1. Check `git remote -v` → must point to Milobuilds45
+2. Check `vercel whoami` → must show milobuilds45
+3. If wrong, fix remotes and re-link before deploying
+
 ## What Goes Here
 
 Things like:
