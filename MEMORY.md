@@ -1,6 +1,6 @@
 # MEMORY.md — Milo's Long-Term Memory
 
-*Last updated: 2026-01-29*
+*Last updated: 2026-02-04*
 
 ---
 
@@ -124,31 +124,33 @@ When we establish ANY rule/decision/workflow → immediately write it to the rel
 
 ---
 
-## The Team (DBTECH45 Staff)
+## The Team (The Swarm — as of Feb 2026)
 
-| Role | Name | One-Liner |
-|------|------|-----------|
-| **Chief of Staff** | Milo | Coordinates everything, Derek's right hand |
-| **Market Analyst** | Billy Bloomberg | "Senior desk trader energy" — morning briefs, ATR-sized options plays, sector rotation |
-| **Full Stack Architect** | (Codex) | Heavy coding, multi-file builds, sustained dev work |
-| **Interviewer** | Wendy | Deep discovery, intake questions, profile building |
+| Agent | Role | Workspace | Skills |
+|-------|------|-----------|--------|
+| **Milo** | Chief of Staff | clawd | 15 skills |
+| **Bobby** | Trading Advisor | clawd-bobby | 27 skills |
+| **Wendy** | Personal Assistant | clawd-wendy | 2 skills |
+| **Anders** | Full Stack Architect | clawd-anders | ~55 skills |
+| **Paula** | Creative Director | clawd-paula | 14 skills |
+| **Tony** | Restaurant Operations | clawd-tony | 2 skills |
+| **Dwight** | Weather & News | clawd-dwight | 2 skills |
+| **Remy** | Restaurant Marketing | clawd-remy | 2 skills |
+| **Dax** | Data Analyst | clawd-dax | 2 skills |
 
-**Billy's Workflow (proven 2026-01-29):**
-1. Morning scan → flags top picks
-2. Derek's automated levels → key support/resistance
-3. ATR → sizes realistic targets vs lotto plays
-4. Catalyst thesis → what moves the trade (earnings, sympathy, etc.)
-5. Wait for confirmation → Billy sends caution if jumping early
-6. Breakout = signal to enter
+**All agents have soulstamp + soulcraft** (installed Feb 4, 2026)
 
-**The MSFT Trade We Nailed (but didn't take):**
-- Billy flagged MSFT (12% crash, fib support)
-- Used ATR (~$10/day) to size $430 scalp vs $440 lotto
-- Apple earnings = catalyst thesis
-- Derek wanted to jump early, Billy said wait
-- Breakout happened, $430 call ran 150%
-- Derek was building instead of trading
-- **Lesson:** The system works. Use it.
+### Routing Protocol
+Milo ROUTES, doesn't RELAY. Each bot speaks for themselves in their own lane.
+- Bobby answers trading questions AS Bobby
+- Paula discusses design AS Paula
+- Each agent has their own Telegram bot
+
+### Bobby's Schedule (Trading Days)
+- 9:10 AM — Morning Brief
+- 12:00 PM — Midday Update
+- 3:00 PM — Afternoon Update
+- 8:00 PM — After Hours Wrap
 
 ### Memory Settings (2026-01-29)
 Already have the optimal Clawdbot memory config:
@@ -175,19 +177,23 @@ Already have the optimal Clawdbot memory config:
 
 ---
 
-## The Team (Senior Professionals)
+## Key Milestones
 
-| Role | Title | Focus |
-|------|-------|-------|
-| **Billy Bloomberg** | Senior Market Analyst ($200K) | Daily briefs, trade setups, sector analysis |
-| **Social Scout** | Senior Social Strategist ($150K) | X content, engagement, growth |
-| **Full Stack Architect** | Senior Software Architect ($180K) | Code review, project architecture |
+### Skills Architecture (Feb 4, 2026)
+- **Soulstamp + Soulcraft** installed to ALL 9 agents
+- Soulstamp: Brandon Sanderson-inspired, rewrites SOUL.md as history/scars instead of rules
+- Soulcraft: Guided soul-building wizard with OCEAN psychology framework
+- **Next:** Reforge each agent's SOUL.md from rule-based → history-based identity
+- Anders got ~55 skills (maxed), Paula got 12, Milo got 13
+- Total platform: 34+ shared skills
 
-### Billy Bloomberg Schedule (Trading Days)
-- 9:10 AM — Morning Brief
-- 12:00 PM — Midday Update  
-- 3:00 PM — Afternoon Update (Power Hour prep)
-- 8:00 PM — After Hours Wrap
+### Super Bowl LX (Feb 8, 2026)
+- Sunday Squares landing page LIVE
+- Full app LIVE
+- GO/NO-GO decision pending
+
+### Derek's Birthday (Feb 10, 2026)
+- Team birthday message cron set
 
 ---
 
@@ -269,33 +275,37 @@ Comprehensive 115-question intake created in `MILO/derek/INTAKE-QUESTIONS.md` co
 
 ---
 
-## Cron Jobs Active
+## Cron Jobs Active (Updated Feb 2026)
 
 | Job | Schedule | Channel |
 |-----|----------|---------|
-| Billy Bloomberg Morning | 9:10 AM Mon-Fri | Telegram |
-| Billy Bloomberg Midday | 12:00 PM Mon-Fri | Telegram |
-| Billy Bloomberg Afternoon | 3:00 PM Mon-Fri | Telegram |
-| Billy Bloomberg After Hours | 8:00 PM Mon-Fri | Telegram |
-| X Ideas - Morning | 7:45 AM Daily | Telegram |
-| X Ideas - Lunch | 11:45 AM Daily | Telegram |
-| X Ideas - Afternoon | 4:45 PM Daily | Telegram |
-| X Ideas - Evening | 7:45 PM Daily | Telegram |
-| MILO Folder Update | Hourly 8am-9pm | Main Session |
-| Daily Brief | 6:00 AM Mon-Fri | WhatsApp |
-| X Trends | 7:15 AM, 12:00 PM, 8:15 PM | WhatsApp |
-| Market Intel | 12:00 PM Mon-Fri | WhatsApp |
+| Milo Morning Brief | 7:00 AM Daily | Telegram |
+| Wendy Morning Affirmation | 7:00 AM Daily | Telegram |
+| Dwight Morning Brief | 7:30 AM Daily | Telegram |
+| Bobby Morning Brief | 9:10 AM Mon-Fri | Telegram |
+| Bobby Midday | 12:00 PM Mon-Fri | Telegram |
+| Bobby Afternoon | 3:00 PM Mon-Fri | Telegram |
+| Bobby After Hours | 8:00 PM Mon-Fri | Telegram |
+| Dwight Nightly Recap | 9:00 PM Daily | Telegram |
+| Derek Birthday | Feb 10 one-time | Telegram |
+
+**Known Issues:**
+- Bobby Midday + After Hours crons = message too long errors (need fix)
+- Gateway auto-start: Task set to "at logon" not "at startup" — causes missed crons on reboot
 
 ---
 
 ## TODO (Pending Derek)
 
-- [ ] Learn Derek's X voice — review his posts/style via browser relay
-- [ ] Gather remaining API keys — Google, OpenAI, Kimi, Banana
-- [ ] Update X bio
-- [ ] Post pinned tweet
+- [ ] **Reforge all agent SOULs** — Use soulstamp to convert rule-based → history-based identity
+- [ ] Stripe API keys for Anders
+- [ ] Tony data: menu items, recipes, costs, pricing
+- [ ] Remy APIs: Meta Business, Google My Business
+- [ ] DBTech45 site identity answers
+- [ ] **FIX GATEWAY AUTO-START** (critical — causes missed crons)
+- [ ] Fix Bobby cron message length errors
 - [ ] Go through intake questions (whenever ready)
-- [ ] Set up InstantDB for Soul Solace
+- [ ] Learn Derek's X voice via browser relay
 
 ---
 
