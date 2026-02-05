@@ -46,10 +46,11 @@
 
 **Skills Installed Tonight:**
 - Anders: ~55 skills (fully maxed)
-- Paula: 12 skills (design + audio, fully maxed)
-- Milo: 13 skills + soulstamp + soulcraft = 15 total
-- **Soulstamp + Soulcraft** → ALL 9 agents (54 files, all git pushed)
-- Total platform: 34+ skills
+- Paula: 12 skills + soulstamp/soulcraft = 14
+- Milo: 15 + 7 new (context-anchor, agent-orchestration, self-improvement, daily-review, weekly-synthesis, agentic-compass, commit-analyzer) = **22 total**
+- Dax: 2 + 11 new (duckdb, deep-research, first-principles, osint-graph, fabric-pattern, tabstack, social-media-analyzer, content-creator, twitter, instagram, tiktok) = **13 total**
+- **Soulstamp + Soulcraft** → ALL 9 agents
+- Total platform: 50+ skills
 
 **🔮 NEXT: Reforge agent SOULs using soulstamp**
 - Convert each agent's SOUL.md from rules → history/scars
@@ -106,4 +107,4 @@
 
 ---
 
-*Last updated: Feb 4, 2026 10:07 PM EST*
+*Last updated: Feb 4, 2026 11:10 PM EST*
