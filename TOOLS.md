@@ -99,13 +99,13 @@ gemini --model gemini-2.0-pro-exp "complex task"
 
 All agents now have scripts in their `scripts/` folder:
 
-| Agent | Grok (X Search) | Gemini (Web) | Voice |
-|-------|-----------------|--------------|-------|
-| Bobby | ✅ | ✅ | ✅ ElevenLabs Eric |
-| Wendy | ❌ | ❌ | ✅ OpenAI Sage |
-| Dax | ✅ | ✅ | ❌ |
-| Paula | ❌ | ✅ | ❌ |
-| Tony | ❌ | ✅ | ❌ |
+| Agent | Grok (X Search) | Gemini (Web) | Voice | Skills |
+|-------|-----------------|--------------|-------|--------|
+| Bobby | ✅ | ✅ | ✅ ElevenLabs Eric | 18 skills |
+| Wendy | ❌ | ❌ | ✅ OpenAI Sage | 0 |
+| Dax | ✅ | ✅ | ❌ | 0 |
+| Paula | ❌ | ✅ | ❌ | 12 skills |
+| Tony | ❌ | ✅ | ❌ | 0 |
 
 ---
 
