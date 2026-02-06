@@ -38,28 +38,20 @@ Manually hacked model catalog + cold restart. All agents on claude-opus-4-6.
 
 ---
 
-## 📅 Current Status — Tuesday, February 4, 2026
+## 📅 Current Status — Friday, February 6, 2026
 
-### Late Night (10:44 PM) — Soulstamp + Soulcraft Installed
+### Afternoon (3:15 PM) — DBTech45 Rebuild In Progress
 
-**Gateway recovered at 3:12 PM.** Evening crons fired OK.
+**All Bobby crons FIXED** (shorter prompts + 3500 char limit). Haiku model overrides removed from all crons.
 
-**⚠️ Bobby Cron Errors (Need Fix):**
-- Bobby Midday (12 PM) — message too long
-- Bobby After Hours (8 PM) — message too long
-- Fix: Shorten prompts or split messages
+**Derek building DBTech45.com** in Codex right now. Paula delivered 5 logo concepts.
 
-**Skills Installed Tonight:**
-- Anders: ~55 skills (fully maxed)
-- Paula: 12 skills + soulstamp/soulcraft = 14
-- Milo: 15 + 7 new (context-anchor, agent-orchestration, self-improvement, daily-review, weekly-synthesis, agentic-compass, commit-analyzer) = **22 total**
-- Dax: 2 + 11 new (duckdb, deep-research, first-principles, osint-graph, fabric-pattern, tabstack, social-media-analyzer, content-creator, twitter, instagram, tiktok) = **13 total**
-- **Soulstamp + Soulcraft** → ALL 9 agents
-- Total platform: 50+ skills
+**Big Ideas delivered** → MILO/BIG-IDEAS.md (5 ideas to 10x)
+**Paula-Anders merger doc** → MILO/PAULA-ANDERS-MERGED.md ("The Forge")
+**MRR projections delivered** for full portfolio (with and without RestaurantOS)
+**Profit margin analysis** — 93% at $30K MRR
 
-**🔮 NEXT: Reforge agent SOULs using soulstamp**
-- Convert each agent's SOUL.md from rules → history/scars
-- Bobby = best first candidate (strongest personality)
+**GPT-5.3-Codex** launched Feb 5 — Derek updated CLI, on 5.2 for now (5.3 rolling out)
 
 ---
 
@@ -75,24 +67,25 @@ Manually hacked model catalog + cold restart. All agents on claude-opus-4-6.
 
 ---
 
-## ✅ Delivered Today (Feb 4)
+## ✅ Delivered Today (Feb 6)
 
-- Soul Solace V2.5 improvements pushed
-- Boundless 5 new features pushed
-- TipSplit Pro LIVE: https://tipsplit-pro.vercel.app
-- Bobby's wealth playbook ready
-- **~55 skills** installed to Anders (maxed)
-- **12 skills** installed to Paula (design + audio, maxed)
-- **13 skills** installed to Milo (memory, research, reporting)
-- **Soulstamp + Soulcraft** installed to ALL 9 agents (54 files)
-- Skills sourced from skillsmp.com + GitHub openclaw/skills repo
+- BIG-IDEAS.md — 5 ideas to 10x, full market research, 90-day playbook
+- MRR projections — 7-app portfolio and 6-app (no RestaurantOS) versions
+- Profit margin analysis at $30K MRR (93%)
+- Paula-Anders merger doc (THE FORGE)
+- Paula: 5 DBTech45 logo concepts (HTML previews)
+- Paula: LEDGR restaurant accounting app (full build from research)
+- Fixed 3 broken Bobby crons + removed stale haiku model overrides
+- Image gen script ready (waiting on Gemini API key)
+- Codex CLI updated, GPT-5.3-Codex info provided
+- Derek building DBTech45.com himself in Codex
+- Full git push of all repos (68 new files in milo-hq)
 
 ---
 
 ## 🐛 Known Issues
 
 1. **Gateway auto-start** — Task set to "at logon" not "at startup"
-   - **THIS CAUSED TODAY'S OUTAGE**
    - Morning crons miss if PC boots but gateway doesn't start
    - Fix: Update scheduled task trigger to "at startup"
 
@@ -100,15 +93,26 @@ Manually hacked model catalog + cold restart. All agents on claude-opus-4-6.
    - Should send from their own bots directly
    - Crons work, spawns don't
 
+3. **Gemini API keys expired** — Both CREDENTIALS.md and env key invalid
+   - gemini CLI works via OAuth, API scripts don't
+   - Need Derek to generate new key at aistudio.google.com/apikey
+
+4. **Cron force-fire timeout** — `clawdbot cron run --force` via CLI has 10s timeout
+   - Too short for crons that take 2-3 minutes
+   - Workaround: spawn sub-agents instead
+
 ---
 
 ## 📋 Derek's Pending Items
 
+- [ ] **New Gemini API key** (aistudio.google.com/apikey) — blocks image gen
+- [ ] **Review Paula's 5 logo concepts** for DBTech45
+- [ ] **Super Bowl Sunday Squares GO/NO-GO** — SUNDAY FEB 8!
+- [ ] Start DMs with Dwight/Wendy/Tony/Remy bots in Telegram
 - [ ] Stripe API keys for Anders
 - [ ] Tony data: menu items, recipes, costs, pricing
 - [ ] Remy APIs: Meta Business, Google My Business
-- [ ] DBTech45 site identity answers
-- [ ] **FIX GATEWAY AUTO-START** (critical)
+- [ ] FIX GATEWAY AUTO-START (task trigger: "at startup" not "at logon")
 
 ---
 
