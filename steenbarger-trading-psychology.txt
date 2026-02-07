@@ -1,0 +1,592 @@
+PDF: C:\Users\derek\clawd\psychology-of-trading-steenbarger.pdf
+Total Pages: 30
+Extracting first 25 pages
+============================================================
+
+--- PAGE 1 ---
+John Wiley & Sons, Inc.
+THE PSYCHOLOGY
+OF TRADING
+Tools and Techniques for
+Minding the Markets
+Brett N. Steenbarger
+00 steenbarger fm 10/31/02, 7:07 AM3
+Black
+
+--- PAGE 2 ---
+00 steenbarger fm 10/31/02, 7:07 AM5
+Black
+
+--- PAGE 3 ---
+THE PSYCHOLOGY
+OF TRADING
+00 steenbarger fm 10/31/02, 7:07 AM1
+Black
+
+--- PAGE 4 ---
+Founded in 1807, John Wiley & Sons in the oldest independent publishing
+company in the United States. With offices in North America, Europe, Aus-
+tralia, and Asia, Wiley is globally committed to developing and marketing
+print and electronic products and services for our customers  professional and
+personal knowledge and understanding.
+The Wiley T rading series features books by traders who have survived the
+market s ever changing temperament and have prospered some by reinvent-
+ing systems, others by getting back to basics. Whether a novice trader, pro-
+fessional, or somewhere in-between, these books will provide the advice and
+strategies needed to prosper today and well into the future.
+For a list of available titles, visit our Web site at www.WileyFinance.com.
+00 steenbarger fm 10/31/02, 7:07 AM2
+Black
+
+--- PAGE 5 ---
+John Wiley & Sons, Inc.
+THE PSYCHOLOGY
+OF TRADING
+Tools and Techniques for
+Minding the Markets
+Brett N. Steenbarger
+00 steenbarger fm 10/31/02, 7:07 AM3
+Black
+
+--- PAGE 6 ---
+Copyright   2003 by Brett N. Steenbarger. All rights reserved.
+Published by John Wiley & Sons, Inc., Hoboken, New Jersey.
+Published simultaneously in Canada.
+No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any
+form or by any means, electronic, mechanical, photocopying, recording, scanning, or otherwise, except
+as permitted under Section 107 or 108 of the 1976 United States Copyright Act, without either the
+prior written permission of the Publisher, or authorization through payment of the appropriate per-
+copy fee to the Copyright Clearance Center, Inc., 222 Rosewood Drive, Danvers, MA 01923, 978-
+permission should be addressed to the Permissions Department, John Wiley & Sons, Inc., 111 River
+Street, Hoboken, NJ 07030, 201-748-6011, fax 201-748-6008, e-mail: permcoordinator@wiley.com.
+Limit of Liability/Disclaimer of Warranty: While the publisher and author have used their best efforts
+in preparing this book, they make no representations or warranties with respect to the accuracy or
+completeness of the contents of this book and specifically disclaim any implied warranties of
+merchantability or fitness for a particular purpose.  No warranty may be created or extended by sales
+representatives or written sales materials.  The advice and strategies contained herein may not be
+suitable for your situation.  You should consult with a professional where appropriate.  Neither the
+publisher nor author shall be liable for any loss of profit or any other commercial damages, including
+but not limited to special, incidental, consequential, or other damages.
+For general information on our other products and services, or technical support, please contact our
+Customer Care Department within the United States at 800-762-2974, outside the United States at
+317-572-3993 or fax 317-572-4002.
+Wiley also publishes its books in a variety of electronic formats. Some content that appears in print
+may not be available in electronic books.
+Library of Congress Cataloging-in-Publication Data:
+Steenbarger, Brett N.
+The psychology of trading : tools and techniques for minding the markets / Brett N. Steenbarger.
+p. cm. (Wiley trading series)
+Includes index.
+ISBN 0-471-26761-9
+1. Stocks Psychological aspects. 2. Speculation Psychological aspects. 3. Investments 
+Psychological aspects. I. Title. II. Series.
+HG6041.S76 2003
+332.64'01'9 dc21
+2002190744
+Printed in the United States of America.
+10   9   8   7   6   5   4   3   2   1
+00 steenbarger fm 10/31/02, 7:07 AM4
+Black
+750-8400, fax 978-750-4470, or on the w eb at www.copyright.com. Requests to the P ublisher for
+For more information about Wiley products, visit our Web site at www.wiley.com.
+
+--- PAGE 7 ---
+For Margie,
+who has made it all possible
+00 steenbarger fm 10/31/02, 7:07 AM5
+Black
+
+--- PAGE 8 ---
+00 steenbarger fm 10/31/02, 7:07 AM5
+Black
+
+--- PAGE 9 ---
+Preface
+In our debts to others, we find the true measure of our wealth.
+If there is a single theme to this book, it is this: Trading is a microcosm of
+life.* In trading, as in life, we pursue values. In both trading and life, we
+manage the risks of those pursuits: lost opportunities and realized losses. How
+we seek values and manage the associated risks will determine our personal
+and professional success.
+Many times, our responses to the uncertainty of outcomes interfere with
+the achievement of our goals. In careers, romantic relationships, and trading,
+we find ourselves enacting self-defeating patterns: cutting promising situa-
+tions short and lingering in unprofitable ones. It doesn t matter that we are
+virtuous people, hardworking and otherwise successful. It doesn t matter that
+we have attended all the latest seminars, read the hottest books, and pur-
+chased all the best trading tools. If our coping with risk distorts our efforts at
+*The term trading is used in this book to cover all active forms of managing one s
+financial investments. Anyone who attempts to time investments, whether over hours,
+days, weeks, or months, is a trader.
+vii
+00 steenbarger fm 10/31/02, 7:07 AM7
+Black
+
+--- PAGE 10 ---
+pursuing values, we will fail to attain the stature that can be ours as traders
+and as human beings.
+For the past 20 years, I have provided counseling and therapy services to
+approximately 130 people a year. Almost all of these people have been high-
+functioning individuals tackling demanding career fields. I learned during
+these years of practice that the problem patterns of physicians, executives,
+students, and traders are surprisingly similar. These patterns arise when
+strategies for emotional risk management efforts to minimize pain and
+maximize pleasure fail to make it possible to successfully navigate life s ma-
+trix of risks and rewards. Every problem pattern we experience is a once-
+successful coping effort that has outlived its value. Conversely, newly created
+patterns that meet life s present challenges lead to success. We are best posi-
+tioned to achieve our goals when we can extract ourselves from the mindless
+repetition of the past and fashion fresh life solutions.
+The purpose of this book is to help you identify your patterns of success
+and failure and exercise greater control over these. My deepest hope is that
+the case studies, the research, and the ideas contained in these pages will
+provide you with the intellectual and emotional ammunition to face yourself
+and to transform your approach to life s risks and rewards.
+The following pages can help you cultivate new ways of thinking, feeling,
+and acting; but they cannot perform magic. For the trader, no amount of
+psychological assistance can substitute for concrete trading plans that have
+been tested across a variety of markets. As Robert Krausz neatly stated in his
+New Market Wizards interview with Jack Schwager, self-help methods by them-
+selves can no more make you a great trader than they can make you a great
+chess player or baseball star. You can only learn to master the markets by
+immersing yourself in the markets.
+Indeed, there is a sense in which the process of developing and testing
+your market strategies is the best of all methods for cultivating a positive
+trading psychology. Many traders fail with mechanical systems simply because
+they cannot tolerate the inevitable periods of drawdowns or flat performance.
+When you create and test your own approaches to the market, you develop
+an inner knowledge of how those methods work. During periods when the
+market throws a curve ball, your confusion is more readily replaced by the
+sense of  been there, done that.  Nothing substitutes for the confidence born
+of experience.
+Still, it is difficult to underestimate the degree to which traders can utilize
+identical trading methods and arrive at wildly different results. Possessing the
+  viii   PREFACE
+00 steenbarger fm 10/31/02, 7:07 AM8
+Black
+
+--- PAGE 11 ---
+right tools is necessary, but not sufficient, for success. As Krausz observed,
+traders have an uncanny knack for acting out their repetitive and destructive
+emotional patterns in their trading. Such enactments will derail even the most
+carefully constructed and tested systems.
+An important goal of this book is to help you approach trading the way a
+psychologist approaches his or her clients. I call this  trading from the couch, 
+which means learning to utilize your thoughts, feelings, impulses, and be-
+havioral patterns as market data. T rading from the couch entails an impor-
+tant shift from traditional thinking. Instead of trying to overcome or elimi-
+nate your emotions, this self-aware trading calls on you to learn from your
+reactions. Your goal is to turn yourself into a finely calibrated instrument for
+detecting and acting on the patterns of both the trader and the trading.
+Note that cultivating such sensitivity does not mean simply going with your
+feelings in placing orders! As you will see in the coming pages, it often means
+the opposite: learning to use excess confidence and risk aversion as valuable
+contrary indicators. Surprisingly often for the trader, as for the therapist 
+acting counter to one s initial impulses is the winning move.
+In trading from the couch, you become your own psychologist. That is
+not an easy task in the markets or in everyday life. The rewards, however, are
+considerable. T rading, like competitive sports, is a powerful crucible for
+cultivating the emotional skills crucial to life success. In few arenas are the
+pursuit of values and the management of risk so tangible and immediate.
+Nothing so drives home lessons in self-understanding as brutal hits to one s
+bottom line.
+Self-aware trading also presumes a vital symmetry: In mastering the mar-
+kets, you can further yourself as a human being; and in developing yourself
+as a person, you can enhance your trading success.  Once you are able to ex-
+tract the information contained within your emotional, cognitive, and behav-
+ioral patterns, you will be better equipped to identify and to exploit the patterns
+that appear in the financial markets and vice versa.
+BRETT N. S TEENBARGER
+Fayetteville, New York
+November 2002
+PREFACE   ix  
+00 steenbarger fm 10/31/02, 7:07 AM9
+Black
+
+--- PAGE 12 ---
+00 steenbarger fm 10/31/02, 7:07 AM5
+Black
+
+--- PAGE 13 ---
+Acknowledgments
+My appreciation for the emotional intricacies of trading expanded
+exponentially when I began writing trading psychology columns for a
+web site that was known as WorldlyInvestor and for MSN s Money site
+(www.moneycentral.com). In response to those columns, I heard from trad-
+ers around the world who were experiencing difficulties strikingly similar to
+the ones I had encountered in my years of trading. Some of my correspon-
+dents were neophytes, trading by the seats of their pants, engaging in little
+more than gambling. But most were dedicated practitioners, who had duti-
+fully read books, learned trading methods, and undertaken their own research.
+With remarkable frequency, I heard the plaintive refrain: Inconsistency was
+robbing them of profits and exposing them to occasional, debilitating losses.
+It is difficult to express how frustrating trading can be when success seems so
+tantalizingly close and yet remains ever so elusive.
+How is it that we can know the right things to do regular exercising,
+healthful eating, good parenting and yet so often fail to follow through?
+What distorts our trading, preventing us from acting on the information
+clearly in front of our eyes? These are the questions that have haunted me for
+nearly two decades as a professional psychologist and market participant. My
+attempts to answer them have taken me from the literature on trading and
+psychology to philosophy and leading edge research in cognitive neuroscience.
+If I have accomplished anything in this book, it is in synthesizing contribu-
+tions from these fields, contributions that are far worthier than my own.
+xi
+00 steenbarger fm 10/31/02, 7:07 AM11
+Black
+
+--- PAGE 14 ---
+Authors face a curious paradox indeed: With each intellectual debt ac-
+cumulated, they are enriched manyfold. In that regard, I feel wealthy in-
+deed, having benefited from the insight and the assistance of many inspiring
+influences.
+My first forays into writing about the markets came through the
+Speculator s List, an online group of traders, money managers, academics,
+and accomplished individuals in the arts and sciences. I am forever indebted
+to Laurel Kenner, Victor Niederhoffer, and James Goldcamp for their role in
+establishing the List and for their kind encouragement of my many posts to
+the group.
+When I needed to understand the dynamics that distinguished successful
+from unsuccessful traders, Linda Raschke was incredibly supportive, allow-
+ing me to study the many individuals who participated in her seminars. I
+quickly found that Linda was a worthy model of exemplary trading and an
+accomplished mentor. I am deeply grateful for her friendship and for her
+insights into the business and human sides of trading.
+Some of my most important influences have been those who have pushed
+me to write with ever greater clarity and precision. Jon Markman, editor at
+MSN Money, has been a valued friend and colleague, as well as a role model
+for his trailblazing research. The book has greatly benefited from my editor
+at Wiley, Pamela van Giessen, whose humor, practical bent, and commitment
+to quality have carried me through the long writing process.
+T o be sure, none of this would have been possible without the salutary
+influence of my academic colleagues in the Department of Psychiatry and
+Behavioral Sciences at SUNY Upstate Medical University, most notably Roger
+Greenberg, Mantosh Dewan, and John Manring. My good friends and trad-
+ing correspondents Henry Carstens, Saurabh Singal, and Steve Wisdom have
+enriched this book with their inspirations and ideas. I am also indebted to
+Mark Mahorney for his excellent work on the Great Speculations site
+(www.greatspeculations.com) and to Frank and Kris Linet, Susan Niederhoffer,
+and Arnold and Rose Rustin for their warmth, humor, and insight. To Yale
+Hirsch, Andrew Lo, Sam Eisenstadt, and Jeff Carmen, my hat is off in salute
+and appreciation for their exemplary research and personal support.
+Finally, I gratefully acknowledge my family for their ongoing love and
+encouragement. My parents, Jack and Connie, have been role models and
+inspirations for longer than they realize. The support of Marc, Lisa, Debi,
+Peter, Steve, Laura, Ed, Devon, and Macrae has meant more than I can ex-
+press. But no single person deserves credit for this book more than my
+  xii   ACKNOWLEDGMENTS
+00 steenbarger fm 10/31/02, 7:07 AM12
+Black
+
+--- PAGE 15 ---
+wife, Margie, who has taught me most of what I know about life, love, and
+the navigation of risks and rewards. It is my greatest joy to dedicate this book
+to her.
+A VIEW FROM TALL SHOULDERS
+I count July 4, 2001, as a special day. That marked the completion of the
+first draft of this text. Until that day, I hadn t explicitly identified why I had
+written the book. Yes, I had wanted to share insights and ideas, but that wasn t
+the major purpose. After all, I had written the book with no publishing con-
+tract in hand. And although I wanted to see it published, it was clear to me
+that the writing held a personal significance beyond its status in the market-
+place.
+On July 4, sitting in a Seattle hotel lobby with laptop at my side, I sud-
+denly recognized the source of that personal significance. Feeling the need to
+capture my insight in words, I took out the laptop and composed the fol-
+lowing letter to my friend and mentor Victor Niederhoffer:
+Dear Victor,
+Nothing is quite so conducive to reflection as travel. The combi-
+nation of distinctive scenery and breaks from normal, daily sched-
+ules helps us think in new ways, see things in a new light. What
+we vacate during vacation are our routine ways. It is during those
+breaks from the routine that creative impulses are most likely to find
+expression.
+This was particularly evident to me during this past holiday, as I
+brought my book manuscript on a trip to the West Coast. I expected
+that the writing would find inspiration on the road, and I anticipated
+that the writing would be most enjoyable without the distractions of
+the workaday world. I was not disappointed in these respects. More
+surprising, however, was my emotional reaction to the writing. As I
+crafted page after page, I found myself experiencing a profound hu-
+mility. I recognized, with a deep emotional certainty, the extent to
+which so few of my ideas were truly original. With each line I could
+recognize an inspiration from another source: a teacher or mentor, a
+ACKNOWLEDGMENTS   xiii  
+00 steenbarger fm 10/31/02, 7:07 AM13
+Black
+
+--- PAGE 16 ---
+book I had read, a piece of research I had studied, a personal hero.
+There was little on these pages that was truly my own. Instead, the
+writing was a synthesis of what I had absorbed from those greater
+than myself. At a profound level, I could appreciate Newton s state-
+ment that if he had seen farther than others, it was because he had
+stood on the shoulders of giants.
+Perhaps this is why the immortals do not write for self-
+aggrandizement and why charlatans are so quick to credit themselves
+and deny credit to others. The greats recognize the fountainhead of
+their inspirations. Their dominant emotion is the humility of gratitude,
+of having been the recipient of gifts that can never be fully repaid.
+In this state of humility, I also gained a unique perspective on your
+own book. My first reading of 
+The Education of a Speculator [John
+Wiley, 1997] focused on its personal story: the formative experiences
+that contributed to success in the markets. Upon rereading, I saw
+the book in a different light: as a tribute to those moral and character
+influences particularly those of your father that made for success
+as a human being. After this vacation, however, a wholly new read-
+ing became possible. I could appreciate your book as a broader trib-
+ute to the exemplars in your life. It is a testimonial and a statement
+of thanks to Arthur Niederhoffer, Jack Barnaby, Tom Wiswell, Francis
+Galton, and those many others who gave more than can ever be
+wholly repaid.
+And yet, in writing a book of tribute, perhaps we do repay at least
+some measure of indebtedness. Even the great ones die. Their voices
+are stilled, and subsequent generations never gain the privilege of
+sitting by their sides and hearing their words. My children will never
+directly encounter Artie or Galton and absorb their personal exam-
+ples. Through a book of tribute, however, exemplary individuals gain
+a degree of personal immortality. As long as the book graces the
+shelves of libraries and bookstores, there is hope that the lessons
+taught by the greats will not be lost, that their examples can live well
+beyond their years.
+This is the beauty of writing a book: In telling the stories of he-
+roes, we contribute to their immortality and immeasurably enrich gen-
+erations to come. Before I went on this vacation, I vowed to write a
+book that informed, entertained, and enriched. Now, however, I have
+  xiv   ACKNOWLEDGMENTS
+00 steenbarger fm 10/31/02, 7:07 AM14
+Black
+
+--- PAGE 17 ---
+set the bar far higher. I will only be satisfied with a work that does
+justice to those who have inspired the best within me.
+As I sit here now, writing early in the morning, it strikes me with
+sincerity and gratitude that the only way to stand on the shoulders of
+giants is to hoist them on our own.
+Sincerely,
+Brett
+T rading, indeed, is a microcosm of life. If you long to develop yourself, as
+a person and as a trader, search high and low for the immortals. Find the
+heroes and the heroines who have lived their lives with passion, nourishing
+all who have come in contact with them. Discover those who have lived,
+breathed, and studied the markets, enriching the world with their ideas. Then
+hoist them on your shoulders, remaining ever mindful of your debt. You will
+be surprised how high you stand, how far you can see.
+B. N. S.
+ACKNOWLEDGMENTS   xv  
+00 steenbarger fm 10/31/02, 7:07 AM15
+Black
+
+--- PAGE 18 ---
+00 steenbarger fm 10/31/02, 7:07 AM5
+Black
+
+--- PAGE 19 ---
+Contents
+Chapter One
+The Woman Who Could Not Love 1
+Manufacturing Cars and Success 1
+Sue, the Survivor 2
+Finding Solutions amidst Problems 7
+Accelerating Change by Doing What Comes Unnaturally 8
+Going against the Flow with Sue 9
+Finding Solutions 11
+The Fearless T rading Inventory 12
+An Inventory of Solutions 14
+Enacting the Solutions 16
+Conclusion 19
+Chapter Two
+The Student WhoWouldn t Study 21
+Ken, the Failure 21
+Diversification in Life and Markets 24
+The Psychology of Paralysis 27
+Decisions and Uncertainty 29
+Altering the Risk-Reward Equation 31
+Shifting Risks and Rewards in T rading 34
+xvii
+00 steenbarger fm 10/31/02, 7:07 AM17
+Black
+
+--- PAGE 20 ---
+Music, Moods, and Pivot Chords 35
+T om s Pivot Chord 36
+Breaking Routines 38
+Breaking the Routines of T rading 39
+Conclusion 43
+Chapter Three
+The Woolworth Man 45
+The Interview from Hell 45
+Observing Patterns 47
+Invoking the Internal Observer 51
+Rule-Governed T rading 53
+Taking Your Emotional T emperature 55
+Inoculating Yourself against Stress 58
+Effort and Emotional Change 59
+The T rader as Addict: Breaking Stops 61
+Becoming More Rule-Governed in T rading 62
+Using Emotion to Make the Contrary Move 64
+Conclusion 66
+Chapter Four
+T raders Out of Their Minds 69
+The World s Most Powerful Glasses 69
+Phil, the Addicted T rader 73
+Exploring the Dual Mind 77
+The Mind of the T rader 78
+Solution-Focused Money Management 80
+A T rade from the Couch 83
+Shifting Selves in T rading 84
+Stationarity and the Moods of the Markets 86
+Conclusion 89
+Chapter Five
+Mary, Mary, Quite Contrary 91
+Getting inside Mary s Journal 92
+Afflicting the Comfort Zone 95
+Repeating Patterns 97
+  xviii   CONTENTS
+00 steenbarger fm 10/31/02, 7:07 AM18
+Black
+
+--- PAGE 21 ---
+Changing Repetitive Patterns 100
+Doing What Comes Unnaturally 102
+Resisting What Is Best for You 104
+Creating Powerful Emotional Experiences in T rading 109
+Conclusion 113
+Chapter Six
+The Evil Spiders 115
+Communication and Metacommunication 116
+Metacommunications in T rading 118
+The Communications of T raders  Bodies 123
+The Mind beneath the Human Mind 127
+Knowing More than You Know: Implicit Learning 130
+Minding the Complexity of the Markets 133
+Conclusion 135
+Chapter Seven
+The Big Man beneath the Bed 137
+Big, Silent Walt 138
+Creating Powerful New Experiences 140
+Regression: The Mind s Time T ravel 141
+Entering the Time Portal 143
+When Your Gears Remain Locked 146
+Novelty: The Key to Change 148
+Novelty in Therapy: Making T ranslations 149
+The Role of Consolidation in Change 153
+Walt s Consolidation 158
+Conclusion 160
+Chapter Eight
+Buried Alive! 161
+The Art of Timing in Therapy and T rading 162
+Markers and the Markets 165
+Markers with the NYSE TICK 168
+The Power of Dreams 171
+Dreams as Emotional Communications 173
+Repetitive Dreams: The Themes of Life 175
+CONTENTS   xix  
+00 steenbarger fm 10/31/02, 7:07 AM19
+Black
+
+--- PAGE 22 ---
+Hypnosis: Accessing Other Minds 176
+The Waking T rance: Daydreams 181
+Conclusion 183
+Chapter Nine
+T rance-Forming the Mindscape 185
+The Radio Dial of Consciousness 186
+Changing Behavior by Changing Contexts 190
+T rauma and the Radio Dial 192
+Dr. Brett Receives Strange Communications 195
+Mind Experiments 197
+Mapping the Mindscape 199
+Experiments with T rading 201
+Conclusion 203
+Chapter T en
+The Coat in the Closet 205
+Stopping the Morning Frenzy 206
+Stopping on the Way to New York 207
+Knowing More than We Know We Know 208
+Joan and Her Inner Voices 209
+Repairing Multiplicity 214
+T riggers 215
+Joan s Lullaby Therapy 217
+When Efforts at Change Fail 220
+Conclusion 222
+Chapter Eleven
+Pinball Wizardry 225
+Creating Models of the World 226
+Modeling Yourself as a T rader 230
+Playing Market Pinball 231
+Contrary T rading: Fading the Maps of T raders 233
+Internal Maps and Inkblots 238
+Maps and the Language T raders Use 243
+Conclusion 246
+  xx   CONTENTS
+00 steenbarger fm 10/31/02, 7:08 AM20
+Black
+
+--- PAGE 23 ---
+Chapter Twelve
+A Session at Gunpoint 249
+Jack, Man in Crisis 250
+Facing Life s Challenge 254
+When the Game Is on the Line 255
+The Edge in Crisis Counseling 257
+Dr. Brett s T rading Crisis 258
+Creating Change by Creating New Roles 260
+Leaps and T empos 262
+Conclusion 267
+Chapter Thirteen
+A Dose of Profanity 269
+Understanding Your Relationship with Yourself 269
+Dave, the Narcissist 271
+Regression and Multiplicity 272
+Narcissism and Regression 274
+The States of Daily Experience 275
+Effort and Partial Consciousness 278
+Achieving a Novel Mind Frame 280
+Changing the Posture of Mind 284
+Conclusion 288
+Chapter Fourteen
+T rading from the Couch 291
+Propositions for T rading Psychology 291
+Changing Your Mind: Applying the Principles 296
+Matching Your T rading to Your Personality 302
+The Great Frontier: Developing T rading Expertise 304
+Implications of the Implicit Learning Research 307
+Greatness and the Acquisition of Expertise 310
+Etching the Brain 312
+The Quest for Market Mastery 316
+Bibliography 319
+Index 325
+CONTENTS   xxi  
+00 steenbarger fm 10/31/02, 7:08 AM21
+Black
+
+--- PAGE 24 ---
+00 steenbarger fm 10/31/02, 7:07 AM5
+Black
+
+--- PAGE 25 ---
+1
+Chapter One
+The Woman Who Could Not Love
+Solutions are the patterns we enact between problems.
+I suppose it s only natural that you would expect a book on the psychology
+of trading to begin with a description of the various emotional afflictions
+experienced by traders. In this chapter, however, we are going to approach
+the topic from a different angle. We are going to adopt what is known as a
+ solution focus  to trading and explore how many of the answers to our prob-
+lems are already occurring. If you have a template for identifying and under-
+standing what you are already doing right, in life and in the markets, you are
+well on the way to creating a model for your future success.
+MANUFACTURING CARS AND SUCCESS
+Many years ago, I read something in a management text that made a lasting
+impression. At that time, Japanese car manufacturers were making distinct
+headway in their competition with their U.S. counterparts. On both price
+and quality, the Japanese seemed to be winning the race.
+The account I read described the difference in the management approaches
+01 steenbarger 10/31/02, 7:08 AM1
+Black
+
+
+... (Showing 25/30 pages)

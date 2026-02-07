@@ -1,0 +1,486 @@
+PDF: C:\Users\derek\clawd\trading-psychology.pdf
+Total Pages: 408
+Extracting first 20 pages
+============================================================
+
+--- PAGE 1 ---
+MASTERING 
+TRADING 
+PSYCHOLOGY
+Improve Your Trading with Firsthand 
+Reports by Real-Life Traders
+ANDREW AZIZ
+Founder and CEO, Peak Capital Trading
+Founder, Bear Bull Traders
+www.PeakCapitalTrading.com
+In collaboration with  
+MIKE BAEHR 
+Chief Training Officer, Peak Capital Trading
+Trading Coach, Bear Bull Traders
+www.BearBullTraders.com
+Copyright  2020 by Andrew Aziz
+
+--- PAGE 2 ---
+andrew@peakcapitaltrading.com
+www.peakcapitaltrading.com
+First published in 2020 
+Andrew Aziz   2020 Vancouver Canada
+All rights reserved. No part of this publication may be reproduced, stored in a retrieval 
+system, or transmitted, in any form or by any means without the prior written 
+permission of the publisher, nor be otherwise circulated in any form of binding or 
+cover other than that in which it is published and without a similar condition being 
+imposed on the subsequent purchaser.  
+Aziz, Andrew
+Mastering Trading Psychology:Improve Your Trading with Firsthand Reports by 
+Real-Life Traders
+ISBN: 9798563454002
+Imprint: Independently published
+Cover Design by: Gladys Brunswick Guerra
+Book typesetting by Nelly Murariu at pixbeedesign.com
+
+--- PAGE 3 ---
+DISCLAIMER
+The authors, www.BearBullTraders.com, and www.PeakCapitalTrading.com 
+( the Companies ), including their employees, contractors, shareholders 
+and affiliates, are NOT investment advisory services, registered invest-
+ment advisors, or broker-dealers, and they do not undertake to advise 
+clients on which securities they should buy or sell for themselves. It must 
+be understood that a very high degree of risk is involved in trading securi-
+ties. The Companies, the authors, the publisher and the affiliates of the 
+Companies assume no responsibility or liability for trading and investment 
+results. Statements on the Companies  websites and in their publications 
+are made as of the date stated and are subject to change without notice. It 
+should not be assumed that the methods, techniques, or indicators 
+presented in these products will be profitable nor that they will not result 
+in losses. In addition, the indicators, strategies, rules and all other features 
+of the Companies  products (collectively,  the Information ) are provided 
+for informational and educational purposes only and should not be 
+construed as investment advice. Examples presented are for educational 
+purposes only. Accordingly, readers should not rely solely on the 
+Information in making any trades or investments. Rather, they should use 
+the Information only as a starting point for doing additional independent 
+research in order to allow them to form their own opinions regarding 
+trading and investments. Investors and traders should always consult with 
+their licensed financial advisors and tax advisors to determine the suitabil-
+ity of any investment.
+
+--- PAGE 4 ---
+
+
+--- PAGE 5 ---
+CONTENTS
+Foreword  x
+About the Authors xii
+INTRODUCTION:  
+A BOOK FOR (AND BY) TRADERS  xv
+Why this book? xv
+Trilogy of Success: Technology, Strategy, Psychology xxiii
+How this book is organized xxx
+CHAPTER 1
+TRADING: A DIFFERENT KIND OF BUSINESS 1
+Traders as Businesspeople 1
+Why Start Trading? 16
+Not an Ordinary Business 23
+Emotional Control and Dealing with the Uncertainty in Trading 37
+Trading vs. Poker  45
+80/20 Rules 47
+Sources of Funds for a Trading Business 48
+Psychology Behind Your Business Plan 52
+CHAPTER 2
+THE POWER OF RESILIENCE  65
+What Is Resilience? 65
+Resilience Makes a Difference 66
+How to Become More Resilient 73
+Recovering from a Bad Loss 99
+
+--- PAGE 6 ---
+CHAPTER 3
+PSYCHOLOGICAL HAZARDS IN TRADING 111
+Averaging Down 112
+Turning a Day Trade into a Swing Trade 124
+Blowing Up Your Account: One Bad Trade 129
+Overtrading: Crack Addict Trading Syndrome 132
+Revenge Trading 146
+Trading for Money 154
+Fear and Greed in Your Trading  157
+Fear of Missing Out  172
+CHAPTER 4
+PSYCHOLOGICAL SAFEGUARDS IN TRADING 185
+Setting Daily Profit Targets / Finishing Your Day  186
+Bouncing Back from a Trading Slump 205
+Learning Who Is Behind the Price of a Stock  208
+Establishing Clear and Definite Rules 215
+CHAPTER 5
+STAYING FOCUSED:  
+BUILD YOUR TRADEBOOKS  227
+Overloaded Circuits: Why Traders Underperform 227
+Focus on the Process of Trading  230
+Focus on Building TradeBooks 247
+Focus on the Few Stocks in Play  255
+Focus on Good Trading, Not Your P&L 262
+Focus on Only One Strategy 266
+Focus on Your Health 269
+
+--- PAGE 7 ---
+CHAPTER 6
+KNOWING YOURSELF AS A TRADER 273
+Define Yourself as a Trader  273
+Be Realistic  283
+Follow No One 291
+Self-Reflection  305
+CHAPTER 7
+SETTING GOALS 319
+Defining Goals  319
+CHAPTER 8
+A DISCIPLINED LIFESTYLE 331
+Relationship between Lifestyle and Trading  332
+A Winning Mindset 342
+Sleep 348
+Food and Nutrition 353
+Changing the Diet 357
+CHAPTER 9
+CONCLUSION 367
+
+--- PAGE 8 ---
+
+
+--- PAGE 9 ---
+DEDICATION
+ Alone we can do so little; together we can do so much.  
+ Helen Keller 
+This publication is wholeheartedly dedicated to the Bear Bull 
+Traders and Peak Capital Trading communities of traders, who 
+went above and beyond to share their personal failures and 
+triumphs with us. Serving Bear Bull Traders and Peak Capital 
+Trading has been the most humbling experience of our lives. 
+Our members  support and willingness to accept us as mentors 
+has made us better traders, authors, and persons in life. 
+Thank you, Bear Bull Traders and Peak Capital Trading. Sincerely, 
+thank you, each and every one of you.
+
+--- PAGE 10 ---
+x
+FOREWORD
+M
+uch like professional sports, trading is a high-perfor -
+mance activity. Traders need to be in their best possible 
+state of mind both emotionally and psychologically, and their 
+cognitive thinking must be free of bias or prejudgment. There 
+is a fine line between calculated risk taking and gambling. 
+Traders need to be aware of and in control of some of the 
+basic and instinctive emotions (such as fear, stress, and anxiety) 
+that have saved humans from dangers through the centuries 
+but can be destructive in modern life. Psychological challenges  
+in trading are not only constrained by our instincts, but also 
+can be affected by the influences of peers, family and society 
+in general. Similar to traffic jams, greed is a by-product of 
+human civilization, and it can be extremely dangerous for 
+traders without a keen understanding of the role and signifi -
+cance money plays in their lives. 
+The technology boom, along with widespread high-speed 
+Internet use, social media, and new devices and apps, has made 
+everyone with even just a passing interest an armchair expert 
+in the world of investing or trading. While the financial markets 
+once belonged exclusively to the elites of Wall Street, today s 
+teenagers are now trading their parents  accounts by utilizing 
+complex financial instruments like Options or Futures. As 
+trading becomes more widespread and more accessible, so do 
+technical knowledge, tools, and platforms for trading. There 
+are now more and more useful resources on trading than ever 
+before. Andrew Aziz has previously authored several books on 
+the technical aspect of trading. However, as he gained more 
+experience, he realized that the silver lining in trading is not in 
+technical knowledge, technology or better computers, but it is 
+in the minds of the traders themselves. That is why he wrote 
+this book to help traders use  mental skills  to maximize their 
+trading performance.  
+
+--- PAGE 11 ---
+xi
+FOREWORD
+I have been working with the Bear Bull Traders and Peak 
+Capital Trading communities as their in-house performance 
+coach/psychologist and have seen the kinds of challenges the 
+trading communities face with the psychological aspects of 
+trading. Andrew organized this book as a compilation of real-  
+life stories from traders. As we read each chapter and learn from 
+each experience, we can empathize with the pain and discom -
+fort that these traders have felt. Andrew is a trader himself, and 
+has personally experienced the emotional and psychological 
+stress associated with sub-optimal and poor trading decisions. 
+This firsthand knowledge has contributed to his success in 
+organizing this book into an easily understood and often enter -
+taining format.
+I hope you enjoy reading this book as much as I have enjoyed 
+writing this foreword.
+Jonathan F. Katz, Ph.D.
+Psychologist / Performance Coach
+Managing Partner
+High Performance Associates
+www.hpa3.com
+November 2020, 
+Austin, Texas 
+
+--- PAGE 12 ---
+xii
+ABOUT THE AUTHORS
+Dr. Jonathan F. Katz is a licensed 
+psychologist and founding partner of High 
+Performance Associates (HPA), a special-
+ized team of performance coaches whose 
+mission is to enhance and maximize the 
+performance of individuals and teams. As 
+an HPA partner, Dr. Katz has served as the 
+performance coach for a broad spectrum of 
+clients in the sports, trading, and business worlds.
+Dr. Andrew Aziz is a Canadian trader and 
+proprietary fund manager at Peak Capital 
+Trading, a Forbes Council member, an 
+investor, and a #1 best-selling author. 
+He has ranked as one of the Amazon top 
+100 best-selling authors in the  Business 
+and Finance   category for over four 
+consecutive years His books on finance and 
+stock market trading have already been published in 
+eight different languages (English, Chinese, Portuguese, Russian, 
+French, Spanish, Vietnamese, and Japanese). 
+An entrepreneur since childhood, Andrew actively invests in 
+FinTech companies related to the development of AI for trading. 
+He is the founder of Bear Bull Traders, an online community of 
+independent day traders that is dedicated to make trading better 
+for everyone. When not at his trading station, Andrew enjoys 
+trail running, climbing, skiing, and high-altitude mountaineer -
+ing. He is currently on a mission to climb the highest volcano 
+and the highest peaks on each of the seven continents.
+
+
+--- PAGE 13 ---
+xiii
+ABOUT THE AUTHORS
+Mike Baehr is the Chief Training Officer at 
+Peak Capital Trading and one of the trading 
+coaches at Bear Bull Traders. Mike previ -
+ously served in the United States Marine 
+Corps, retiring with the rank of Sergeant 
+Major after 23 years of active duty. During 
+his time in the military, he devoted countless 
+hours to teaching, mentoring, and inspiring generations of 
+Marines in areas such as leadership, discipline, and resilience. 
+As Mike began to conquer the learning curve of trading, he soon 
+realized that the skills he taught Marines were also very relevant  
+for traders as they work to master the psychological challenges 
+inherent in trading on the stock market.
+While building the curricula for Peak Capital Trading and 
+Bear Bull Traders, Mike has had the pleasure of collaborating 
+with several different trading psychologists, including Dr. Jonathan 
+F. Katz. With Dr. Katz, Mike has developed a series of trading 
+psychology educational webinars on subjects such as dealing 
+with losses and uncertainty, becoming disciplined, practicing 
+mindfulness, and being resilient. Mike has been happily married 
+for 20 years and has two wonderful children. Outside of trading, 
+he enjoys spending time with his family, volunteering as a soccer 
+referee, and running.
+
+
+--- PAGE 14 ---
+
+
+--- PAGE 15 ---
+xv
+INTRODUCTION:  
+A BOOK FOR  
+(AND BY) TRADERS 
+ Individually, we are one drop. Together, we are an ocean.   
+  Ryunosuke Satoro
+WHY THIS BOOK?
+O
+ver the last several years, I have guided thousands of  
+traders in our Bear Bull Traders community. More recently, 
+I have also been assisting traders in our newly launched propri -
+etary trading firm. Working with some of our veteran traders,  
+we together developed a series of educational materials for  
+new traders that was designed to walk them through the entire 
+trading process from the basics all of the way to some of  
+the best advanced strategies used by the most experienced of trad-
+ers. My goal was to help new traders to be independent thinkers  
+and to adapt to various market conditions. I really believed that 
+our trading material was first class. We made every reasonable 
+effort to keep it current and relevant, and it was constantly being 
+updated with the latest trade examples. Our chatroom and forum 
+were available for novice traders, senior traders, and everyone 
+in-between. Our members could discuss whatever was on their 
+minds and help each other to grow in their trading abilities. I was 
+under the impression that we had everything necessary for a new 
+trader to succeed. And then I read some comments from two of 
+the best new traders in our community. 
+Robert was a trader in Vancouver, Canada whom I had met 
+at the outset of his trading journey. He was a senior manager at 
+
+--- PAGE 16 ---
+xvi
+MASTERING TRADING PSYCHOLOGY
+a major and well-respected consulting firm before he decided 
+to embrace what he had long been passionate about and start 
+a career in trading. He was very smart. He soon learned the 
+trading platform we use, DAS Trader Pro, better than me or 
+anyone else in the chatroom. He was the person to go to if you 
+had any technical questions. I knew we had a rising star. In 
+those days, my friend Brian and I were the only moderators 
+and educators in our community. I was desperately looking 
+for new talent to add to our team, and I became convinced 
+that Robert was that person. I knew that I would soon have 
+him on board as our community s third educator and moder -
+ator. Let s read about his trading experience together, in his 
+own words:
+ This is embarrassing. I was doing so well alternating 
+between real and simulator this whole week. These were 
+my results:
+   Monday: 4 green trades out of 4
+   Tuesday: 3 green trades out of 5 trades
+   Wednesday: 1 green trade out of 1 trade
+   Thursday: 2 green trades out of 2 trades
+Total: 10 green trades out of a total of 12 trades: nice 
+profits, and feeling on top of the world!
+And today it all fell apart in spectacular fashion. I traded 
+like a maniac and finished with a huge loss. It was all a 
+blur, but this is my recollection of the events in question:
+After two small losses 10 minutes after the open, I was a 
+bit shook. Then on my 3rd trade, I made a hotkey mistake 
+
+--- PAGE 17 ---
+xvii
+INTRODUCTION
+and doubled up my position rather than exiting. That 
+ended in a huge loss. Shortly after that, I made another 
+hotkey mistake and took another big hit. I was a psycho-
+logical mess. Rather than walking away, I went on a 
+rampage. I started trading stocks not in play (JD, BABA, 
+MU), and was reckless and vengeful. I said to myself, 
+ Fuck it, let s go!  (literally out loud) and fired away at my 
+hotkeys like there was no tomorrow. By 10:30 AM ET, I 
+was 0 for 7. By noon, I had made 13 trades. When it was 
+all said and done, I had made 20 trades total (not tickets, 
+but trades). Only 2 of them turned out to be winners. 
+Talk about lack of self-control...
+I violated every single rule that I had been following reli-
+giously all week. I stopped caring about those A+ setups 
+and traded anything that looked marginally good. And 
+since SPY was a roller coaster today, I got destroyed by 
+questionable entries and  make-believe  strategies. I kept 
+trading the same stocks over and over, even after admit -
+ting they were not in play. I was trading like it was going 
+out of style. I thought I could outsmart the market and get 
+back at it. It wasn t even about the money anymore. The 
+losses were a foregone conclusion and had evaporated to 
+currency heaven.
+The sad part about this whole tirade was that I knew  
+I was breaking the rules while violating them and I 
+didn t give a damn about it. In the moment, I turned into 
+the Incredible Hulk and everything switched to autopi -
+lot mode. I smashed at my keyboard like a savage. 
+Everything I had learned up to this point in my (short-
+lived) trading career was thrown out the window. I had 
+literally unleashed an animal that I had no control of. 
+I ve never experienced such poor self-discipline in my 
+normal life ever.
+
+--- PAGE 18 ---
+xviii
+MASTERING TRADING PSYCHOLOGY
+Today was a reminder of how fragile the trading mindset 
+can be. All it takes is one moment a FILG one [Fuck it, 
+let s go] to send you spiraling out of control. All of these 
+rules and checklists I had been adhering to were useless 
+in the face of such madness. They were nothing but delicate 
+paper walls I had erected to trick myself into believing 
+that my emotions were in check. They came crumbling 
+down under the slightest pressure. It was all an illusion; 
+I was delusional.
+I have a lot of reflecting and contemplating to do this 
+weekend. I might take a break from trading to rebuild my 
+psyche. Maybe I ll visit a monastery to cleanse myself of 
+all these trading sins. But first I need to forgive myself. 
+Now I m just rambling like a fool.
+Thanks for reading, and remember don t trade like a 
+crackhead.
+/rant 
+I was shocked. I was his trading educator and mentor. What 
+could I have done better? I could not get that question out of my 
+mind. 
+Another trader, who I will call  Trader Siri,  was a senior 
+engineer in a giant Silicon Valley high-tech company, and he was 
+also my student. Since he was living on the West Coast and in 
+the Pacific Time Zone, he wanted to trade in the mornings and 
+be at work around 10:00 a.m. Similar to Robert, he was smart 
+and very motivated about trading. I was proud that we had him 
+in our class. A few weeks after he graduated from his training, 
+he began live trading, Trader Siri emailed me, and I was very 
+much caught off guard by his comments. Again. Let s also read 
+his story:
+
+--- PAGE 19 ---
+xix
+INTRODUCTION
+ Hi Andrew,
+I traded very badly and blew up half of my account. My 
+main problems were -
+1)  Fear and carelessness in cycles 
+2)  Bad position sizing. (Initially I went small size 100 
+shares. But commissions were beating me up. In my 
+initial days I was having net loss although I realized 
+profit in the trades. Then I wanted to double the 
+size and reduce scaling out but that made it worse 
+when I entered the wrong trade.)
+3)  Revenge Trading sometimes I opened the termi -
+nal in the afternoon just to watch the market, but I 
+ended up trading and made bigger and bigger losses
+4)  A few times I did mirror trading by copying some -
+one out of desperation, but I did not plan my share 
+size correctly
+I plan to take a little time off and study more, and get my 
+psychology right. I made known mistakes, which is why 
+I am more frustrated and angry with myself.
+I thought trading was going to be easy and I knew all the 
+basics, but in reality I managed risk poorly. I will work on 
+this, and I hope my next attempt will be better.
+Temporarily I will unsubscribe from the chat room   
+I am confused and want to take some time. I will join 
+back shortly. 
+Thanks much.
+Regards,
+Siri 
+
+--- PAGE 20 ---
+xx
+MASTERING TRADING PSYCHOLOGY
+What was going on? What went wrong? 
+It is not difficult to understand after reading these comments 
+that the problem these talented new traders encountered was 
+not because of their technical knowledge, their account size, 
+or their tools and platform. It was their psychology of trading. 
+Not only do traders need sound technical skills and money 
+management knowledge, they also need the right psychology 
+to put their knowledge and skills into profitable practice.
+Stories like those told by Trader Siri and Robert are not 
+uncommon. When I asked the traders in our community to share 
+their thoughts on this issue, I received many similar stories. 
+Here are two of them.
+Ryan wrote to me:
+ My name is Ryan. Every morning I practice simulation 
+trading. I m still in a learning process, and I would like 
+to expand my knowledge in day trading. Not long ago, 
+I blew up my account badly in option trading due to my 
+greed, lack of self-discipline and very limited knowledge  
+of how the stock market moves. All of my money in the 
+bank is gone, which includes my saving and CD [certif -
+icate of deposit] accounts. I am still very upset with 
+myself, and I wish I had never done anything crazy 
+like that. I really want a second chance to get that 
+money back. I want to be the best trader. 
+Peter s story was even more shocking. He wrote to me:
+ I recently began trading cryptocurrencies and during 
+one month I made $70,000 and quickly proceeded to 
+lose it all! At the time, the cryptocurrency market was 
+
+
+... (Showing 20/408 pages)

@@ -1,0 +1,67 @@
+{
+  "agents": {
+    "list": [
+      {
+        "id": "main",
+        "default": true,
+        "heartbeat": {
+          "every": "30m",
+          "model": "anthropic/claude-3-5-haiku-20241022"
+        },
+        "subagents": {
+          "allowAgents": [
+            "dax",
+            "bobby",
+            "wendy",
+            "paula",
+            "tony",
+            "anders",
+            "remy",
+            "dwight"
+          ]
+        }
+      },
+      {
+        "id": "bobby",
+        "workspace": "C:\\Users\\derek\\clawd-bobby"
+      },
+      {
+        "id": "wendy",
+        "workspace": "C:\\Users\\derek\\clawd-wendy"
+      },
+      {
+        "id": "anders",
+        "workspace": "C:\\Users\\derek\\clawd-anders"
+      },
+      {
+        "id": "dwight",
+        "workspace": "C:\\Users\\derek\\clawd-dwight"
+      },
+      {
+        "id": "tony",
+        "workspace": "C:\\Users\\derek\\clawd-tony"
+      },
+      {
+        "id": "remy",
+        "workspace": "C:\\Users\\derek\\clawd-remy"
+      },
+      {
+        "id": "dax",
+        "workspace": "C:\\Users\\derek\\clawd-dax"
+      },
+      {
+        "id": "paula",
+        "workspace": "C:\\Users\\derek\\clawd-paula",
+        "model": {
+          "primary": "anthropic/claude-opus-4-6",
+          "fallbacks": []
+        },
+        "models": {
+          "anthropic/claude-opus-4-6": {
+            "alias": "opus"
+          }
+        }
+      }
+    ]
+  }
+}
