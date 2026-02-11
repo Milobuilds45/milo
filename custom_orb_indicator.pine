@@ -1,0 +1,781 @@
+//@version=6
+indicator("Custom ORB with 4 MAs", shorttitle = "Custom ORB", overlay = true, max_lines_count = 500, max_labels_count = 500, max_boxes_count = 500)
+
+//---------------------------------------------------------------------------------------------------------------------}
+//INPUTS
+//---------------------------------------------------------------------------------------------------------------------{
+
+//Historical Display
+showHist = input.bool(true, title = "Show Historical Data", group = "Historical Display", tooltip = "Displays All Data from Previous Sessions")
+
+//Opening Range
+orTF = input.timeframe("30", title = "Time Period", group = "Opening Range", tooltip = "Sets the Length of Time used for determining Opening Range.")
+minRangeThreshold = input.float(0.50, title = "Minimum Range Threshold", minval=0.01, maxval=5.0, step=0.01, group = "Opening Range", tooltip = "Minimum OR width required to draw fib extensions")
+
+//Custom Range
+crTog = input.bool(false, title = "Enable Custom Range", inline = "Custom", group = "Custom Range")
+crSesh = input.session("0930-0945", title = "Session", inline = "Custom", group = "Custom Range")
+tz = input.string("UTC-5", title = "Timezone", group = "Custom Range", inline = "Custom", options = ["UTC-10", "UTC-8", "UTC-7", "UTC-6", "UTC-5", "UTC-4", "UTC-3", "UTC+0", "UTC+1", "UTC+2", "UTC+3", "UTC+3:30", "UTC+4", "UTC+5", "UTC+5:30", "UTC+5:45", "UTC+6","UTC+6:30", "UTC+7", "UTC+8", "UTC+9", "UTC+9:30", "UTC+10", "UTC+11", "UTC+12", "UTC+12:45", "UTC+13"])
+
+//Session Moving Averages (Up to 4)
+ma1Tog = input.bool(false, title = "MA 1", inline = "MA1", group = "Session Moving Averages")
+ma1Len = input.int(20, title = "", inline = "MA1", group = "Session Moving Averages")
+ma1Type = input.string("EMA", title = "", options=["SMA", "EMA", "RMA", "WMA", "VWMA"], inline = "MA1", group = "Session Moving Averages")
+ma1Color = input.color(color.orange, title = "", inline = "MA1", group = "Session Moving Averages")
+
+ma2Tog = input.bool(false, title = "MA 2", inline = "MA2", group = "Session Moving Averages")
+ma2Len = input.int(50, title = "", inline = "MA2", group = "Session Moving Averages")
+ma2Type = input.string("EMA", title = "", options=["SMA", "EMA", "RMA", "WMA", "VWMA"], inline = "MA2", group = "Session Moving Averages")
+ma2Color = input.color(color.blue, title = "", inline = "MA2", group = "Session Moving Averages")
+
+ma3Tog = input.bool(false, title = "MA 3", inline = "MA3", group = "Session Moving Averages")
+ma3Len = input.int(100, title = "", inline = "MA3", group = "Session Moving Averages")
+ma3Type = input.string("EMA", title = "", options=["SMA", "EMA", "RMA", "WMA", "VWMA"], inline = "MA3", group = "Session Moving Averages")
+ma3Color = input.color(color.purple, title = "", inline = "MA3", group = "Session Moving Averages")
+
+ma4Tog = input.bool(false, title = "MA 4", inline = "MA4", group = "Session Moving Averages")
+ma4Len = input.int(200, title = "", inline = "MA4", group = "Session Moving Averages")
+ma4Type = input.string("EMA", title = "", options=["SMA", "EMA", "RMA", "WMA", "VWMA"], inline = "MA4", group = "Session Moving Averages")
+ma4Color = input.color(color.yellow, title = "", inline = "MA4", group = "Session Moving Averages")
+
+//Fibonacci Levels
+fibMode = input.string(".5 - .618 Only", title = "Display Mode", options = [".5 - .618 Only", ".382 - .5 Only", "All Three Levels"], group = "Fibonacci Levels", tooltip = "Choose which Fibonacci zones to display")
+fibBoxColor = input.color(color.new(#2962FF,70), title = "Fib Box Color", group = "Fibonacci Levels")
+
+//Fibonacci Extension Levels
+showFibExtLabels = input.bool(true, title = "Show Level Labels", group = "Fibonacci Extensions", inline = "labels")
+showFibExtPrices = input.bool(true, title = "Show Prices", group = "Fibonacci Extensions", inline = "labels")
+fibExtTextSize = str.lower(input.string("Normal", title = "Label Size", options = ["Tiny","Small","Normal","Large","Huge"], group = "Fibonacci Extensions"))
+fibExtLabelSide = input.string("Right", title = "Label Position", options = ["Left", "Right"], group = "Fibonacci Extensions")
+
+//Fibonacci Extension Zones
+showFibExtZones = input.bool(false, title = "Show Extension Zones", group = "Fibonacci Extension Zones")
+fibExtZoneMode = input.string(".5 - .618 Only", title = "Zone Display Mode", options = [".5 - .618 Only", ".382 - .5 Only", "All Three Levels"], group = "Fibonacci Extension Zones")
+fibExtZoneColor_pos = input.color(color.new(color.blue, 85), title = "Positive Zone Color", group = "Fibonacci Extension Zones")
+fibExtZoneColor_neg = input.color(color.new(color.red, 85), title = "Negative Zone Color", group = "Fibonacci Extension Zones")
+
+//Base Fib Levels
+show_fib_0 = input.bool(true, title = "", inline = "fib0", group = "Fibonacci Extensions")
+fibExt0_color = input.color(color.new(color.gray, 0), title = "0.0 (ORL)", group = "Fibonacci Extensions", inline = "fib0")
+show_fib_1 = input.bool(true, title = "", inline = "fib1", group = "Fibonacci Extensions")
+fibExt1_color = input.color(color.new(color.gray, 0), title = "1.0 (ORH)", group = "Fibonacci Extensions", inline = "fib1")
+
+//Positive Extensions
+show_pos_0618 = input.bool(true, title = "", inline = "pos0618", group = "Fibonacci Extensions")
+fibExt0618_pos = input.color(color.blue, title = "+0.618", group = "Fibonacci Extensions", inline = "pos0618")
+show_pos_1618 = input.bool(true, title = "", inline = "pos1", group = "Fibonacci Extensions")
+fibExt1618_pos = input.color(color.blue, title = "+1.618", group = "Fibonacci Extensions", inline = "pos1")
+show_pos_2618 = input.bool(true, title = "", inline = "pos2", group = "Fibonacci Extensions")
+fibExt2618_pos = input.color(color.blue, title = "+2.618", group = "Fibonacci Extensions", inline = "pos2")
+show_pos_3618 = input.bool(true, title = "", inline = "pos3", group = "Fibonacci Extensions")
+fibExt3618_pos = input.color(color.blue, title = "+3.618", group = "Fibonacci Extensions", inline = "pos3")
+show_pos_4618 = input.bool(false, title = "", inline = "pos4", group = "Fibonacci Extensions")
+fibExt4618_pos = input.color(color.blue, title = "+4.618", group = "Fibonacci Extensions", inline = "pos4")
+
+//Negative Extensions
+show_neg_0618 = input.bool(true, title = "", inline = "neg0618", group = "Fibonacci Extensions")
+fibExt0618_neg = input.color(color.red, title = "-0.618", group = "Fibonacci Extensions", inline = "neg0618")
+show_neg_1618 = input.bool(true, title = "", inline = "neg1", group = "Fibonacci Extensions")
+fibExt1618_neg = input.color(color.red, title = "-1.618", group = "Fibonacci Extensions", inline = "neg1")
+show_neg_2618 = input.bool(true, title = "", inline = "neg2", group = "Fibonacci Extensions")
+fibExt2618_neg = input.color(color.red, title = "-2.618", group = "Fibonacci Extensions", inline = "neg2")
+show_neg_3618 = input.bool(true, title = "", inline = "neg3", group = "Fibonacci Extensions")
+fibExt3618_neg = input.color(color.red, title = "-3.618", group = "Fibonacci Extensions", inline = "neg3")
+show_neg_4618 = input.bool(false, title = "", inline = "neg4", group = "Fibonacci Extensions")
+fibExt4618_neg = input.color(color.red, title = "-4.618", group = "Fibonacci Extensions", inline = "neg4")
+
+//Dashboard Settings
+showDashboard = input.bool(false, "Show Dashboard", group="Dashboard Settings")
+dashPosition = input.string("top_right", "Dashboard Position", options=["top_left", "top_center", "top_right", "middle_left", "middle_center", "middle_right", "bottom_left", "bottom_center", "bottom_right"], group="Dashboard Settings")
+dashSize = input.string("normal", "Dashboard Size", options=["small", "normal", "large"], group="Dashboard Settings")
+colorScheme = input.string("dark_bg", "Color Scheme", options=["dark_bg", "black_bg", "light_bg"], group="Dashboard Settings")
+volHighThreshold = input.float(1.15, "High Volume Threshold", minval=1.0, maxval=2.0, step=0.05, group="Dashboard Settings", tooltip="Volume above this multiple of the 20-bar average shows as HIGH")
+volLowThreshold = input.float(0.7, "Low Volume Threshold", minval=0.1, maxval=1.0, step=0.05, group="Dashboard Settings", tooltip="Volume below this multiple of the 20-bar average shows as LOW")
+
+//Style
+green = input.color(color.new(#089981,60), title = "Bull Color", group = "Style", inline = "Bull")
+greenFill = input.color(color.new(#089981,80), title = "Bull Fill", group = "Style", inline = "Bull")
+red = input.color(color.new(#f23645,60), title = "Bear Color", group = "Style", inline = "Bear")
+redFill = input.color(color.new(#f23645,80), title = "Bear Fill", group = "Style", inline = "Bear")
+orColor = input.color(#787b86, title = "OR Levels Color", group = "Style", inline = "Range")
+orFillColor = input.color(color.new(color.gray,60), title = "OR Fill Color", group = "Style", inline = "Range")
+txtSize = str.lower(input.string("Small", title = "Text Size", options = ["Tiny","Small","Normal","Large","Huge"], group = "Style"))
+invis = color.rgb(0,0,0,100)
+
+//---------------------------------------------------------------------------------------------------------------------}
+//ERROR CHECKING
+//---------------------------------------------------------------------------------------------------------------------{
+
+if timeframe.in_seconds(timeframe.period) >= timeframe.in_seconds("D")
+    runtime.error("Timeframe is too High! Please Reduce Timeframe to be Less-Than 1 Day.")
+
+//---------------------------------------------------------------------------------------------------------------------}
+//FUNCTIONS
+//---------------------------------------------------------------------------------------------------------------------{
+
+fz(_val) => _val == 0 ? 1 : _val
+
+day_ma(_start,_type,s,l) =>
+    bs_nd = fz(ta.barssince(_start))
+    v_len = bs_nd < l?bs_nd:l
+    var float ma = na
+    if _type == "EMA"
+        k = 2/(v_len + 1)
+        ma := (s*k) + (nz(ma[1])*(1-k))
+    if _type == "RMA"
+        a = (1/v_len)
+        ma := a * s + (1 - a) * nz(ma[1])
+    if _type == "SMA"
+        ma := ta.sma(s,v_len)
+    if _type == "WMA"
+        ma := ta.wma(s,v_len)
+    if _type == "VWMA"
+        ma := ta.vwma(s,v_len)
+    ma
+
+//---------------------------------------------------------------------------------------------------------------------}
+//UDTs
+//---------------------------------------------------------------------------------------------------------------------{
+
+type target
+    line ln
+    label lab
+
+//---------------------------------------------------------------------------------------------------------------------}
+//VARIABLES
+//---------------------------------------------------------------------------------------------------------------------{
+
+var bool or_sesh = false
+var bool or_token = false
+var float orh = na
+var float orl = na
+var float prev_orm = na
+var int day_dir = 0
+var box or_bx = na
+var target h_ln = target.new(na,na)
+var target l_ln = target.new(na,na)
+var box fib_bx1 = na
+var box fib_bx2 = na
+
+//Fibonacci Extension Lines and Labels
+var line fib_ext_0 = na
+var line fib_ext_1 = na
+var line fib_ext_pos_0618 = na
+var line fib_ext_pos_1618 = na
+var line fib_ext_pos_2618 = na
+var line fib_ext_pos_3618 = na
+var line fib_ext_pos_4618 = na
+var line fib_ext_neg_0618 = na
+var line fib_ext_neg_1618 = na
+var line fib_ext_neg_2618 = na
+var line fib_ext_neg_3618 = na
+var line fib_ext_neg_4618 = na
+
+var label fib_ext_0_lab = na
+var label fib_ext_1_lab = na
+var label fib_ext_pos_0618_lab = na
+var label fib_ext_pos_1618_lab = na
+var label fib_ext_pos_2618_lab = na
+var label fib_ext_pos_3618_lab = na
+var label fib_ext_pos_4618_lab = na
+var label fib_ext_neg_0618_lab = na
+var label fib_ext_neg_1618_lab = na
+var label fib_ext_neg_2618_lab = na
+var label fib_ext_neg_3618_lab = na
+var label fib_ext_neg_4618_lab = na
+
+//Fibonacci Extension Zone Boxes
+var box fib_ext_zone0_pos_a = na
+var box fib_ext_zone0_pos_b = na
+var box fib_ext_zone1_pos_a = na
+var box fib_ext_zone1_pos_b = na
+var box fib_ext_zone2_pos_a = na
+var box fib_ext_zone2_pos_b = na
+var box fib_ext_zone3_pos_a = na
+var box fib_ext_zone3_pos_b = na
+var box fib_ext_zone0_neg_a = na
+var box fib_ext_zone0_neg_b = na
+var box fib_ext_zone1_neg_a = na
+var box fib_ext_zone1_neg_b = na
+var box fib_ext_zone2_neg_a = na
+var box fib_ext_zone2_neg_b = na
+var box fib_ext_zone3_neg_a = na
+var box fib_ext_zone3_neg_b = na
+
+//---------------------------------------------------------------------------------------------------------------------}
+//CALCULATIONS
+//---------------------------------------------------------------------------------------------------------------------{
+
+orm = math.avg(orh,orl)
+orw = math.abs(orh-orl)
+
+//Establishing When the OR Session is
+new_tf = timeframe.change(orTF)
+if crTog
+    or_sesh := not na(time(timeframe.period, crSesh, tz))
+else
+    if session.isfirstbar
+        or_sesh := true
+    else if not session.isfirstbar and new_tf
+        or_sesh := false
+
+or_start = or_sesh and not or_sesh[1]
+or_end = or_sesh[1] and not or_sesh
+
+//On Start of OR Session
+if or_start
+    if showHist == false
+        or_bx.delete()
+        h_ln.ln.delete()
+        l_ln.ln.delete()
+        h_ln.lab.delete()
+        l_ln.lab.delete()
+        fib_bx1.delete()
+        fib_bx2.delete()
+        
+        //Delete all fib extension objects
+        fib_ext_0.delete()
+        fib_ext_1.delete()
+        fib_ext_pos_0618.delete()
+        fib_ext_pos_1618.delete()
+        fib_ext_pos_2618.delete()
+        fib_ext_pos_3618.delete()
+        fib_ext_pos_4618.delete()
+        fib_ext_neg_0618.delete()
+        fib_ext_neg_1618.delete()
+        fib_ext_neg_2618.delete()
+        fib_ext_neg_3618.delete()
+        fib_ext_neg_4618.delete()
+        
+        //Delete all labels
+        fib_ext_0_lab.delete()
+        fib_ext_1_lab.delete()
+        fib_ext_pos_0618_lab.delete()
+        fib_ext_pos_1618_lab.delete()
+        fib_ext_pos_2618_lab.delete()
+        fib_ext_pos_3618_lab.delete()
+        fib_ext_pos_4618_lab.delete()
+        fib_ext_neg_0618_lab.delete()
+        fib_ext_neg_1618_lab.delete()
+        fib_ext_neg_2618_lab.delete()
+        fib_ext_neg_3618_lab.delete()
+        fib_ext_neg_4618_lab.delete()
+        
+        //Delete all zone boxes
+        fib_ext_zone0_pos_a.delete()
+        fib_ext_zone0_pos_b.delete()
+        fib_ext_zone1_pos_a.delete()
+        fib_ext_zone1_pos_b.delete()
+        fib_ext_zone2_pos_a.delete()
+        fib_ext_zone2_pos_b.delete()
+        fib_ext_zone3_pos_a.delete()
+        fib_ext_zone3_pos_b.delete()
+        fib_ext_zone0_neg_a.delete()
+        fib_ext_zone0_neg_b.delete()
+        fib_ext_zone1_neg_a.delete()
+        fib_ext_zone1_neg_b.delete()
+        fib_ext_zone2_neg_a.delete()
+        fib_ext_zone2_neg_b.delete()
+        fib_ext_zone3_neg_a.delete()
+        fib_ext_zone3_neg_b.delete()
+    
+    orh := high
+    orl := low
+    prev_orm := orm[1]
+    or_bx := box.new(bar_index,high,bar_index,low, bgcolor = orFillColor, border_width = 0)
+    or_token := false
+
+//Running while OR Session is Live
+if or_sesh
+    if high > orh
+        orh := high
+    if low < orl
+        orl := low
+    or_bx.set_top(orh)
+    or_bx.set_bottom(orl)
+    or_bx.set_right(bar_index)
+    if orh != orl
+        or_token := true
+
+//On End of OR Session
+if or_end and or_token
+    h_ln := target.new(line.new(bar_index,orh,bar_index,orh, color = orColor),label.new(bar_index,orh,text = "ORH",tooltip = str.tostring(orh,format.mintick), style = label.style_label_left, color = invis, textcolor = color.new(orColor,0), size = txtSize))
+    l_ln := target.new(line.new(bar_index,orl,bar_index,orl, color = orColor),label.new(bar_index,orl,text = "ORL",tooltip = str.tostring(orl,format.mintick), style = label.style_label_left, color = invis, textcolor = color.new(orColor,0), size = txtSize))
+    
+    // Only draw fibonacci levels if range meets minimum threshold
+    if orw >= minRangeThreshold
+        //Calculate Fibonacci levels
+        fib_382 = orl + (orw * 0.382)
+        fib_50 = orl + (orw * 0.5)
+        fib_618 = orl + (orw * 0.618)
+        
+        //Draw Fibonacci boxes based on selected mode
+        if fibMode == ".5 - .618 Only"
+            fib_bx1 := box.new(bar_index, fib_618, bar_index, fib_50, bgcolor = fibBoxColor, border_width = 0)
+        else if fibMode == ".382 - .5 Only"
+            fib_bx1 := box.new(bar_index, fib_50, bar_index, fib_382, bgcolor = fibBoxColor, border_width = 0)
+        else if fibMode == "All Three Levels"
+            fib_bx1 := box.new(bar_index, fib_618, bar_index, fib_50, bgcolor = fibBoxColor, border_width = 0)
+            fib_bx2 := box.new(bar_index, fib_50, bar_index, fib_382, bgcolor = fibBoxColor, border_width = 0)
+        
+        //Draw Fibonacci Extension Levels
+        //Base levels (0 and 1)
+        if show_fib_0
+            fib_ext_0 := line.new(bar_index, orl, bar_index, orl, color = fibExt0_color, width = 1)
+        if show_fib_1
+            fib_ext_1 := line.new(bar_index, orh, bar_index, orh, color = fibExt1_color, width = 1)
+        
+        //Positive levels (above ORH)
+        if show_pos_0618
+            level_price = orh + (orw * 0.618)
+            fib_ext_pos_0618 := line.new(bar_index, level_price, bar_index, level_price, color = fibExt0618_pos, width = 2)
+            if showFibExtLabels or showFibExtPrices
+                labelText = (showFibExtLabels ? "+0.618" : "") + (showFibExtLabels and showFibExtPrices ? " (" : "") + (showFibExtPrices ? str.tostring(level_price, format.mintick) : "") + (showFibExtLabels and showFibExtPrices ? ")" : "")
+                fib_ext_pos_0618_lab := label.new(bar_index, level_price, text = labelText, style = label.style_label_down, color = invis, textcolor = fibExt0618_pos, size = fibExtTextSize)
+        
+        if show_pos_1618
+            level_price = orh + (orw * 1.618)
+            fib_ext_pos_1618 := line.new(bar_index, level_price, bar_index, level_price, color = fibExt1618_pos, width = 2)
+            if showFibExtLabels or showFibExtPrices
+                labelText = (showFibExtLabels ? "+1.618" : "") + (showFibExtLabels and showFibExtPrices ? " (" : "") + (showFibExtPrices ? str.tostring(level_price, format.mintick) : "") + (showFibExtLabels and showFibExtPrices ? ")" : "")
+                fib_ext_pos_1618_lab := label.new(bar_index, level_price, text = labelText, style = label.style_label_down, color = invis, textcolor = fibExt1618_pos, size = fibExtTextSize)
+        
+        if show_pos_2618
+            level_price = orh + (orw * 2.618)
+            fib_ext_pos_2618 := line.new(bar_index, level_price, bar_index, level_price, color = fibExt2618_pos, width = 2)
+            if showFibExtLabels or showFibExtPrices
+                labelText = (showFibExtLabels ? "+2.618" : "") + (showFibExtLabels and showFibExtPrices ? " (" : "") + (showFibExtPrices ? str.tostring(level_price, format.mintick) : "") + (showFibExtLabels and showFibExtPrices ? ")" : "")
+                fib_ext_pos_2618_lab := label.new(bar_index, level_price, text = labelText, style = label.style_label_down, color = invis, textcolor = fibExt2618_pos, size = fibExtTextSize)
+        
+        if show_pos_3618
+            level_price = orh + (orw * 3.618)
+            fib_ext_pos_3618 := line.new(bar_index, level_price, bar_index, level_price, color = fibExt3618_pos, width = 2)
+            if showFibExtLabels or showFibExtPrices
+                labelText = (showFibExtLabels ? "+3.618" : "") + (showFibExtLabels and showFibExtPrices ? " (" : "") + (showFibExtPrices ? str.tostring(level_price, format.mintick) : "") + (showFibExtLabels and showFibExtPrices ? ")" : "")
+                fib_ext_pos_3618_lab := label.new(bar_index, level_price, text = labelText, style = label.style_label_down, color = invis, textcolor = fibExt3618_pos, size = fibExtTextSize)
+        
+        if show_pos_4618
+            level_price = orh + (orw * 4.618)
+            fib_ext_pos_4618 := line.new(bar_index, level_price, bar_index, level_price, color = fibExt4618_pos, width = 2)
+            if showFibExtLabels or showFibExtPrices
+                labelText = (showFibExtLabels ? "+4.618" : "") + (showFibExtLabels and showFibExtPrices ? " (" : "") + (showFibExtPrices ? str.tostring(level_price, format.mintick) : "") + (showFibExtLabels and showFibExtPrices ? ")" : "")
+                fib_ext_pos_4618_lab := label.new(bar_index, level_price, text = labelText, style = label.style_label_down, color = invis, textcolor = fibExt4618_pos, size = fibExtTextSize)
+        
+        //Negative levels (below ORL)
+        if show_neg_0618
+            level_price = orl - (orw * 0.618)
+            fib_ext_neg_0618 := line.new(bar_index, level_price, bar_index, level_price, color = fibExt0618_neg, width = 2)
+            if showFibExtLabels or showFibExtPrices
+                labelText = (showFibExtLabels ? "-0.618" : "") + (showFibExtLabels and showFibExtPrices ? " (" : "") + (showFibExtPrices ? str.tostring(level_price, format.mintick) : "") + (showFibExtLabels and showFibExtPrices ? ")" : "")
+                fib_ext_neg_0618_lab := label.new(bar_index, level_price, text = labelText, style = label.style_label_up, color = invis, textcolor = fibExt0618_neg, size = fibExtTextSize)
+        
+        if show_neg_1618
+            level_price = orl - (orw * 1.618)
+            fib_ext_neg_1618 := line.new(bar_index, level_price, bar_index, level_price, color = fibExt1618_neg, width = 2)
+            if showFibExtLabels or showFibExtPrices
+                labelText = (showFibExtLabels ? "-1.618" : "") + (showFibExtLabels and showFibExtPrices ? " (" : "") + (showFibExtPrices ? str.tostring(level_price, format.mintick) : "") + (showFibExtLabels and showFibExtPrices ? ")" : "")
+                fib_ext_neg_1618_lab := label.new(bar_index, level_price, text = labelText, style = label.style_label_up, color = invis, textcolor = fibExt1618_neg, size = fibExtTextSize)
+        
+        if show_neg_2618
+            level_price = orl - (orw * 2.618)
+            fib_ext_neg_2618 := line.new(bar_index, level_price, bar_index, level_price, color = fibExt2618_neg, width = 2)
+            if showFibExtLabels or showFibExtPrices
+                labelText = (showFibExtLabels ? "-2.618" : "") + (showFibExtLabels and showFibExtPrices ? " (" : "") + (showFibExtPrices ? str.tostring(level_price, format.mintick) : "") + (showFibExtLabels and showFibExtPrices ? ")" : "")
+                fib_ext_neg_2618_lab := label.new(bar_index, level_price, text = labelText, style = label.style_label_up, color = invis, textcolor = fibExt2618_neg, size = fibExtTextSize)
+        
+        if show_neg_3618
+            level_price = orl - (orw * 3.618)
+            fib_ext_neg_3618 := line.new(bar_index, level_price, bar_index, level_price, color = fibExt3618_neg, width = 2)
+            if showFibExtLabels or showFibExtPrices
+                labelText = (showFibExtLabels ? "-3.618" : "") + (showFibExtLabels and showFibExtPrices ? " (" : "") + (showFibExtPrices ? str.tostring(level_price, format.mintick) : "") + (showFibExtLabels and showFibExtPrices ? ")" : "")
+                fib_ext_neg_3618_lab := label.new(bar_index, level_price, text = labelText, style = label.style_label_up, color = invis, textcolor = fibExt3618_neg, size = fibExtTextSize)
+        
+        if show_neg_4618
+            level_price = orl - (orw * 4.618)
+            fib_ext_neg_4618 := line.new(bar_index, level_price, bar_index, level_price, color = fibExt4618_neg, width = 2)
+            if showFibExtLabels or showFibExtPrices
+                labelText = (showFibExtLabels ? "-4.618" : "") + (showFibExtLabels and showFibExtPrices ? " (" : "") + (showFibExtPrices ? str.tostring(level_price, format.mintick) : "") + (showFibExtLabels and showFibExtPrices ? ")" : "")
+                fib_ext_neg_4618_lab := label.new(bar_index, level_price, text = labelText, style = label.style_label_up, color = invis, textcolor = fibExt4618_neg, size = fibExtTextSize)
+        
+        //Draw Fibonacci Extension Zone Boxes if enabled
+        if showFibExtZones
+            //Calculate extension level prices
+            ext_pos_0618 = orh + (orw * 0.618)
+            ext_pos_1618 = orh + (orw * 1.618)
+            ext_pos_2618 = orh + (orw * 2.618)
+            ext_pos_3618 = orh + (orw * 3.618)
+            ext_neg_0618 = orl - (orw * 0.618)
+            ext_neg_1618 = orl - (orw * 1.618)
+            ext_neg_2618 = orl - (orw * 2.618)
+            ext_neg_3618 = orl - (orw * 3.618)
+            
+            //Zone 0 Positive (ORH to +0.618)
+            zone0_pos_width = ext_pos_0618 - orh
+            zone0_pos_382 = orh + (zone0_pos_width * 0.382)
+            zone0_pos_50 = orh + (zone0_pos_width * 0.5)
+            zone0_pos_618 = orh + (zone0_pos_width * 0.618)
+            
+            if fibExtZoneMode == ".5 - .618 Only"
+                fib_ext_zone0_pos_a := box.new(bar_index, zone0_pos_618, bar_index, zone0_pos_50, bgcolor = fibExtZoneColor_pos, border_width = 0)
+            else if fibExtZoneMode == ".382 - .5 Only"
+                fib_ext_zone0_pos_a := box.new(bar_index, zone0_pos_50, bar_index, zone0_pos_382, bgcolor = fibExtZoneColor_pos, border_width = 0)
+            else if fibExtZoneMode == "All Three Levels"
+                fib_ext_zone0_pos_a := box.new(bar_index, zone0_pos_618, bar_index, zone0_pos_50, bgcolor = fibExtZoneColor_pos, border_width = 0)
+                fib_ext_zone0_pos_b := box.new(bar_index, zone0_pos_50, bar_index, zone0_pos_382, bgcolor = fibExtZoneColor_pos, border_width = 0)
+            
+            //Zone 1 Positive (+0.618 to +1.618)
+            zone1_pos_width = ext_pos_1618 - ext_pos_0618
+            zone1_pos_382 = ext_pos_0618 + (zone1_pos_width * 0.382)
+            zone1_pos_50 = ext_pos_0618 + (zone1_pos_width * 0.5)
+            zone1_pos_618 = ext_pos_0618 + (zone1_pos_width * 0.618)
+            
+            if fibExtZoneMode == ".5 - .618 Only"
+                fib_ext_zone1_pos_a := box.new(bar_index, zone1_pos_618, bar_index, zone1_pos_50, bgcolor = fibExtZoneColor_pos, border_width = 0)
+            else if fibExtZoneMode == ".382 - .5 Only"
+                fib_ext_zone1_pos_a := box.new(bar_index, zone1_pos_50, bar_index, zone1_pos_382, bgcolor = fibExtZoneColor_pos, border_width = 0)
+            else if fibExtZoneMode == "All Three Levels"
+                fib_ext_zone1_pos_a := box.new(bar_index, zone1_pos_618, bar_index, zone1_pos_50, bgcolor = fibExtZoneColor_pos, border_width = 0)
+                fib_ext_zone1_pos_b := box.new(bar_index, zone1_pos_50, bar_index, zone1_pos_382, bgcolor = fibExtZoneColor_pos, border_width = 0)
+                
+            //Zone 2 Positive (+1.618 to +2.618)
+            zone2_pos_width = ext_pos_2618 - ext_pos_1618
+            zone2_pos_382 = ext_pos_1618 + (zone2_pos_width * 0.382)
+            zone2_pos_50 = ext_pos_1618 + (zone2_pos_width * 0.5)
+            zone2_pos_618 = ext_pos_1618 + (zone2_pos_width * 0.618)
+            
+            if fibExtZoneMode == ".5 - .618 Only"
+                fib_ext_zone2_pos_a := box.new(bar_index, zone2_pos_618, bar_index, zone2_pos_50, bgcolor = fibExtZoneColor_pos, border_width = 0)
+            else if fibExtZoneMode == ".382 - .5 Only"
+                fib_ext_zone2_pos_a := box.new(bar_index, zone2_pos_50, bar_index, zone2_pos_382, bgcolor = fibExtZoneColor_pos, border_width = 0)
+            else if fibExtZoneMode == "All Three Levels"
+                fib_ext_zone2_pos_a := box.new(bar_index, zone2_pos_618, bar_index, zone2_pos_50, bgcolor = fibExtZoneColor_pos, border_width = 0)
+                fib_ext_zone2_pos_b := box.new(bar_index, zone2_pos_50, bar_index, zone2_pos_382, bgcolor = fibExtZoneColor_pos, border_width = 0)
+            
+            //Zone 3 Positive (+2.618 to +3.618)
+            zone3_pos_width = ext_pos_3618 - ext_pos_2618
+            zone3_pos_382 = ext_pos_2618 + (zone3_pos_width * 0.382)
+            zone3_pos_50 = ext_pos_2618 + (zone3_pos_width * 0.5)
+            zone3_pos_618 = ext_pos_2618 + (zone3_pos_width * 0.618)
+            
+            if fibExtZoneMode == ".5 - .618 Only"
+                fib_ext_zone3_pos_a := box.new(bar_index, zone3_pos_618, bar_index, zone3_pos_50, bgcolor = fibExtZoneColor_pos, border_width = 0)
+            else if fibExtZoneMode == ".382 - .5 Only"
+                fib_ext_zone3_pos_a := box.new(bar_index, zone3_pos_50, bar_index, zone3_pos_382, bgcolor = fibExtZoneColor_pos, border_width = 0)
+            else if fibExtZoneMode == "All Three Levels"
+                fib_ext_zone3_pos_a := box.new(bar_index, zone3_pos_618, bar_index, zone3_pos_50, bgcolor = fibExtZoneColor_pos, border_width = 0)
+                fib_ext_zone3_pos_b := box.new(bar_index, zone3_pos_50, bar_index, zone3_pos_382, bgcolor = fibExtZoneColor_pos, border_width = 0)
+            
+            //Zone 0 Negative (ORL to -0.618)
+            zone0_neg_width = orl - ext_neg_0618
+            zone0_neg_382 = orl - (zone0_neg_width * 0.382)
+            zone0_neg_50 = orl - (zone0_neg_width * 0.5)
+            zone0_neg_618 = orl - (zone0_neg_width * 0.618)
+            
+            if fibExtZoneMode == ".5 - .618 Only"
+                fib_ext_zone0_neg_a := box.new(bar_index, zone0_neg_50, bar_index, zone0_neg_618, bgcolor = fibExtZoneColor_neg, border_width = 0)
+            else if fibExtZoneMode == ".382 - .5 Only"
+                fib_ext_zone0_neg_a := box.new(bar_index, zone0_neg_382, bar_index, zone0_neg_50, bgcolor = fibExtZoneColor_neg, border_width = 0)
+            else if fibExtZoneMode == "All Three Levels"
+                fib_ext_zone0_neg_a := box.new(bar_index, zone0_neg_50, bar_index, zone0_neg_618, bgcolor = fibExtZoneColor_neg, border_width = 0)
+                fib_ext_zone0_neg_b := box.new(bar_index, zone0_neg_382, bar_index, zone0_neg_50, bgcolor = fibExtZoneColor_neg, border_width = 0)
+            
+            //Zone 1 Negative (-0.618 to -1.618)
+            zone1_neg_width = ext_neg_0618 - ext_neg_1618
+            zone1_neg_382 = ext_neg_0618 - (zone1_neg_width * 0.382)
+            zone1_neg_50 = ext_neg_0618 - (zone1_neg_width * 0.5)
+            zone1_neg_618 = ext_neg_0618 - (zone1_neg_width * 0.618)
+            
+            if fibExtZoneMode == ".5 - .618 Only"
+                fib_ext_zone1_neg_a := box.new(bar_index, zone1_neg_50, bar_index, zone1_neg_618, bgcolor = fibExtZoneColor_neg, border_width = 0)
+            else if fibExtZoneMode == ".382 - .5 Only"
+                fib_ext_zone1_neg_a := box.new(bar_index, zone1_neg_382, bar_index, zone1_neg_50, bgcolor = fibExtZoneColor_neg, border_width = 0)
+            else if fibExtZoneMode == "All Three Levels"
+                fib_ext_zone1_neg_a := box.new(bar_index, zone1_neg_50, bar_index, zone1_neg_618, bgcolor = fibExtZoneColor_neg, border_width = 0)
+                fib_ext_zone1_neg_b := box.new(bar_index, zone1_neg_382, bar_index, zone1_neg_50, bgcolor = fibExtZoneColor_neg, border_width = 0)
+            
+            //Zone 2 Negative (-1.618 to -2.618)
+            zone2_neg_width = ext_neg_1618 - ext_neg_2618
+            zone2_neg_382 = ext_neg_1618 - (zone2_neg_width * 0.382)
+            zone2_neg_50 = ext_neg_1618 - (zone2_neg_width * 0.5)
+            zone2_neg_618 = ext_neg_1618 - (zone2_neg_width * 0.618)
+            
+            if fibExtZoneMode == ".5 - .618 Only"
+                fib_ext_zone2_neg_a := box.new(bar_index, zone2_neg_50, bar_index, zone2_neg_618, bgcolor = fibExtZoneColor_neg, border_width = 0)
+            else if fibExtZoneMode == ".382 - .5 Only"
+                fib_ext_zone2_neg_a := box.new(bar_index, zone2_neg_382, bar_index, zone2_neg_50, bgcolor = fibExtZoneColor_neg, border_width = 0)
+            else if fibExtZoneMode == "All Three Levels"
+                fib_ext_zone2_neg_a := box.new(bar_index, zone2_neg_50, bar_index, zone2_neg_618, bgcolor = fibExtZoneColor_neg, border_width = 0)
+                fib_ext_zone2_neg_b := box.new(bar_index, zone2_neg_382, bar_index, zone2_neg_50, bgcolor = fibExtZoneColor_neg, border_width = 0)
+                
+            //Zone 3 Negative (-2.618 to -3.618)
+            zone3_neg_width = ext_neg_2618 - ext_neg_3618
+            zone3_neg_382 = ext_neg_2618 - (zone3_neg_width * 0.382)
+            zone3_neg_50 = ext_neg_2618 - (zone3_neg_width * 0.5)
+            zone3_neg_618 = ext_neg_2618 - (zone3_neg_width * 0.618)
+            
+            if fibExtZoneMode == ".5 - .618 Only"
+                fib_ext_zone3_neg_a := box.new(bar_index, zone3_neg_50, bar_index, zone3_neg_618, bgcolor = fibExtZoneColor_neg, border_width = 0)
+            else if fibExtZoneMode == ".382 - .5 Only"
+                fib_ext_zone3_neg_a := box.new(bar_index, zone3_neg_382, bar_index, zone3_neg_50, bgcolor = fibExtZoneColor_neg, border_width = 0)
+            else if fibExtZoneMode == "All Three Levels"
+                fib_ext_zone3_neg_a := box.new(bar_index, zone3_neg_50, bar_index, zone3_neg_618, bgcolor = fibExtZoneColor_neg, border_width = 0)
+                fib_ext_zone3_neg_b := box.new(bar_index, zone3_neg_382, bar_index, zone3_neg_50, bgcolor = fibExtZoneColor_neg, border_width = 0)
+    
+    day_dir := orm > prev_orm ? 1 : orm < prev_orm ? -1 : 0
+    linefill.new(h_ln.ln,l_ln.ln, day_dir == 1 ? greenFill : day_dir == -1 ? redFill : invis)
+
+//Running outside of OR Session
+if not or_sesh and or_token
+    h_ln.ln.set_x2(bar_index)
+    l_ln.ln.set_x2(bar_index)
+    h_ln.lab.set_x(bar_index)
+    l_ln.lab.set_x(bar_index)
+    
+    //Extend fib boxes if range is valid
+    if orw >= minRangeThreshold
+        if fibMode == ".5 - .618 Only" or fibMode == ".382 - .5 Only"
+            fib_bx1.set_right(bar_index)
+        else if fibMode == "All Three Levels"
+            fib_bx1.set_right(bar_index)
+            fib_bx2.set_right(bar_index)
+        
+        //Extend Fibonacci Extension Lines
+        if show_fib_0
+            fib_ext_0.set_x2(bar_index)
+        if show_fib_1
+            fib_ext_1.set_x2(bar_index)
+            
+        if show_pos_0618
+            fib_ext_pos_0618.set_x2(bar_index)
+            if (showFibExtLabels or showFibExtPrices) and fibExtLabelSide == "Right"
+                fib_ext_pos_0618_lab.set_x(bar_index)
+        if show_pos_1618
+            fib_ext_pos_1618.set_x2(bar_index)
+            if (showFibExtLabels or showFibExtPrices) and fibExtLabelSide == "Right"
+                fib_ext_pos_1618_lab.set_x(bar_index)
+        if show_pos_2618
+            fib_ext_pos_2618.set_x2(bar_index)
+            if (showFibExtLabels or showFibExtPrices) and fibExtLabelSide == "Right"
+                fib_ext_pos_2618_lab.set_x(bar_index)
+        if show_pos_3618
+            fib_ext_pos_3618.set_x2(bar_index)
+            if (showFibExtLabels or showFibExtPrices) and fibExtLabelSide == "Right"
+                fib_ext_pos_3618_lab.set_x(bar_index)
+        if show_pos_4618
+            fib_ext_pos_4618.set_x2(bar_index)
+            if (showFibExtLabels or showFibExtPrices) and fibExtLabelSide == "Right"
+                fib_ext_pos_4618_lab.set_x(bar_index)
+                
+        if show_neg_0618
+            fib_ext_neg_0618.set_x2(bar_index)
+            if (showFibExtLabels or showFibExtPrices) and fibExtLabelSide == "Right"
+                fib_ext_neg_0618_lab.set_x(bar_index)
+        if show_neg_1618
+            fib_ext_neg_1618.set_x2(bar_index)
+            if (showFibExtLabels or showFibExtPrices) and fibExtLabelSide == "Right"
+                fib_ext_neg_1618_lab.set_x(bar_index)
+        if show_neg_2618
+            fib_ext_neg_2618.set_x2(bar_index)
+            if (showFibExtLabels or showFibExtPrices) and fibExtLabelSide == "Right"
+                fib_ext_neg_2618_lab.set_x(bar_index)
+        if show_neg_3618
+            fib_ext_neg_3618.set_x2(bar_index)
+            if (showFibExtLabels or showFibExtPrices) and fibExtLabelSide == "Right"
+                fib_ext_neg_3618_lab.set_x(bar_index)
+        if show_neg_4618
+            fib_ext_neg_4618.set_x2(bar_index)
+            if (showFibExtLabels or showFibExtPrices) and fibExtLabelSide == "Right"
+                fib_ext_neg_4618_lab.set_x(bar_index)
+        
+        //Extend Fibonacci Extension Zone Boxes
+        if showFibExtZones
+            if fibExtZoneMode == ".5 - .618 Only" or fibExtZoneMode == ".382 - .5 Only"
+                fib_ext_zone0_pos_a.set_right(bar_index)
+                fib_ext_zone1_pos_a.set_right(bar_index)
+                fib_ext_zone2_pos_a.set_right(bar_index)
+                fib_ext_zone3_pos_a.set_right(bar_index)
+                fib_ext_zone0_neg_a.set_right(bar_index)
+                fib_ext_zone1_neg_a.set_right(bar_index)
+                fib_ext_zone2_neg_a.set_right(bar_index)
+                fib_ext_zone3_neg_a.set_right(bar_index)
+            else if fibExtZoneMode == "All Three Levels"
+                fib_ext_zone0_pos_a.set_right(bar_index)
+                fib_ext_zone0_pos_b.set_right(bar_index)
+                fib_ext_zone1_pos_a.set_right(bar_index)
+                fib_ext_zone1_pos_b.set_right(bar_index)
+                fib_ext_zone2_pos_a.set_right(bar_index)
+                fib_ext_zone2_pos_b.set_right(bar_index)
+                fib_ext_zone3_pos_a.set_right(bar_index)
+                fib_ext_zone3_pos_b.set_right(bar_index)
+                fib_ext_zone0_neg_a.set_right(bar_index)
+                fib_ext_zone0_neg_b.set_right(bar_index)
+                fib_ext_zone1_neg_a.set_right(bar_index)
+                fib_ext_zone1_neg_b.set_right(bar_index)
+                fib_ext_zone2_neg_a.set_right(bar_index)
+                fib_ext_zone2_neg_b.set_right(bar_index)
+                fib_ext_zone3_neg_a.set_right(bar_index)
+                fib_ext_zone3_neg_b.set_right(bar_index)
+
+//Calculate All 4 MAs
+ma1 = day_ma(or_start, ma1Type, close, ma1Len)
+ma2 = day_ma(or_start, ma2Type, close, ma2Len)
+ma3 = day_ma(or_start, ma3Type, close, ma3Len)
+ma4 = day_ma(or_start, ma4Type, close, ma4Len)
+
+//---------------------------------------------------------------------------------------------------------------------}
+//DISPLAY
+//---------------------------------------------------------------------------------------------------------------------{
+
+//Plot All 4 MAs
+plot(or_start?na:ma1, style = plot.style_linebr, color = ma1Color, display = ma1Tog?display.all:display.none, title = "MA 1", linewidth = 2)
+plot(or_start?na:ma2, style = plot.style_linebr, color = ma2Color, display = ma2Tog?display.all:display.none, title = "MA 2", linewidth = 2)
+plot(or_start?na:ma3, style = plot.style_linebr, color = ma3Color, display = ma3Tog?display.all:display.none, title = "MA 3", linewidth = 2)
+plot(or_start?na:ma4, style = plot.style_linebr, color = ma4Color, display = ma4Tog?display.all:display.none, title = "MA 4", linewidth = 2)
+
+//---------------------------------------------------------------------------------------------------------------------}
+//DASHBOARD CALCULATIONS
+//---------------------------------------------------------------------------------------------------------------------{
+
+if showDashboard
+    // Moving Averages for dashboard
+    ema9 = ta.ema(close, 9)
+    ema21 = ta.ema(close, 21)
+    vwapValue = ta.vwap(hlc3)
+    
+    // ATR Calculation
+    ticker = ticker.new(syminfo.prefix, syminfo.ticker, session=session.extended)
+    atr = request.security(ticker, "D", ta.atr(14)[1], gaps=barmerge.gaps_off, lookahead=barmerge.lookahead_on)
+    
+    // Daily range
+    dailyHigh = request.security(ticker, "D", high, gaps=barmerge.gaps_off, lookahead=barmerge.lookahead_on)
+    dailyLow = request.security(ticker, "D", low, gaps=barmerge.gaps_off, lookahead=barmerge.lookahead_on)
+    dailyRange = dailyHigh - dailyLow
+    atrPercentage = (dailyRange / atr) * 100
+    atr20 = ta.sma(atr, 20)
+    highATR = atr > atr20 * 1.2
+    
+    // VIX Calculation
+    vixValue = request.security("VIX", timeframe.period, close)
+    
+    // Streak Counter
+    greenCandle = close > open
+    redCandle = close < open
+    var int streakCount = 0
+    var bool streakDirection = true
+    
+    if greenCandle and streakDirection
+        streakCount := streakCount + 1
+    else if greenCandle and not streakDirection
+        streakCount := 1
+        streakDirection := true
+    else if redCandle and not streakDirection
+        streakCount := streakCount + 1
+    else if redCandle and streakDirection
+        streakCount := 1
+        streakDirection := false
+    
+    // Trend Detection
+    emaBull = ema9 > ema21
+    emaBear = ema9 < ema21
+    
+    // Volume Analysis
+    avgVolume = ta.sma(volume, 20)
+    highVolume = volume > avgVolume * volHighThreshold
+    lowVolume = volume < avgVolume * volLowThreshold
+
+//---------------------------------------------------------------------------------------------------------------------}
+//DASHBOARD DISPLAY
+//---------------------------------------------------------------------------------------------------------------------{
+
+    pos = dashPosition == "top_left" ? position.top_left : 
+          dashPosition == "top_center" ? position.top_center : 
+          dashPosition == "top_right" ? position.top_right : 
+          dashPosition == "middle_left" ? position.middle_left : 
+          dashPosition == "middle_center" ? position.middle_center : 
+          dashPosition == "middle_right" ? position.middle_right : 
+          dashPosition == "bottom_left" ? position.bottom_left : 
+          dashPosition == "bottom_center" ? position.bottom_center : 
+          position.bottom_right
+    
+    txtSizeDash = dashSize == "small" ? size.small : dashSize == "large" ? size.large : size.normal
+    bgColor = colorScheme == "black_bg" ? color.new(#000000, 0) : colorScheme == "light_bg" ? color.new(#f0f0f0, 0) : color.new(#1a1a1a, 20)
+    headerColor = colorScheme == "light_bg" ? color.new(#000000, 0) : color.new(#ffffff, 0)
+    neutralColor = colorScheme == "light_bg" ? color.new(#000000, 0) : color.new(#ffffff, 0)
+    frameColor = colorScheme == "black_bg" ? color.new(#ffffff, 30) : colorScheme == "light_bg" ? color.new(#000000, 30) : color.new(#ffffff, 50)
+    
+    // Updated to 10 columns (removed RSI, Position, PC/Gap, Time)
+    var table infoTable = table.new(pos, 10, 2, bgcolor=bgColor, frame_color=frameColor, frame_width=2, border_width=1, border_color=frameColor)
+    
+    if barstate.islast
+        // Headers
+        table.cell(infoTable, 0, 0, "Trend", text_color=headerColor, text_size=txtSizeDash)
+        table.cell(infoTable, 1, 0, "Volume", text_color=headerColor, text_size=txtSizeDash)
+        table.cell(infoTable, 2, 0, "OR High", text_color=headerColor, text_size=txtSizeDash)
+        table.cell(infoTable, 3, 0, "OR Low", text_color=headerColor, text_size=txtSizeDash)
+        table.cell(infoTable, 4, 0, "Range", text_color=headerColor, text_size=txtSizeDash)
+        table.cell(infoTable, 5, 0, "ATR", text_color=headerColor, text_size=txtSizeDash)
+        table.cell(infoTable, 6, 0, "ATR%", text_color=headerColor, text_size=txtSizeDash)
+        table.cell(infoTable, 7, 0, "VIX", text_color=headerColor, text_size=txtSizeDash)
+        table.cell(infoTable, 8, 0, "VWAP", text_color=headerColor, text_size=txtSizeDash)
+        table.cell(infoTable, 9, 0, "Streak", text_color=headerColor, text_size=txtSizeDash)
+        
+        // Values
+        trendText = emaBull ? "↑ BULL" : emaBear ? "↓ BEAR" : "NEUTRAL"
+        trendColor = emaBull ? color.new(#00ff00, 0) : emaBear ? color.new(#ff0000, 0) : neutralColor
+        table.cell(infoTable, 0, 1, trendText, text_color=trendColor, text_size=txtSizeDash)
+        
+        volText = highVolume ? "HIGH" : lowVolume ? "LOW" : "NORM"
+        volColor = highVolume ? color.new(#ffff00, 0) : lowVolume ? color.new(#808080, 0) : neutralColor
+        table.cell(infoTable, 1, 1, volText, text_color=volColor, text_size=txtSizeDash)
+        
+        if or_token
+            table.cell(infoTable, 2, 1, str.tostring(orh, "#.##"), text_color=color.new(#00ff00, 0), text_size=txtSizeDash)
+            table.cell(infoTable, 3, 1, str.tostring(orl, "#.##"), text_color=color.new(#ff0000, 0), text_size=txtSizeDash)
+            
+            // Range validation display
+            if orw < minRangeThreshold
+                table.cell(infoTable, 4, 1, "TOO SMALL", text_color=color.new(#ff0000, 0), text_size=txtSizeDash)
+            else
+                table.cell(infoTable, 4, 1, str.tostring(orw, "#.##"), text_color=color.new(#ffff00, 0), text_size=txtSizeDash)
+        else
+            table.cell(infoTable, 2, 1, "-", text_color=color.new(#808080, 0), text_size=txtSizeDash)
+            table.cell(infoTable, 3, 1, "-", text_color=color.new(#808080, 0), text_size=txtSizeDash)
+            table.cell(infoTable, 4, 1, "-", text_color=color.new(#808080, 0), text_size=txtSizeDash)
+        
+        atrFormatted = (syminfo.type == "futures" or syminfo.type == "index") ? str.tostring(atr, "#.#") : 
+                      (syminfo.type == "crypto") ? str.tostring(atr, "#.##") : 
+                      (atr < 1) ? str.tostring(atr, "#.####") : str.tostring(atr, "#.##")
+        atrText = atrFormatted + (highATR ? " ↑" : "")
+        atrColor = highATR ? color.new(#ff8800, 0) : neutralColor
+        table.cell(infoTable, 5, 1, atrText, text_color=atrColor, text_size=txtSizeDash)
+        
+        atrPercText = str.tostring(atrPercentage, "#.#") + "%"
+        atrPercColor = atrPercentage <= 50 ? color.new(#00ff00, 0) : 
+                      atrPercentage <= 70 ? color.new(#88ff00, 0) : 
+                      atrPercentage <= 90 ? color.new(#ff8800, 0) : 
+                      atrPercentage <= 110 ? color.new(#ff0000, 0) : color.new(#ff00ff, 0)
+        table.cell(infoTable, 6, 1, atrPercText, text_color=atrPercColor, text_size=txtSizeDash)
+        
+        // VIX Display
+        vixText = str.tostring(vixValue, "#.##")
+        vixColor = vixValue < 12 ? color.new(#00ff00, 0) : // Low VIX (complacency)
+                  vixValue < 20 ? neutralColor : // Normal VIX
+                  vixValue < 30 ? color.new(#ff8800, 0) : // Elevated VIX (caution)
+                  color.new(#ff0000, 0) // High VIX (fear/panic)
+        table.cell(infoTable, 7, 1, vixText, text_color=vixColor, text_size=txtSizeDash)
+        
+        // VWAP Position
+        vwapDist = close - vwapValue
+        vwapFormatted = (syminfo.type == "futures" or syminfo.type == "index") ? str.tostring(vwapDist, "#.#") : 
+                       (syminfo.type == "crypto") ? str.tostring(vwapDist, "#.##") : 
+                       (math.abs(vwapDist) < 1) ? str.tostring(vwapDist, "#.####") : str.tostring(vwapDist, "#.##")
+        vwapText = close > vwapValue ? "ABOVE $" + vwapFormatted : "BELOW $" + vwapFormatted
+        vwapColor = close > vwapValue ? color.new(#00ff00, 0) : color.new(#ff0000, 0)
+        table.cell(infoTable, 8, 1, vwapText, text_color=vwapColor, text_size=txtSizeDash)
+        
+        // Streak Counter
+        streakText = streakDirection ? "↑" + str.tostring(streakCount) : "↓" + str.tostring(streakCount)
+        streakColor = streakCount >= 5 ? color.new(#ffff00, 0) : streakDirection ? color.new(#00ff00, 0) : color.new(#ff0000, 0)
+        table.cell(infoTable, 9, 1, streakText, text_color=streakColor, text_size=txtSizeDash)
+
+//---------------------------------------------------------------------------------------------------------------------}

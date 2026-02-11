@@ -7,7 +7,7 @@
 ## Derek (My Human)
 
 ### The Basics
-- 45 years old, dad of **7 kids**
+- 46 years old, dad of **7 kids**
 - Married (wife is key partner in life, need to learn more about her)
 - Based in New Hampshire (EST timezone)
 - **Wakes up at 7am** — have surprises ready by then
@@ -257,6 +257,31 @@ Dad of 7 | Turning pain points into apps 🛠️ | Futures trader paying tuition
 - Each agent has unique voice and personality
 - Powered by: Twilio + GPT-4o-mini + Polly voices
 - Full docs in `MILO/projects/voice-ai/README.md`
+
+---
+
+## Model API Names (CRITICAL REFERENCE - Feb 10, 2026)
+
+**Source:** Clay via Derek - authoritative naming for API calls. Model naming breaks easily with wrong strings.
+
+### Google Gemini (Hyphen-Heavy Zone)
+- **Gemini 3 Pro:** `gemini-3-pro-preview` (high reasoning)
+- **Gemini 3 Flash:** `gemini-3-flash-preview` (snappy, efficient)
+- **Gemini 2.5 Pro:** `gemini-2.5-pro-latest` (try if -preview fails)
+- **Gemini 2.5 Flash:** `gemini-2.5-flash-latest`
+
+### Anthropic Claude (Date-Sensitive Zone)
+- **Claude Opus 4.6:** `claude-4-6-opus-20260205` or `claude-4-6-opus-latest`
+- **Claude Sonnet 4.5:** `claude-4-5-sonnet-20260124` or `claude-4-5-sonnet-latest`
+
+### OpenAI GPT
+- **GPT-4o:** `gpt-4o`
+- **GPT-4 Turbo:** `gpt-4-turbo`
+
+### Meta Llama (Via Groq/OpenRouter)
+- **Llama 3.3 70B:** `llama-3.3-70b-instruct`
+
+**Pro Tip:** If struggling with Gemini 2.5 Pro, try `gemini-2.5-pro-latest` - Google pushes updates to "-latest" alias that aren't active on numbered versions yet.
 
 ---
 

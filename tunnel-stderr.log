@@ -19,3 +19,12 @@
 2026-02-07T00:15:15Z INF ICMP proxy will use 2603:3005:15d0:700::6502 in zone Ethernet as source for IPv6
 2026-02-07T00:15:15Z INF Starting metrics server on 127.0.0.1:20241/metrics
 2026-02-07T00:15:15Z INF Registered tunnel connection connIndex=0 connection=493003b4-e768-48b8-b0fd-afc9611fc34a event=0 ip=198.41.200.33 location=ewr15 protocol=quic
+2026-02-10T14:42:23Z INF Initiating graceful shutdown due to signal terminated ...
+2026-02-10T14:42:23Z ERR failed to run the datagram handler error="Application error 0x0 (remote)" connIndex=0 event=0 ip=198.41.200.33
+2026-02-10T14:42:23Z ERR failed to serve tunnel connection error="accept stream listener encountered a failure while serving" connIndex=0 event=0 ip=198.41.200.33
+2026-02-10T14:42:23Z ERR Serve tunnel error error="accept stream listener encountered a failure while serving" connIndex=0 event=0 ip=198.41.200.33
+2026-02-10T14:42:23Z INF Retrying connection in up to 1s connIndex=0 event=0 ip=198.41.200.33
+2026-02-10T14:42:23Z ERR Connection terminated connIndex=0
+2026-02-10T14:42:23Z ERR no more connections active and exiting
+2026-02-10T14:42:23Z INF Tunnel server stopped
+2026-02-10T14:42:23Z INF Metrics server stopped

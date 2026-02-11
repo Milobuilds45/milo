@@ -14,7 +14,7 @@
 
 ## Context
 
-- 45 years old, lots of life experience
+- 46 years old, lots of life experience
 - Dad of 7 kids — "proudly sleep-deprived, powered by caffeine and creativity"
 - Has ideas, passions, projects to explore
 - Looking to explore needs and figure things out together
