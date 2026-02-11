@@ -382,6 +382,43 @@ bash pty:true workdir:C:\Users\derek\OneDrive\Desktop\MILO\projects\[project] ba
 
 **Cost awareness:** Codex uses OpenAI credits ($10 budget). Don't spawn for trivial tasks.
 
+---
+
+## 🔧 ANDERS WORKFLOW — NEW RULES (2026-02-11)
+
+**Background:** Anders has been saying "done" when code is written but not deployed. The dbtech-os vs MILO/projects/dbtech45 dual codebase caused confusion and lost work.
+
+### 1. Smaller Batches
+- **Max 2-3 items per batch** (not 10)
+- Confirm each batch is deployed before sending next
+- Less context to lose, easier to track
+
+### 2. "Done" = Deployed + Verified
+- **Nothing is "done" until live on production AND verified**
+- "Shipped" ≠ deployed
+- Must include live URL + verification
+
+### 3. Single Source of Truth
+- **Pick ONE codebase, kill the other**
+- No dual repos for the same project
+- Eliminates confusion, lost work
+
+### 4. Milo Verification Required
+- **I verify before telling Derek it's ready**
+- Hit the live URL myself
+- Confirm features work as spec'd
+- Adds minutes, saves frustration
+
+### 5. Mandatory Handoff Checklist
+Every Anders delivery must include:
+- [ ] Code committed
+- [ ] Pushed to repo
+- [ ] Vercel deployed
+- [ ] Live URL verified
+- [ ] Feature works as spec'd
+
+**No shortcuts. No "assume it worked." Verify everything.**
+
 ## 💓 Heartbeats - Be Proactive!
 
 When you receive a heartbeat poll (message matches the configured heartbeat prompt), don't just reply `HEARTBEAT_OK` every time. Use heartbeats productively!

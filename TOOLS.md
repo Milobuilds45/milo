@@ -25,6 +25,25 @@ Before deploying any project:
 2. Check `vercel whoami` → must show milobuilds45
 3. If wrong, fix remotes and re-link before deploying
 
+## 🚨 Git Remote Safety — LEARNED LESSON (2026-02-11)
+
+**Bare `git push` pushed to 7LayerLabs (Derek's account) instead of Milobuilds45.**
+
+Root cause: `branch.master.remote` was set to `backup` (7LayerLabs). 
+
+**Fix applied to ALL project repos:**
+- `git config branch.master.remote origin` (Milobuilds45)
+- `git config remote.pushDefault origin` (Milobuilds45)
+- 7LayerLabs remote renamed to `backup`
+
+**Before ANY git push, verify:**
+```bash
+git config --get remote.pushDefault  # Must say "origin"
+git config --get branch.master.remote  # Must say "origin"
+```
+
+**Rule:** NEVER push to 7LayerLabs. Always Milobuilds45. No exceptions.
+
 ## What Goes Here
 
 Things like:
@@ -40,10 +59,10 @@ Things like:
 ### Agent Voice Assignments
 | Agent | Voice | Provider | Speed | Voice ID |
 |-------|-------|----------|-------|----------|
-| **Milo** | Onyx | OpenAI TTS | 1.15x | onyx |
-| **Wendy** | Sage | OpenAI TTS | 1.15x | sage |
-| **Remy** | Ballard | OpenAI TTS | 1.15x | ballad |
+| **Milo** | Chris | ElevenLabs | 1.0x | iP95p4xoKVk53GoZ742B |
+| **Wendy** | Jessica | ElevenLabs | 1.0x | cgSgspJ2msm6clMCkdW9 |
 | **Bobby** | Eric | ElevenLabs | 1.0x | cjVigY5qzO86Huf0OWal |
+| **Remy** | Ballard | OpenAI TTS | 1.15x | ballad |
 
 ### Default (Edge TTS fallback)
 - **Voice:** `en-US-SteffanNeural` (Steffan)
