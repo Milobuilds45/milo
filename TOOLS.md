@@ -210,4 +210,33 @@ npx remotion render src/index.ts HelloWorld out/video.mp4
 
 ---
 
+## 🧬 Business DNA Scanner (Approved Feb 11, 2026)
+
+**Location:** dbtech45.com/tools/dna-scanner  
+**Purpose:** Interactive 7 Layer Framework business analysis tool
+
+### Concept Overview
+- **Guided questionnaire** through all 7 layers of Derek's framework
+- **Dynamic scoring** with personalized feedback 
+- **PDF report generation** with email capture (lead generation goldmine)
+- **Consultation upsell** for low-scoring business ideas
+
+### Technical Implementation  
+- **Step-by-step wizard** (7 distinct phases)
+- **Conditional logic** - follow-up questions based on answers
+- **Real-time scoring** - each layer gets 1-10 rating
+- **Data visualization** - radar chart of business strengths/weaknesses  
+- **PDF generation** - professional business analysis report
+- **Email capture** - gated behind report delivery
+
+### Lead Generation Value
+- **Free business analysis** (easily $500+ consulting value)
+- **Email list building** for future marketing
+- **Consultation pipeline** for low-scoring submissions
+- **Case study material** from real user data
+
+### Status: **PRIORITY BUILD** - Added to Anders overnight mission
+
+---
+
 Add whatever helps you do your job. This is your cheat sheet.

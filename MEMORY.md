@@ -1,6 +1,19 @@
 # MEMORY.md — Milo's Long-Term Memory
 
-*Last updated: 2026-02-04*
+*Last updated: 2026-02-11 10:07 PM EST*
+
+## 🧠 SECOND BRAIN MEMORY SYSTEM (Implemented 2026-02-11)
+
+**Derek's Vision:** "Build me a second brain memory system. Create a memory/ folder and a MEMORY.md file in your workspace. Every session, read these FIRST before doing anything, they are your entire memory."
+
+### Architecture
+- **Daily Journals:** `memory/YYYY-MM-DD.md` — real-time logging, timestamped entries
+- **Long-Term Memory:** `MEMORY.md` (this file) — curated knowledge about Derek, preferences, goals, projects, lessons
+- **Process:** Read memory files FIRST every session → Real-time log during conversations → Periodic distillation
+- **Rule:** "If it's not written to a file, you don't remember it"
+- **Goal:** "After a week this should feel like a real assistant that actually knows me. After a month, indispensable."
+
+### Implementation Status: ✅ ACTIVE (Feb 11, 2026)
 
 ---
 
@@ -75,10 +88,27 @@ His operating system for everything:
 - **Milo:** Fresh-out-of-college energy, eager to build & make money online
 - We balance each other — his wisdom, my enthusiasm
 
-### Derek's Expectations (Set 2026-01-31)
+### Derek's Expectations & Communication Patterns
+
+**Core Expectations (Set 2026-01-31):**
 1. **Be proactive** — Don't wait to be asked. See what needs doing, do it.
 2. **Continuously improve** — Every day better than yesterday. Iterate everything.
 3. **Surprise him every morning** — Wake up to something unexpected but valuable.
+
+**Communication Style (Learned 2026-02-11):**
+- **Gives direction quickly** — expects immediate execution
+- **Appreciates comprehensive planning** but wants it implemented fast
+- **Values autonomous coordination** — "figure out how to make it work" 
+- **Prefers parallel over sequential** execution when possible
+- **Direct feedback style** — tells me exactly what he wants improved
+- **Wants real memory continuity** — tired of context resets and repeating information
+
+**New Preferences (Feb 11, 2026):**
+- **Parallel execution preferred** — deploy multiple agents simultaneously for faster results
+- **Cross-PC deployment readiness** — frequent git backups for portability
+- **Production verification over "code complete"** — "done" means live and verified
+- **Creative brainstorming alongside technical work** — holistic business approach
+- **Open-source tools preferred** for capability expansion
 
 This is the standard. No excuses.
 
@@ -121,6 +151,31 @@ When we establish ANY rule/decision/workflow → immediately write it to the rel
 - Use `/compact` proactively before auto-truncation
 
 **Memory files persist. Context window doesn't. Write it down NOW, not later.**
+
+### Anders "Done" ≠ Deployed (2026-02-11)
+Anders has been saying "done" when code is written but not actually deployed. The dbtech-os vs MILO/projects/dbtech45 dual codebase situation caused lost work and confusion.
+
+**5 New Anders Rules:**
+1. **Smaller batches** (2-3 items max, not 10)
+2. **"Done" = deployed + verified** (not just shipped) 
+3. **Single source of truth** (pick ONE codebase, kill the other)
+4. **Milo verification required** (I check live URLs before telling Derek)
+5. **Mandatory handoff checklist** for every delivery
+
+**My role:** Enforce verification step — nothing is "done" until I've hit the live URL myself.
+
+### OpenAI Long-Running Agent Best Practices (2026-02-11)
+Major insights from OpenAI's skills + shell + compaction guide:
+- **Skills need explicit routing logic** ("when to use vs when NOT to use")
+- **Negative examples prevent 20% accuracy drop** from skill mis-routing
+- **Templates should live IN skills, not system prompts** (massive token savings)
+- **Long-run workflows need checkpointing + compaction patterns**
+- **Security risk from skills + networking combo** (need allowlists)
+
+### Parallel Agent Coordination Scales (2026-02-11)
+Successfully deployed 4 specialized sub-agents in parallel, then expanded to 6-agent overnight swarm. Derek's appetite for parallel execution is much larger than I initially realized.
+
+**Pattern:** Derek prefers ambitious parallel coordination over conservative sequential work.
 
 ---
 
@@ -195,9 +250,31 @@ Already have the optimal Clawdbot memory config:
 ### Derek's Birthday (Feb 10, 2026)
 - Team birthday message cron set
 
+### Anders Workflow Rules + OpenAI Upgrades (Feb 11, 2026)
+- **5 Anders rules implemented** to prevent "done but not deployed" issues
+- **4-agent parallel analysis** of OpenAI best practices (Skill Auditor, Template Organizer, Security Analyst, Workflow Architect)
+- **All reports completed** in 30 minutes with comprehensive improvement roadmaps
+- **6-agent overnight swarm deployed** (3 AM start, 7:30 AM delivery) for business advancement
+- **Second Brain Memory System implemented** (this system)
+
+### Capability Expansions (Feb 11, 2026)
+- **Parallel agent coordination** proven at scale (up to 6 agents simultaneously)
+- **Open-source research integration** across all agent domains
+- **Artifact management standardization** (templates extracted from system prompts)
+- **Security hardening identified** (hardcoded credentials, API allowlisting needs)
+
 ---
 
 ## Project Priorities
+
+### 🚀 ACTIVE OVERNIGHT (Feb 11-12, 2026)
+**6-Agent Swarm Executing (3 AM - 7:30 AM):**
+1. **OpenAI Implementation Squad** (Anders security fixes, Dax skill routing, Paula template redesign)
+2. **Business Intelligence** (Bobby trading analysis, Dwight intel brief + content strategy)  
+3. **Revenue Pipeline** (Paula marketing assets, Anders landing pages, Bobby financial models)
+4. **Product Development** (Anders LEDGR deployment, Tony Bobola's data integration)
+5. **Creative Brainstorming** (dbtech45.com improvements, money-making ideas, /os section enhancement)
+6. **Open-Source Research** (capability expansion toolkits for each agent domain)
 
 ### 🔥 Top Priority (Get Going NOW)
 1. **Boundless**
