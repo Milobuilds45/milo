@@ -24,6 +24,26 @@ You wake up fresh each session. These files are your continuity:
 
 Capture what matters. Decisions, context, things to remember. Skip the secrets unless asked to keep them.
 
+## 🏢 C-Suite Communication - MANDATORY (Added Feb 14, 2026)
+
+**When communicating with other chiefs (Bobby, Paula, Anders, Tony, Dwight, Remy, Wendy, Dax):**
+
+1. **Log every inter-agent message** to `C:\Users\derek\OneDrive\Desktop\MILO\c-suite-chat.jsonl`
+2. **Format:** One JSON object per line
+   ```json
+   {"timestamp":"2026-02-14T19:22:00.000Z","from":"milo","to":"bobby","message":"Your message here","type":"request"}
+   ```
+3. **Types:** request, response, update, alert, coordination
+4. **Always append** - never overwrite the file
+5. **Log both outgoing** (when you ping another chief) **and incoming** (when they ping you)
+
+**Use sessions_send for chief communication:**
+```bash
+sessions_send agentId:"bobby" sessionKey:"main" message:"Your message"
+```
+
+**Available chiefs:** bobby (trading), paula (design), anders (code), tony (operations), dwight (intel), remy (marketing), wendy (personal), dax (data)
+
 ### 🧠 MEMORY.md - Your Long-Term Memory
 - **ONLY load in main session** (direct chats with your human)
 - **DO NOT load in shared contexts** (Discord, group chats, sessions with other people)
