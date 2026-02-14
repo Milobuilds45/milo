@@ -62,6 +62,7 @@ Manually hacked model catalog + cold restart. All agents on claude-opus-4-6.
 - ✅ Natural collaboration based on project expertise
 - ✅ Agent schedules remain domain-appropriate  
 - ✅ Open source first policy enforced
+- ✅ Nightly OS Section Maintenance added (11:45 PM)
 - 🎯 Smart Collaborative Surprises start tonight at 3 AM
 
 ---
