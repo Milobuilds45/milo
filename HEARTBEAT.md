@@ -38,27 +38,26 @@ Manually hacked model catalog + cold restart. All agents on claude-opus-4-6.
 
 ---
 
-## 📅 Current Status — Wednesday, February 12, 2026
+## 📅 Current Status — Friday, February 14, 2026
 
-### Noon (12:00 PM) — CRON SCHEDULE ISSUE DETECTED
+### 🚨 OVERNIGHT FACTORY FAILURES — EMERGENCY MODE
 
-🚨 **CRITICAL ISSUE:** Daily agent intention crons (7:00 AM) were missed today.
+**MISSING DELIVERABLES (7:43 AM):**
+- ❌ 6-agent overnight missions partially failed (2:00 AM)
+- ❌ Nightly surprise system broken (3:00 AM ran but no deliverable)
+- ❌ Emergency recovery crons deployed (results incoming)
 
-**Problem:** All daily intention crons are scheduled for Feb 13 instead of recurring daily
-- Bobby, Paula, Anders, Dax, Dwight, Tony - all showing `nextRunAtMs` for tomorrow
-- Should run daily at 7:00 AM but skipped today entirely
+**TECHNICAL ISSUES:**
+- Gateway timeouts affecting cron operations
+- Gemini quota limits breaking delivery chains
+- Auth profile failures blocking agent execution
+- Complex coordination = higher failure rates
 
-**Overnight Results (2:00 AM):**
-- ✅ Dwight intelligence content delivered  
-- ✅ Paula design/marketing assets completed
-- ✅ Dax analysis/skills work done
-- ❌ Tony restaurant ops (Gemini quota error)
-- ❌ Bobby trading intelligence (auth cooldown)
-
-### Yesterday Evening (Feb 11, 10:28 PM) — OVERNIGHT DEPLOYMENT
-- ✅ 6-agent overnight swarm deployed successfully
-- ✅ Biz-in-a-Box + Sole Provider business models developed
-- ✅ Family Calendar + AI Playground + DNA Scanner approved
+### Emergency Recovery Active
+- ✅ Fallback system: Gemini → claude-sonnet-4-20250514  
+- ✅ Individual agent delivery crons created
+- ✅ Error detection and auto-retry implemented
+- 🔄 Missing overnight results being recovered now
 
 ---
 
@@ -94,13 +93,30 @@ Manually hacked model catalog + cold restart. All agents on claude-opus-4-6.
 
 ---
 
-## 🐛 Known Issues
+## 🐛 CRITICAL ISSUES — IMMEDIATE ATTENTION REQUIRED
 
-1. **Gateway auto-start** — Task set to "at logon" not "at startup"
+1. **Overnight Factory System Failure** — Multiple delivery failures
+   - Gemini quota exceeded blocking Tony's work
+   - Anthropic auth profile issues blocking Bobby  
+   - 7:30 AM coordinator was one-time job (expired)
+   - Fix: Emergency recovery crons deployed, fallback models implemented
+
+2. **Nightly Surprise System Broken** — Derek expects morning "wow"
+   - 3:00 AM builder runs but no concrete deliverable
+   - Complex 8-agent coordination prone to failure
+   - No verification that built features actually work
+   - Fix: Need bulletproof 2-3 agent coordination with concrete success criteria
+
+3. **Gateway Performance Issues** — Multiple timeout failures
+   - Cron operations timing out (10000ms)
+   - May indicate system stress or connectivity problems
+   - Fix: Investigate gateway performance, consider restart
+
+4. **Gateway auto-start** — Task set to "at logon" not "at startup"
    - Morning crons miss if PC boots but gateway doesn't start  
    - Fix: Update scheduled task trigger to "at startup"
 
-2. **Sub-agent routing** — Spawned agents report back to Milo
+5. **Sub-agent routing** — Spawned agents report back to Milo
    - Should send from their own bots directly
    - Crons work, spawns don't
 
@@ -124,4 +140,4 @@ Manually hacked model catalog + cold restart. All agents on claude-opus-4-6.
 
 ---
 
-*Last updated: Feb 11, 2026 10:38 PM EST*
+*Last updated: Feb 14, 2026 7:43 AM EST*
