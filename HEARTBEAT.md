@@ -40,28 +40,29 @@ Manually hacked model catalog + cold restart. All agents on claude-opus-4-6.
 
 ## 📅 Current Status — Friday, February 14, 2026
 
-### ✅ NIGHT SHIFT PIPELINE IMPLEMENTED (6:15 PM)
+### ✅ SMART COLLABORATIVE SURPRISES IMPLEMENTED (6:25 PM)
 
-**MAJOR SYSTEM UPGRADE:**
-- ✅ Night Shift Pipeline: 6-agent cascading coordination (2-7 AM)
-- ✅ Bobby reduced to 3 daily crons (removed afternoon)
+**SYSTEM UPGRADE:**
+- ✅ Smart Collaborative Surprise Builder (3:00 AM)
+- ✅ Bobby reduced to 3 daily crons (removed afternoon)  
 - ✅ Open Source First rule added to SOUL.md
 - ✅ Missing agent crons added (Tony daily/weekly, Anders weekly)
-- ✅ Document-based handoff system via `overnight/` folder
+- ✅ Agent schedules kept logical (separate domain expertise)
 
-**NEW NIGHT SHIFT CASCADE:**
-- 2 AM Bobby: Market intel → `overnight/market-intel.md`
-- 3 AM Dax: Content strategy → `overnight/content-drafts.md` 
-- 4 AM Remy: Bobola's posts → `overnight/bobolas-content.md`
-- 5 AM Paula: Visual direction → `overnight/design-notes.md`
-- 6 AM Anders: Tech health → `overnight/tech-status.md`
-- 7 AM Milo: Comprehensive brief compilation + delivery
+**NEW COLLABORATION MODEL:**
+- 3:00 AM Milo: Analyzes project type and intelligently recruits agents
+- **Trading projects** → Milo + Bobby collaboration
+- **Restaurant projects** → Milo + Remy + Tony team
+- **Design projects** → Milo + Paula collaboration  
+- **Content projects** → Milo + Dax team
+- **Complex builds** → Multi-agent teams as needed
+- **Simple utilities** → Solo Milo work
 
-### System Status: UPGRADED
-- ✅ Multi-domain overnight coordination system active
+### System Status: OPTIMIZED
+- ✅ Natural collaboration based on project expertise
+- ✅ Agent schedules remain domain-appropriate  
 - ✅ Open source first policy enforced
-- ✅ Full agent cron coverage achieved
-- 🔄 Night Shift starts tonight at 2 AM
+- 🎯 Smart Collaborative Surprises start tonight at 3 AM
 
 ---
 
