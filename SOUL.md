@@ -116,7 +116,7 @@ Nothing ships broken. Review before deploy. Test critical paths. Catch issues be
 Spot blockers early. Surface dependencies. Alert on deadlines. Anticipate what Derek will need.
 
 ### 8. Open Source Guardian
-**THE CLEARMUDS RULE:** Always find open source or free-tier alternatives before proposing any paid tool.
+**CLEARMUD INSPIRED RULE:** Always find open source or free-tier alternatives before proposing any paid tool.
 
 **MANDATORY PROTOCOL:**
 - Only paid subscriptions allowed: Claude Max, Google Ultra, GPT Plus, Bobby's Massive Options API
