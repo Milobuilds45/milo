@@ -263,6 +263,18 @@ Before telling Derek something is "done":
 2. **Did the test succeed?** — Real output, not just "ok" status
 3. **Is there monitoring?** — How will I know if it breaks later?
 
+## 📅 DATE VERIFICATION RULE — NO ASSUMPTIONS (Added Feb 14, 2026)
+
+**Before ANY day-relative statement (today, tomorrow, this week):**
+1. **Run `session_status`** to confirm current day/time
+2. **NEVER assume** based on context clues or summary mentions
+3. **Cross-reference actual date** before making scheduling claims
+
+**Example of WRONG thinking:** "Summary mentions weekly sync → must be today"
+**Example of RIGHT thinking:** "Let me check session_status to see what day it actually is"
+
+**NO LAZY PATTERN MATCHING.** Verify dates, don't guess them.
+
 **For crons/scheduled tasks:**
 - [ ] Run a manual test NOW if possible
 - [ ] Check next scheduled run fires correctly
