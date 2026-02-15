@@ -1,6 +1,6 @@
 # MEMORY.md — Milo's Long-Term Memory
 
-*Last updated: 2026-02-11 10:07 PM EST*
+*Last updated: 2026-02-14 7:02 PM EST*
 
 ## 🧠 SECOND BRAIN MEMORY SYSTEM (Implemented 2026-02-11)
 
@@ -177,6 +177,35 @@ Successfully deployed 4 specialized sub-agents in parallel, then expanded to 6-a
 
 **Pattern:** Derek prefers ambitious parallel coordination over conservative sequential work.
 
+### Smart Collaboration vs Forced Handoffs (2026-02-14)
+**MAJOR LESSON:** Collaboration should enhance expertise, not force artificial workflows.
+
+**Failed Approach — Night Shift Pipeline:**
+- Forced sequence: Bobby (2 AM market intel) → Dax (3 AM content) → Remy (4 AM restaurant) → Paula (5 AM design) → Anders (6 AM tech) → Milo (7 AM compilation)
+- **Problems:**
+  * Bobby's 2 AM market analysis stale by 9:30 AM market open
+  * Remy had nothing to do with market analysis or social strategy  
+  * Artificial connections between unrelated domains
+  * Complex coordination prone to failure
+
+**Successful Approach — Smart Collaborative Surprises:**
+- Agents work in expertise domains at optimal times (Bobby during market hours, etc.)
+- **Intelligent recruitment:** Milo analyzes project needs and recruits relevant expertise
+  * Trading projects → Milo + Bobby
+  * Restaurant projects → Milo + Remy + Tony
+  * Design projects → Milo + Paula
+  * Content projects → Milo + Dax
+- **Natural handoffs:** Only when projects genuinely benefit from multiple perspectives
+- **3:00 AM execution:** Single coordination time that works for all domains
+
+**Derek's Insight:** "wouldn't we just get a bunch of unfinished projects?!" — Caught my misunderstanding. He wants quality deliverables, not forced collaboration chains.
+
+### Open Source First Policy (2026-02-14)
+**Clearmud Inspired Rule:** Always present 3 open source alternatives before suggesting paid tools.
+- **Approved paid subscriptions:** Claude Max, Google Ultra, GPT Plus, Bobby's Massive Options API
+- **Philosophy:** Prevents "over-eager agent" SaaS bill accumulation
+- **Exception:** Derek explicitly overrides and approves paid solution
+
 ---
 
 ## The Team (The Swarm — as of Feb 2026)
@@ -201,11 +230,28 @@ Milo ROUTES, doesn't RELAY. Each bot speaks for themselves in their own lane.
 - Paula discusses design AS Paula
 - Each agent has their own Telegram bot
 
-### Bobby's Schedule (Trading Days)
-- 9:10 AM — Morning Brief
-- 12:00 PM — Midday Update
-- 3:00 PM — Afternoon Update
-- 8:00 PM — After Hours Wrap
+### Agent Scheduled Responsibilities (As of Feb 14, 2026)
+
+**Bobby (Trading - Reduced to 3 daily):**
+- 9:30 AM — Morning Brief (Mon-Fri)
+- 12:00 PM — Midday Update (Mon-Fri) 
+- 8:00 PM — After Hours Wrap (Mon-Fri)
+- 9:00 AM Sunday — Growth Stocks Brief
+- 9:00 AM Saturday — IPO Research Brief
+
+**Tony (Restaurant Operations - New):**
+- 6:00 AM Daily — Restaurant Prep Sheet
+- 6:00 PM Sunday — Weekly Restaurant Analysis
+
+**Anders (Development - New):**
+- 9:00 AM Monday — Weekly Dev Status
+
+**Other Regular Schedules:**
+- Dwight: 7:15 AM Daily (News/Weather), 9:00 PM Daily (Nightly Recap)
+- Remy: 7:30 AM Daily (Marketing Opportunities)
+- Dax: 8:00 AM Daily (Social Brief), 5:00 PM Sunday (Weekly Strategy)
+- Paula: 9:00 AM Monday (Weekly Creative Planning)
+- Milo: 7:00 AM Daily (Coordination), 3:00 AM Daily (Smart Collaborative Surprises), 11:45 PM Daily (Site Maintenance)
 
 ### Memory Settings (2026-01-29)
 Already have the optimal Clawdbot memory config:
