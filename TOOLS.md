@@ -14,16 +14,51 @@ Skills define *how* tools work. This file is for *your* specifics — the stuff 
 | Service | Account | Notes |
 |---------|---------|-------|
 | **Git** | Milobuilds45 | github.com/Milobuilds45 — push all code here |
-| **Vercel** | milobuilds45 | milos-projects — deploy everything here |
+| **Hosting** | Hetzner/Coolify | 178.156.253.81:8000 — deploy everything here |
+
+**❌ NO MORE VERCEL DEPLOYMENTS** (Feb 18, 2026)
+- Vercel was costing Derek $350/month
+- Hetzner is $17.99/month for the same thing
+- Coolify = self-hosted Vercel replacement
 
 **NEVER deploy to Derek's accounts:**
 - ❌ 7LayerLabs (GitHub)
 - ❌ sevenlayerlabs (Vercel)
+- ❌ Vercel (any account — we're off Vercel entirely)
 
 Before deploying any project:
 1. Check `git remote -v` → must point to Milobuilds45
-2. Check `vercel whoami` → must show milobuilds45
-3. If wrong, fix remotes and re-link before deploying
+2. Deploy via Coolify dashboard or API (NOT Vercel)
+3. If private repo, ensure GitHub App is configured in Coolify
+
+## 🖥️ Hetzner / Coolify Deployment (Feb 18, 2026)
+
+**Server:** 178.156.253.81 (Ashburn, VA) — CPX31 $17.99/mo
+**Dashboard:** http://178.156.253.81:8000
+**Credentials:** See CREDENTIALS.md under "Hetzner VPS"
+
+### How to Deploy
+```bash
+# Via API - restart existing app
+curl -X POST "http://178.156.253.81:8000/api/v1/applications/{uuid}/restart" \
+  -H "Authorization: Bearer {COOLIFY_ROOT_TOKEN}"
+
+# Or use dashboard at http://178.156.253.81:8000
+```
+
+### Running Apps
+| App | UUID | Status |
+|-----|------|--------|
+| dbtech45 (main) | fwcc8cg8cww8kk8o8cws8gso | ✅ Running |
+| dbtech-os | qs0cowgkgs0w48oc88kswooc | ✅ Running |
+| soulsolace | nc80sw0okkg08s4kwg4080wk | ✅ Running |
+| soul-solace-app | ngsw08k8sg0owcc8w4o8ssk0 | ✅ Running |
+
+### Key Notes
+- Nixpacks auto-detects Next.js
+- Traefik handles SSL via Let's Encrypt
+- Private repos need GitHub App integration in Coolify
+- Public repos use "Public GitHub Repository" source
 
 ## 🚨 Git Remote Safety — LEARNED LESSON (2026-02-11)
 

@@ -48,25 +48,23 @@ Manually hacked model catalog + cold restart. All agents on claude-opus-4-6.
 
 ## 📅 Current Status — Monday, February 17, 2026
 
-### 🎯 MAJOR AGENT CONSOLIDATION COMPLETED! (Final Structure: 8 Agents)
+### 🎯 AGENT STRUCTURE (8 Active Agents)
 
-**MILESTONE ACHIEVEMENT - ALL CONSOLIDATIONS COMPLETE:**
-- ✅ **Anders → Paula merger** - All coding skills transferred to Paula
-- ✅ **Dax → Jim replacement** - Data analysis out, social media in  
-- ✅ **Tony → Remy merger** - Restaurant operations + marketing unified
-- ✅ **Office theme integration** - Jim, Michael Scott, Dwight personas
-- ✅ Agent count reduced: 10 → 8 (major token efficiency achieved)
-- ✅ Wendy enhanced with complete Billions therapeutic archive
+**LATEST: Anders Reborn as IT Director (Feb 18, 2026)**
+- ✅ **Anders** - IT Director & Security Gatekeeper (credentials, DevOps, system health)
+- ✅ **Paula** - Creative + Full Stack (inherited coding from Anders)
+- ✅ **Jim** - Social Media (Office vibes, replaced Dax)
+- ✅ **Remy** - Restaurant Ops+Marketing (absorbed Tony)
 
 **FINAL AGENT STRUCTURE (8 Total):**
-- Milo (Chief of Staff) - Me
-- Wendy (Therapist) - Enhanced with Billions archive  
-- Bobby (Trading Advisor) - Unchanged
-- Paula (Creative + Full Stack) - **Combined design + coding**
-- Jim (Social Media) - **Replaced Dax completely**
-- Michael Scott (TBD Role) - **New Office persona**
-- Remy (Restaurant Ops+Marketing) - **Unified expertise**
-- Dwight (Intel & Weather) - Already fit Office theme
+- **Milo** (Chief of Staff) - Orchestrator, memory guardian
+- **Wendy** (Therapist) - Personal assistant, Billions archive
+- **Bobby** (Trading Advisor) - Markets, options, futures
+- **Paula** (Creative + Full Stack) - Design + coding
+- **Jim** (Social Media) - Office vibes, content
+- **Anders** (IT Director) - **REBORN** — Credentials, DevOps, security, system health
+- **Remy** (Restaurant Ops+Marketing) - Unified expertise
+- **Dwight** (Intel & Weather) - News, weather, briefs
 
 ### 🎆 PREVIOUS MILESTONE: SMART COLLABORATIVE SURPRISE (Feb 15)
 
@@ -173,11 +171,17 @@ Manually hacked model catalog + cold restart. All agents on claude-opus-4-6.
 
 ## 📋 Derek's Pending Items
 
-- [ ] Start DMs with Dwight/Wendy/Tony/Remy bots in Telegram
+- [ ] Start DMs with Dwight/Wendy/Remy bots in Telegram
 - [ ] Stripe API keys for Anders
-- [ ] Tony data: menu items, recipes, costs, pricing  
 - [ ] Remy APIs: Meta Business, Google My Business
 - [ ] FIX GATEWAY AUTO-START (task trigger: "at startup" not "at logon")
+
+## 🌙 TONIGHT TODO
+
+- [ ] **Finish Anders crons** — Currently only has 6 AM health check + Monday 9 AM audit
+  - Add: midday check, pre-evening audit, error monitoring
+  - Consider: update availability alerts, credential expiration warnings
+- [ ] Test credential request flow between agents
 
 ## 🚀 POST-IMPLEMENTATION CHECKLIST
 

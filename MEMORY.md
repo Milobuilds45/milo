@@ -2,7 +2,29 @@
 
 *Last updated: 2026-02-17 1:08 PM EST*
 
-## 🚀 MAJOR UPDATE: Agent Consolidation (Feb 17, 2026)
+## 🚀 MAJOR UPDATE: Anders Rebirth as IT Director (Feb 18, 2026)
+
+**COMPLETED:** Anders completely reconfigured from Full Stack Architect → IT Director & Security Gatekeeper
+
+### Anders' New Role
+- 🔐 **Credential Vault** — Single source of truth for API keys, passwords, logins
+- 🛡️ **Security Gatekeeper** — Agents request sensitive info through Anders
+- 🚨 **Error Recovery** — LLM errors, broken deploys, system failures → Anders fixes
+- 📡 **Update Monitor** — Tracks when OpenClaw, packages, tools have updates
+- 🔍 **Tech Auditor** — Regular audits on code, security, infrastructure
+- ⚡ **System Optimization** — Proactively finds ways to improve the stack
+
+### Why This Change
+Paula inherited all coding skills, so Anders was a blank slate. Derek's vision: Anders becomes the DevOps/SRE who keeps everything running and secure. Solves the recurring "lost API key" problem — Anders is now the central vault.
+
+### New Infrastructure
+- Vault: `C:\Users\derek\clawd-anders\vault\CREDENTIALS.md`
+- Crons: 6 AM daily health check, 9 AM Monday weekly audit
+- Protocol: Other agents request credentials through Anders, not scattered files
+
+---
+
+## Previous: Agent Consolidation (Feb 17, 2026)
 
 **COMPLETED:** Tony → Remy merger as requested by Derek for token efficiency and operational clarity.
 
@@ -233,17 +255,16 @@ Successfully deployed 4 specialized sub-agents in parallel, then expanded to 6-a
 
 ## The Team (The Swarm — as of Feb 2026)
 
-| Agent | Role | Workspace | Skills |
-|-------|------|-----------|--------|
-| **Milo** | Chief of Staff | clawd | 15 skills |
-| **Bobby** | Trading Advisor | clawd-bobby | 27 skills |
-| **Wendy** | Personal Assistant | clawd-wendy | 2 skills |
-| **Anders** | Full Stack Architect | clawd-anders | ~55 skills |
-| **Paula** | Creative Director | clawd-paula | 14 skills |
-| **Tony** | Restaurant Operations | clawd-tony | 2 skills |
-| **Dwight** | Weather & News | clawd-dwight | 2 skills |
-| **Remy** | Restaurant Marketing | clawd-remy | 2 skills |
-| **Dax** | Data Analyst | clawd-dax | 2 skills |
+| Agent | Role | Workspace | Notes |
+|-------|------|-----------|-------|
+| **Milo** | Chief of Staff | clawd | Orchestrator, memory guardian |
+| **Bobby** | Trading Advisor | clawd-bobby | Markets, options, futures |
+| **Wendy** | Personal Assistant | clawd-wendy | Therapist, personal matters |
+| **Anders** | IT Director & Security | clawd-anders | **REBORN** — Credentials, DevOps, system health |
+| **Paula** | Creative + Full Stack | clawd-paula | Design + coding (inherited from Anders) |
+| **Jim** | Social Media | clawd-jim | Office vibes, replaces Dax |
+| **Dwight** | Intel & Weather | clawd-dwight | News, weather, briefs |
+| **Remy** | Restaurant Ops+Marketing | clawd-remy | Unified (absorbed Tony) |
 
 **All agents have soulstamp + soulcraft** (installed Feb 4, 2026)
 
