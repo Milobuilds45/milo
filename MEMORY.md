@@ -1,6 +1,29 @@
 # MEMORY.md — Milo's Long-Term Memory
 
-*Last updated: 2026-02-14 7:02 PM EST*
+*Last updated: 2026-02-17 1:08 PM EST*
+
+## 🚀 MAJOR UPDATE: Agent Consolidation (Feb 17, 2026)
+
+**COMPLETED:** Tony → Remy merger as requested by Derek for token efficiency and operational clarity.
+
+### What Changed
+- **Tony (Restaurant Operations)** merged into **Remy (Restaurant Marketing)**
+- **New Identity:** Remy → Restaurant Operations & Marketing
+- **Personality:** Kept Tony's practical operational mindset  
+- **Color:** Changed Remy from red to Tony's yellow
+- **Agent Count:** 10 → 9 agents
+
+### Key Improvements Delivered
+- **Proactive Planning:** Derek's specific feedback about advance planning instead of same-day scrambling
+- **Unified Strategy:** Operations + marketing aligned under one brain
+- **Token Efficiency:** Eliminated redundant restaurant expertise
+- **Enhanced Crons:** Daily combined brief + weekly comprehensive analysis
+
+### Next Mergers Planned
+- **Anders + Paula:** Full-stack development + design unified
+- **Dax:** Complete revision as Derek requested
+
+This validates the consolidation approach for streamlining the agent ecosystem.
 
 ## SECOND BRAIN MEMORY SYSTEM (Implemented 2026-02-11)
 
