@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>7 Layer Labs — Agent Org Chart</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #0a0a0f;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Animated background */
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background:
+      radial-gradient(ellipse at 20% 20%, rgba(99, 102, 241, 0.08) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 80%, rgba(168, 85, 247, 0.06) 0%, transparent 50%),
+      radial-gradient(ellipse at 50% 50%, rgba(6, 182, 212, 0.04) 0%, transparent 60%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .container {
+    position: relative;
+    z-index: 1;
+    padding: 48px 24px;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  /* Header */
+  .header {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+
+  .header-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(99, 102, 241, 0.15);
+    border: 1px solid rgba(99, 102, 241, 0.3);
+    border-radius: 100px;
+    padding: 6px 16px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #a5b4fc;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .header h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 800;
+    background: linear-gradient(135deg, #ffffff 0%, #a5b4fc 50%, #c084fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1.1;
+    margin-bottom: 12px;
+  }
+
+  .header p {
+    font-size: 15px;
+    color: rgba(255,255,255,0.4);
+    font-weight: 400;
+    letter-spacing: 0.02em;
+  }
+
+  /* Org tree */
+  .org-tree {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+
+  /* Derek — CEO level */
+  .ceo-level {
+    margin-bottom: 40px;
+  }
+
+  /* Connector lines */
+  .connector-down {
+    width: 2px;
+    height: 40px;
+    background: linear-gradient(to bottom, rgba(99,102,241,0.6), rgba(99,102,241,0.2));
+    margin: 0 auto;
+  }
+
+  .connector-horizontal {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  .connector-horizontal::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 200px);
+    height: 2px;
+    background: linear-gradient(to right,
+      transparent 0%,
+      rgba(99,102,241,0.3) 10%,
+      rgba(99,102,241,0.5) 50%,
+      rgba(99,102,241,0.3) 90%,
+      transparent 100%
+    );
+  }
+
+  /* Branch lines going up from cards */
+  .branch-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    min-width: 160px;
+    max-width: 200px;
+  }
+
+  .branch-col .branch-line {
+    width: 2px;
+    height: 40px;
+    background: linear-gradient(to bottom, rgba(99,102,241,0.3), rgba(99,102,241,0.6));
+  }
+
+  /* Cards */
+  .card {
+    position: relative;
+    border-radius: 20px;
+    padding: 24px 20px;
+    cursor: pointer;
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+    backdrop-filter: blur(12px);
+    text-align: center;
+    width: 100%;
+  }
+
+  .card:hover {
+    transform: translateY(-6px) scale(1.02);
+  }
+
+  /* Derek card - special */
+  .card-derek {
+    background: linear-gradient(135deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.04) 100%);
+    border: 1.5px solid rgba(255,255,255,0.15);
+    box-shadow: 0 0 60px rgba(255,255,255,0.05), 0 20px 60px rgba(0,0,0,0.5);
+    width: 280px;
+  }
+
+  .card-derek:hover {
+    box-shadow: 0 0 80px rgba(255,255,255,0.1), 0 30px 80px rgba(0,0,0,0.6);
+  }
+
+  /* Milo card - indigo */
+  .card-milo {
+    background: linear-gradient(135deg, rgba(99,102,241,0.2) 0%, rgba(79,70,229,0.1) 100%);
+    border: 1.5px solid rgba(99,102,241,0.4);
+    box-shadow: 0 0 40px rgba(99,102,241,0.1), 0 20px 40px rgba(0,0,0,0.4);
+    width: 260px;
+  }
+
+  .card-milo:hover {
+    box-shadow: 0 0 60px rgba(99,102,241,0.25), 0 30px 60px rgba(0,0,0,0.5);
+  }
+
+  /* Agent colors */
+  .card-bobby {
+    background: linear-gradient(135deg, rgba(16,185,129,0.15) 0%, rgba(5,150,105,0.08) 100%);
+    border: 1.5px solid rgba(16,185,129,0.35);
+    box-shadow: 0 0 30px rgba(16,185,129,0.08), 0 16px 40px rgba(0,0,0,0.4);
+  }
+  .card-bobby:hover { box-shadow: 0 0 50px rgba(16,185,129,0.2), 0 24px 50px rgba(0,0,0,0.5); }
+
+  .card-paula {
+    background: linear-gradient(135deg, rgba(244,114,182,0.15) 0%, rgba(219,39,119,0.08) 100%);
+    border: 1.5px solid rgba(244,114,182,0.35);
+    box-shadow: 0 0 30px rgba(244,114,182,0.08), 0 16px 40px rgba(0,0,0,0.4);
+  }
+  .card-paula:hover { box-shadow: 0 0 50px rgba(244,114,182,0.2), 0 24px 50px rgba(0,0,0,0.5); }
+
+  .card-anders {
+    background: linear-gradient(135deg, rgba(251,191,36,0.15) 0%, rgba(245,158,11,0.08) 100%);
+    border: 1.5px solid rgba(251,191,36,0.35);
+    box-shadow: 0 0 30px rgba(251,191,36,0.08), 0 16px 40px rgba(0,0,0,0.4);
+  }
+  .card-anders:hover { box-shadow: 0 0 50px rgba(251,191,36,0.2), 0 24px 50px rgba(0,0,0,0.5); }
+
+  .card-wendy {
+    background: linear-gradient(135deg, rgba(251,146,60,0.15) 0%, rgba(234,88,12,0.08) 100%);
+    border: 1.5px solid rgba(251,146,60,0.35);
+    box-shadow: 0 0 30px rgba(251,146,60,0.08), 0 16px 40px rgba(0,0,0,0.4);
+  }
+  .card-wendy:hover { box-shadow: 0 0 50px rgba(251,146,60,0.2), 0 24px 50px rgba(0,0,0,0.5); }
+
+  .card-jim {
+    background: linear-gradient(135deg, rgba(6,182,212,0.15) 0%, rgba(8,145,178,0.08) 100%);
+    border: 1.5px solid rgba(6,182,212,0.35);
+    box-shadow: 0 0 30px rgba(6,182,212,0.08), 0 16px 40px rgba(0,0,0,0.4);
+  }
+  .card-jim:hover { box-shadow: 0 0 50px rgba(6,182,212,0.2), 0 24px 50px rgba(0,0,0,0.5); }
+
+  .card-dwight {
+    background: linear-gradient(135deg, rgba(167,243,208,0.1) 0%, rgba(52,211,153,0.06) 100%);
+    border: 1.5px solid rgba(52,211,153,0.3);
+    box-shadow: 0 0 30px rgba(52,211,153,0.06), 0 16px 40px rgba(0,0,0,0.4);
+  }
+  .card-dwight:hover { box-shadow: 0 0 50px rgba(52,211,153,0.15), 0 24px 50px rgba(0,0,0,0.5); }
+
+  .card-remy {
+    background: linear-gradient(135deg, rgba(248,113,113,0.15) 0%, rgba(220,38,38,0.08) 100%);
+    border: 1.5px solid rgba(248,113,113,0.35);
+    box-shadow: 0 0 30px rgba(248,113,113,0.08), 0 16px 40px rgba(0,0,0,0.4);
+  }
+  .card-remy:hover { box-shadow: 0 0 50px rgba(248,113,113,0.2), 0 24px 50px rgba(0,0,0,0.5); }
+
+  /* Avatar circle */
+  .avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    font-weight: 700;
+  }
+
+  .avatar-derek {
+    background: linear-gradient(135deg, rgba(255,255,255,0.15), rgba(255,255,255,0.05));
+    border: 2px solid rgba(255,255,255,0.2);
+    font-size: 28px;
+  }
+
+  .avatar-milo { background: linear-gradient(135deg, #4f46e5, #7c3aed); border: 2px solid rgba(99,102,241,0.5); }
+  .avatar-bobby { background: linear-gradient(135deg, #059669, #10b981); border: 2px solid rgba(16,185,129,0.5); }
+  .avatar-paula { background: linear-gradient(135deg, #db2777, #f472b6); border: 2px solid rgba(244,114,182,0.5); }
+  .avatar-anders { background: linear-gradient(135deg, #d97706, #fbbf24); border: 2px solid rgba(251,191,36,0.5); }
+  .avatar-wendy { background: linear-gradient(135deg, #ea580c, #fb923c); border: 2px solid rgba(251,146,60,0.5); }
+  .avatar-jim { background: linear-gradient(135deg, #0e7490, #06b6d4); border: 2px solid rgba(6,182,212,0.5); }
+  .avatar-dwight { background: linear-gradient(135deg, #065f46, #34d399); border: 2px solid rgba(52,211,153,0.4); }
+  .avatar-remy { background: linear-gradient(135deg, #dc2626, #f87171); border: 2px solid rgba(248,113,113,0.5); }
+
+  /* Card text */
+  .card-name {
+    font-size: 17px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 3px;
+    letter-spacing: -0.01em;
+  }
+
+  .card-title {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 12px;
+    opacity: 0.7;
+  }
+
+  .card-derek .card-title { color: #a5b4fc; }
+  .card-milo .card-title { color: #c4b5fd; }
+  .card-bobby .card-title { color: #6ee7b7; }
+  .card-paula .card-title { color: #f9a8d4; }
+  .card-anders .card-title { color: #fde68a; }
+  .card-wendy .card-title { color: #fed7aa; }
+  .card-jim .card-title { color: #a5f3fc; }
+  .card-dwight .card-title { color: #a7f3d0; }
+  .card-remy .card-title { color: #fca5a5; }
+
+  /* Tags */
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+  }
+
+  .tag {
+    font-size: 10px;
+    font-weight: 500;
+    padding: 3px 8px;
+    border-radius: 100px;
+    letter-spacing: 0.03em;
+  }
+
+  .card-derek .tag { background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.6); }
+  .card-milo .tag { background: rgba(99,102,241,0.2); color: #a5b4fc; }
+  .card-bobby .tag { background: rgba(16,185,129,0.15); color: #6ee7b7; }
+  .card-paula .tag { background: rgba(244,114,182,0.15); color: #f9a8d4; }
+  .card-anders .tag { background: rgba(251,191,36,0.15); color: #fde68a; }
+  .card-wendy .tag { background: rgba(251,146,60,0.15); color: #fed7aa; }
+  .card-jim .tag { background: rgba(6,182,212,0.15); color: #a5f3fc; }
+  .card-dwight .tag { background: rgba(52,211,153,0.12); color: #a7f3d0; }
+  .card-remy .tag { background: rgba(248,113,113,0.15); color: #fca5a5; }
+
+  /* Status dot */
+  .status-dot {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #10b981;
+    box-shadow: 0 0 8px rgba(16,185,129,0.8);
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.7; transform: scale(1.3); }
+  }
+
+  /* Rows layout */
+  .row {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  /* Milo row */
+  .milo-row {
+    margin-bottom: 0;
+  }
+
+  .agents-row {
+    gap: 12px;
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.2);
+    letter-spacing: 0.05em;
+  }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .branch-col { min-width: 130px; max-width: 160px; }
+    .connector-horizontal::before { width: calc(100% - 100px); }
+  }
+
+  @media (max-width: 600px) {
+    .agents-row { flex-direction: column; align-items: center; }
+    .branch-col { width: 90%; max-width: 300px; }
+    .connector-horizontal::before { display: none; }
+  }
+
+  /* Entrance animation */
+  .card {
+    animation: fadeUp 0.6s ease both;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .ceo-level .card { animation-delay: 0.1s; }
+  .milo-row .card { animation-delay: 0.25s; }
+  .agents-row .branch-col:nth-child(1) .card { animation-delay: 0.35s; }
+  .agents-row .branch-col:nth-child(2) .card { animation-delay: 0.42s; }
+  .agents-row .branch-col:nth-child(3) .card { animation-delay: 0.49s; }
+  .agents-row .branch-col:nth-child(4) .card { animation-delay: 0.56s; }
+  .agents-row .branch-col:nth-child(5) .card { animation-delay: 0.63s; }
+  .agents-row .branch-col:nth-child(6) .card { animation-delay: 0.70s; }
+  .agents-row .branch-col:nth-child(7) .card { animation-delay: 0.77s; }
+
+  /* Tooltip on hover */
+  .card::after {
+    content: attr(data-tip);
+    position: absolute;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(10,10,20,0.95);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: rgba(255,255,255,0.8);
+    font-size: 11px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s;
+    z-index: 100;
+  }
+
+  .card:hover::after {
+    opacity: 1;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- Header -->
+  <div class="header">
+    <div class="header-badge">🧠 AI Agent Network</div>
+    <h1>7 Layer Labs<br>Command Structure</h1>
+    <p>8 active agents · Feb 2026 · Orchestrated by Milo</p>
+  </div>
+
+  <div class="org-tree">
+
+    <!-- Derek -->
+    <div class="ceo-level">
+      <div class="card card-derek" data-tip="Founder · Builder · The Boss">
+        <div class="status-dot"></div>
+        <div class="avatar avatar-derek">👤</div>
+        <div class="card-name">Derek Bobola</div>
+        <div class="card-title">Founder & CEO</div>
+        <div class="tags">
+          <span class="tag">7 Layer Framework</span>
+          <span class="tag">Futures Trader</span>
+          <span class="tag">Dad of 7</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Connector down from Derek -->
+    <div class="connector-down"></div>
+
+    <!-- Milo -->
+    <div class="milo-row row">
+      <div class="card card-milo" data-tip="Chief of Staff · Routes everything · Memory guardian">
+        <div class="status-dot"></div>
+        <div class="avatar avatar-milo">🛠️</div>
+        <div class="card-name">Milo</div>
+        <div class="card-title">Chief of Staff</div>
+        <div class="tags">
+          <span class="tag">Orchestration</span>
+          <span class="tag">Memory</span>
+          <span class="tag">13 Skills</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Connector down from Milo -->
+    <div class="connector-down"></div>
+
+    <!-- Horizontal bridge + 7 agents -->
+    <div class="connector-horizontal">
+      <div class="row agents-row">
+
+        <div class="branch-col">
+          <div class="branch-line"></div>
+          <div class="card card-bobby" data-tip="clawd-bobby · Markets, options, futures">
+            <div class="status-dot"></div>
+            <div class="avatar avatar-bobby">📈</div>
+            <div class="card-name">Bobby</div>
+            <div class="card-title">Trading Advisor</div>
+            <div class="tags">
+              <span class="tag">Futures</span>
+              <span class="tag">Options</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="branch-col">
+          <div class="branch-line"></div>
+          <div class="card card-paula" data-tip="clawd-paula · Design + Full Stack code">
+            <div class="status-dot"></div>
+            <div class="avatar avatar-paula">🎨</div>
+            <div class="card-name">Paula</div>
+            <div class="card-title">Creative Director</div>
+            <div class="tags">
+              <span class="tag">Design</span>
+              <span class="tag">Full Stack</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="branch-col">
+          <div class="branch-line"></div>
+          <div class="card card-anders" data-tip="clawd-anders · Reborn Feb 18 — Credentials + DevOps">
+            <div class="status-dot"></div>
+            <div class="avatar avatar-anders">🔐</div>
+            <div class="card-name">Anders</div>
+            <div class="card-title">IT Director</div>
+            <div class="tags">
+              <span class="tag">Security</span>
+              <span class="tag">DevOps</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="branch-col">
+          <div class="branch-line"></div>
+          <div class="card card-wendy" data-tip="clawd-wendy · Personal matters, family context">
+            <div class="status-dot"></div>
+            <div class="avatar avatar-wendy">🤝</div>
+            <div class="card-name">Wendy</div>
+            <div class="card-title">Personal Assistant</div>
+            <div class="tags">
+              <span class="tag">Personal</span>
+              <span class="tag">Family</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="branch-col">
+          <div class="branch-line"></div>
+          <div class="card card-jim" data-tip="clawd-jim · Social media, X, content">
+            <div class="status-dot"></div>
+            <div class="avatar avatar-jim">📱</div>
+            <div class="card-name">Jim</div>
+            <div class="card-title">Social Media</div>
+            <div class="tags">
+              <span class="tag">X / Twitter</span>
+              <span class="tag">Content</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="branch-col">
+          <div class="branch-line"></div>
+          <div class="card card-dwight" data-tip="clawd-dwight · Intel, weather, news briefs">
+            <div class="status-dot"></div>
+            <div class="avatar avatar-dwight">🔭</div>
+            <div class="card-name">Dwight</div>
+            <div class="card-title">Intel & Weather</div>
+            <div class="tags">
+              <span class="tag">News</span>
+              <span class="tag">Briefs</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="branch-col">
+          <div class="branch-line"></div>
+          <div class="card card-remy" data-tip="clawd-remy · Restaurant ops + marketing">
+            <div class="status-dot"></div>
+            <div class="avatar avatar-remy">🍽️</div>
+            <div class="card-name">Remy</div>
+            <div class="card-title">Restaurant Ops</div>
+            <div class="tags">
+              <span class="tag">Ops</span>
+              <span class="tag">Marketing</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    7 Layer Labs · AI Agent Command Structure · Generated by Milo · Feb 2026
+  </div>
+
+</div>
+</body>
+</html>

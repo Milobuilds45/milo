@@ -1,0 +1,51 @@
+[
+  {"type":"cameraUpdate","width":800,"height":600,"x":50,"y":-30},
+  {"type":"text","id":"title","x":290,"y":10,"text":"MILO Org Structure","fontSize":28,"strokeColor":"#1e1e1e"},
+  {"type":"text","id":"sub","x":310,"y":45,"text":"7 Layer Labs - AI C-Suite","fontSize":16,"strokeColor":"#757575"},
+
+  {"type":"rectangle","id":"derek","x":290,"y":80,"width":200,"height":60,"backgroundColor":"#1e1e1e","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#1e1e1e","label":{"text":"Derek","fontSize":20,"strokeColor":"#ffffff"}},
+
+  {"type":"rectangle","id":"milo","x":270,"y":210,"width":240,"height":60,"backgroundColor":"#a5d8ff","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#4a9eed","label":{"text":"Milo  Chief of Staff","fontSize":16}},
+  {"type":"arrow","id":"a_derek_milo","x":390,"y":140,"width":0,"height":70,"points":[[0,0],[0,70]],"endArrowhead":"arrow","strokeColor":"#4a9eed","strokeWidth":2},
+
+  {"type":"cameraUpdate","width":1600,"height":1200,"x":-60,"y":-30},
+
+  {"type":"rectangle","id":"zone_trading","x":20,"y":360,"width":210,"height":260,"backgroundColor":"#dbe4ff","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#4a9eed","strokeWidth":1,"opacity":40},
+  {"type":"text","id":"zt_label","x":75,"y":368,"text":"Trading","fontSize":16,"strokeColor":"#2563eb"},
+
+  {"type":"rectangle","id":"zone_it","x":250,"y":360,"width":210,"height":260,"backgroundColor":"#e5dbff","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#8b5cf6","strokeWidth":1,"opacity":40},
+  {"type":"text","id":"zit_label","x":302,"y":368,"text":"IT","fontSize":16,"strokeColor":"#6d28d9"},
+
+  {"type":"rectangle","id":"zone_creative","x":480,"y":360,"width":210,"height":260,"backgroundColor":"#d3f9d8","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#22c55e","strokeWidth":1,"opacity":40},
+  {"type":"text","id":"zc_label","x":528,"y":368,"text":"Creative","fontSize":16,"strokeColor":"#15803d"},
+
+  {"type":"rectangle","id":"zone_intel","x":710,"y":360,"width":210,"height":260,"backgroundColor":"#fff3bf","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#f59e0b","strokeWidth":1,"opacity":40},
+  {"type":"text","id":"zi_label","x":756,"y":368,"text":"Intel & Ops","fontSize":16,"strokeColor":"#b45309"},
+
+  {"type":"rectangle","id":"zone_personal","x":940,"y":360,"width":210,"height":260,"backgroundColor":"#ffc9c9","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#ef4444","strokeWidth":1,"opacity":40},
+  {"type":"text","id":"zp_label","x":975,"y":368,"text":"Personal","fontSize":16,"strokeColor":"#b91c1c"},
+
+  {"type":"rectangle","id":"zone_social","x":1170,"y":360,"width":210,"height":260,"backgroundColor":"#eebefa","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#ec4899","strokeWidth":1,"opacity":40},
+  {"type":"text","id":"zs_label","x":1205,"y":368,"text":"Social","fontSize":16,"strokeColor":"#a21caf"},
+
+  {"type":"rectangle","id":"bobby","x":30,"y":410,"width":190,"height":65,"backgroundColor":"#dbe4ff","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#4a9eed","label":{"text":"Bobby\nTrading Advisor","fontSize":15}},
+  {"type":"arrow","id":"a_milo_bobby","x":330,"y":270,"width":-205,"height":140,"points":[[0,0],[-205,140]],"endArrowhead":"arrow","strokeColor":"#4a9eed","strokeWidth":2},
+
+  {"type":"rectangle","id":"anders","x":260,"y":410,"width":190,"height":65,"backgroundColor":"#e5dbff","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#8b5cf6","label":{"text":"Anders\nIT Director","fontSize":15}},
+  {"type":"arrow","id":"a_milo_anders","x":360,"y":270,"width":25,"height":140,"points":[[0,0],[25,140]],"endArrowhead":"arrow","strokeColor":"#8b5cf6","strokeWidth":2},
+
+  {"type":"rectangle","id":"paula","x":490,"y":410,"width":190,"height":65,"backgroundColor":"#d3f9d8","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#22c55e","label":{"text":"Paula\nCreative + Dev","fontSize":15}},
+  {"type":"arrow","id":"a_milo_paula","x":390,"y":270,"width":195,"height":140,"points":[[0,0],[195,140]],"endArrowhead":"arrow","strokeColor":"#22c55e","strokeWidth":2},
+
+  {"type":"rectangle","id":"dwight","x":720,"y":395,"width":190,"height":60,"backgroundColor":"#fff3bf","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#f59e0b","label":{"text":"Dwight\nIntel & Weather","fontSize":15}},
+  {"type":"rectangle","id":"remy","x":720,"y":475,"width":190,"height":60,"backgroundColor":"#ffd8a8","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#f59e0b","label":{"text":"Remy\nRestaurant Ops","fontSize":15}},
+  {"type":"arrow","id":"a_milo_dwight","x":420,"y":270,"width":405,"height":125,"points":[[0,0],[405,125]],"endArrowhead":"arrow","strokeColor":"#f59e0b","strokeWidth":2},
+
+  {"type":"rectangle","id":"wendy","x":950,"y":410,"width":190,"height":65,"backgroundColor":"#ffc9c9","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#ef4444","label":{"text":"Wendy\nPersonal Asst","fontSize":15}},
+  {"type":"arrow","id":"a_milo_wendy","x":450,"y":270,"width":625,"height":140,"points":[[0,0],[625,140]],"endArrowhead":"arrow","strokeColor":"#ef4444","strokeWidth":2},
+
+  {"type":"rectangle","id":"jim","x":1180,"y":410,"width":190,"height":65,"backgroundColor":"#eebefa","fillStyle":"solid","roundness":{"type":3},"strokeColor":"#ec4899","label":{"text":"Jim\nSocial Media","fontSize":15}},
+  {"type":"arrow","id":"a_milo_jim","x":470,"y":270,"width":845,"height":140,"points":[[0,0],[845,140]],"endArrowhead":"arrow","strokeColor":"#ec4899","strokeWidth":2},
+
+  {"type":"cameraUpdate","width":1600,"height":1200,"x":-60,"y":-30}
+]

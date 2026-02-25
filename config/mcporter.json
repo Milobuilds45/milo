@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "excalidraw": {
+      "baseUrl": "https://mcp.excalidraw.com/mcp"
+    }
+  },
+  "imports": []
+}

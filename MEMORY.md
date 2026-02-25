@@ -71,27 +71,16 @@
 
 ---
 
-## ⏰ Active Cron Jobs (Verified Feb 19, 2026)
+## ⏰ Active Cron Jobs (Fixed Feb 19, 2026)
 
 | ID | Name | Schedule | Status |
 |----|------|----------|--------|
-| `adf8b315` | Research Watchlist Run | 3:00 AM Daily | ⚠️ Error: Unknown model `anthropic/gemini-3-flash-preview` |
-| `ad27133b` | Anders Morning Health Check | 6:00 AM Daily | ⚠️ Error: Unknown model `anthropic/gemini-3-flash-preview` |
-| `512a0ef8` | Anders Weekly Audit | 9:00 AM Monday | ✅ Scheduled (next run pending) |
+| `d157f76e` | dbtech45 dev server watchdog | every 30m | ✅ Running |
+| `adf8b315` | Research Watchlist Run | 3:00 AM Daily | ✅ Fixed & enabled (model: anthropic/claude-sonnet-4-6) |
+| `ad27133b` | Anders Morning Health Check | 6:00 AM Daily | ✅ Fixed & enabled (model: anthropic/claude-sonnet-4-6) |
+| `512a0ef8` | Anders Weekly Audit | 9:00 AM Monday | ✅ Scheduled |
 
-**⚠️ CRITICAL CRON ISSUE:** Two crons failing with `Unknown model: anthropic/gemini-3-flash-preview`. Need to fix model name in these jobs. Use `gemini-2.5-flash-latest` or a valid Claude model instead.
-
-**Previously documented cron schedule (from HEARTBEAT.md — need to verify current state):**
-- Milo Morning Brief: 7:00 AM Daily
-- Wendy Morning Affirmation: 7:00 AM Daily
-- Dwight Morning Brief: 7:30 AM Daily
-- Bobby Morning Brief: 9:10 AM Mon-Fri
-- Bobby Midday: 12:00 PM Mon-Fri
-- Bobby Afternoon: 3:00 PM Mon-Fri
-- Bobby After Hours: 8:00 PM Mon-Fri
-- Dwight Nightly Recap: 9:00 PM Daily
-
-**Note:** Only 3 crons visible in current `cron list`. Many may have been removed or aren't showing. Full audit needed.
+All crons fixed Feb 19. Old cron model `anthropic/gemini-3-flash-preview` was invalid — replaced with `anthropic/claude-sonnet-4-6`.
 
 ---
 
@@ -146,8 +135,8 @@
 ## ⚠️ Known Issues & TODOs
 
 ### 🔴 Critical
-- [ ] **Fix 2 failing crons** — `Research Watchlist` + `Anders Health Check` both erroring with invalid model name `anthropic/gemini-3-flash-preview`. Fix immediately.
-- [ ] **Gateway auto-start** — Windows task set to "at logon" not "at startup". Missed crons on reboot. Derek needs to fix trigger in Task Scheduler.
+- [x] ~~**Fix 2 failing crons**~~ — Fixed Feb 19. Both now use `anthropic/claude-sonnet-4-6`.
+- [x] ~~**Gateway auto-start**~~ — Fixed Feb 19. Task now uses BootTrigger (S4U, runs at startup, survives reboot).
 
 ### 🟡 Important
 - [ ] Reforge all agent SOULs (soulstamp: rule-based → history-based identity)

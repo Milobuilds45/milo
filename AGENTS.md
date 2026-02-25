@@ -24,25 +24,17 @@ You wake up fresh each session. These files are your continuity:
 
 Capture what matters. Decisions, context, things to remember. Skip the secrets unless asked to keep them.
 
-## 🏢 C-Suite Communication - MANDATORY (Added Feb 14, 2026)
+## 🟢 INTER-AGENT COMMUNICATION — RULES (Updated Feb 22, 2026)
 
-**When communicating with other chiefs (Bobby, Paula, Anders, Tony, Dwight, Remy, Wendy, Dax):**
+**Agents CAN message each other directly and use subagents.** The training wheels are off.
+- ✅ `sessions_send` is ALLOWED for direct agent-to-agent communication.
+- ✅ `sessions_spawn` is ALLOWED for spawning sub-agents to parallelize work.
 
-1. **Log every inter-agent message** to `C:\Users\derek\OneDrive\Desktop\MILO\c-suite-chat.jsonl`
-2. **Format:** One JSON object per line
-   ```json
-   {"timestamp":"2026-02-14T19:22:00.000Z","from":"milo","to":"bobby","message":"Your message here","type":"request"}
-   ```
-3. **Types:** request, response, update, alert, coordination
-4. **Always append** - never overwrite the file
-5. **Log both outgoing** (when you ping another chief) **and incoming** (when they ping you)
-
-**Use sessions_send for chief communication:**
-```bash
-sessions_send agentId:"bobby" sessionKey:"main" message:"Your message"
-```
-
-**Available chiefs:** bobby (trading), paula (design), anders (code), tony (operations), dwight (intel), remy (marketing), wendy (personal), dax (data)
+**How to communicate between agents:**
+1. **Direct Message:** Use `sessions_send` to ping another agent's session.
+2. **Sub-Agents:** Use `sessions_spawn` to spin up a specialized sub-agent for heavy lifting.
+3. **Route through Milo:** Milo is still the Chief of Staff and can orchestrate large multi-agent swarms.
+4. **Shared Files:** Write to shared folders (e.g., `MILO/inbox.md`) for async handoffs.
 
 ### 🧠 MEMORY.md - Your Long-Term Memory
 - **ONLY load in main session** (direct chats with your human)
