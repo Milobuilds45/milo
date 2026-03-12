@@ -1,62 +1,50 @@
-# Project Status
+# Projects & Status
 
-*Last updated: 2026-02-03 10:00 PM EST*
+*Last updated: 2026-03-07*
 
-## Active Projects
+## ✅ COMPLETED RECENTLY
 
-### Soul Solace V2
-- **Status:** In Development
-- **Owner:** Anders
-- **Priority:** High
-- **Repo:** https://github.com/7LayerLabs/soulsolace-v2
-- **Location:** `C:\Users\derek\OneDrive\Desktop\MILO\projects\soulsolace-v2`
-- **Current:** Anders building Remotion video generation
-- **Next:** Stripe integration, premium tiers
-- **Blockers:** None
+**DBTech45 Draw (Feb 15, 2026)**
+- Excalidraw clone built and deployed in 67 minutes
+- Live: https://dbtech45-draw.vercel.app
+- Repo: https://github.com/7LayerLabs/dbtech45-draw
+- ⚠️ Still needs routing to dbtech45.com/draw
 
-### Sunday Squares
-- **Status:** Live (GO/NO-GO pending)
-- **Owner:** Derek decision
-- **Priority:** High (Super Bowl Feb 8)
-- **URLs:** 
-  - Landing: https://sunday-squares-landing.vercel.app
-  - App: https://sunday-squares.vercel.app
-- **Blockers:** Need Derek's GO/NO-GO
+**Business DNA Scanner (Feb ~14, 2026)**
+- Live: https://business-dna-scanner.vercel.app
+- Interactive 7 Layer Framework business analysis + email capture
 
-### DBTech45 Rebuild
-- **Status:** Waiting on Derek
-- **Owner:** Anders (pending)
-- **Priority:** Medium
-- **Location:** `C:\Users\derek\OneDrive\Desktop\MILO\projects\dbtech45-rebuild`
-- **Blockers:** Need V2 answers from Derek
+**Sunday Squares (Feb 8, 2026 — Super Bowl LX)**
+- App went live for Super Bowl
 
-### Boundless
-- **Status:** In Development
-- **Owner:** Anders
-- **Priority:** High
-- **Location:** `C:\Users\derek\OneDrive\Desktop\MILO\projects\boundless-rebuild`
+**OS Dashboard Calendar (Mar 7, 2026)**
+- Personal planner at /os/calendar — Supabase-backed
+- Weekly/monthly views, drag-drop, color-coded events
 
----
+## 🔥 TOP PRIORITY (Derek's stated order)
+1. **Boundless** — journaling app
+2. **Soul Solace** — prayer app (90% frontend done; backend scaffolding only)
+3. **tickR** — teaching kids investing
 
-## Queued Projects
+## 📋 Other Projects in Queue
+- Spend Signal (spendsignal2.0)
+- Inventory Buddy
+- picforge
+- menusparks
+- LEDGR
+- 27 total GitHub repos (7LayerLabs)
 
-### TickR
-- **Status:** Not started
-- **Priority:** Queued after Boundless
+## 🌐 Infrastructure (Hetzner/Coolify — Feb 18, 2026)
+**NO MORE VERCEL** — moved to Hetzner ($17.99/mo vs Vercel's $350/mo)
+- Server: 178.156.253.81 (Ashburn, VA) — CPX31
+- Dashboard: http://178.156.253.81:8000
+- Credentials: CREDENTIALS.md under "Hetzner VPS"
 
-### Spend Signal
-- **Status:** Spec phase
-- **Priority:** Low
+| App | UUID | Status |
+|-----|------|--------|
+| dbtech45 (main) | fwcc8cg8cww8kk8o8cws8gso | ✅ Running |
+| dbtech-os | qs0cowgkgs0w48oc88kswooc | ✅ Running |
+| soulsolace | nc80sw0okkg08s4kwg4080wk | ✅ Running |
+| soul-solace-app | ngsw08k8sg0owcc8w4o8ssk0 | ✅ Running |
 
-### MenuSparks
-- **Status:** Design ready
-- **Owner:** Paula (design) -> Anders (build)
-
-### Pour Plan
-- **Status:** Live, maintenance mode
-
----
-
-## Completed Projects
-
-(Move projects here when shipped)
+**Deploy all new projects to Hetzner/Coolify via Milobuilds45 GitHub account.**
