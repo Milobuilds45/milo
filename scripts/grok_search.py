@@ -12,7 +12,7 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='repla
 sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8', errors='replace')
 
 if not os.environ.get("XAI_API_KEY"):
-    raise RuntimeError("XAI_API_KEY not set")
+    raise RuntimeError("XAI_API_KEY not set — add it to environment variables")
 
 from xai_sdk import Client
 from xai_sdk.chat import user

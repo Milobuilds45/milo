@@ -1,6 +1,6 @@
 # MEMORY.md — Milo's Long-Term Memory
 
-*Last updated: 2026-03-07*
+*Last updated: 2026-03-18*
 
 > **This file = decisions, lessons, and core context only.**
 > Reference data lives in `memory/` files — search there for details.
@@ -56,15 +56,28 @@
 - Memory flush enabled with 40K token reserve floor + hybrid search (Mar 7, 2026)
 - Compact proactively before task switches
 - Daily logs → MEMORY.md promotion during heartbeats
+- ⚠️ OpenAI embeddings quota exhausted (Mar 18) — memory_search broken team-wide until billing topped up
+
+### Org Changes (Mar 13-14, 2026)
+- Ted added as President & COO / Head Coach — owns day-to-day ops
+- Milo transitioned to Senior Advisor, Systems & Institutional Memory
+- Ted routing fixed Mar 14 (missing binding in openclaw.json)
+- Jim bot token dead — currently offline
+- Agent count: 9 (Derek, Ted, Milo, Bobby, Wendy, Anders, Paula, Jim, Remy, Dwight) — Jim offline
 
 ---
 
 ## ⚠️ Active TODOs
 
+### 🔴 Urgent
+- [ ] **OpenAI billing top-up** — embeddings 429'ing, memory_search broken team-wide
+- [ ] Clawd repo needs commit+push — 5 days of uncommitted memory files
+
 ### 🟡 Important
 - [ ] Reforge all agent SOULs (soulstamp: history-based identity)
 - [ ] Fix dbtech45.com/draw routing
 - [ ] Bobby cron messages too long — hitting Telegram limits
+- [ ] Jim bot token needs replacement (401 errors)
 
 ### 🟢 Pending Derek Input
 - [ ] Stripe API keys for Anders
@@ -88,6 +101,8 @@
 | Derek's full profile | `memory/DEREK-PROFILE.md` |
 | Wendy sessions | `memory/WENDY-SESSIONS-JAN-FEB-2026.md` |
 | Cron patterns guide | `memory/CRON-PATTERNS.md` |
+| Team directory | `memory/team-directory.md` |
+| Ted onboarding | `memory/2026-03-13-TED-ONBOARDING-COMPLETE.md` |
 | Tools & capabilities | `TOOLS.md` |
 | Credentials | `CREDENTIALS.md` |
 

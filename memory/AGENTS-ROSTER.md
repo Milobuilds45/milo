@@ -1,8 +1,17 @@
-# Agent Roster (8 Active — as of Feb 18, 2026)
+# Agent Roster (9 Active — as of Mar 13, 2026)
+
+## Leadership Tier
 
 | Agent | Role | Workspace | Notes |
 |-------|------|-----------|-------|
-| **Milo** | Chief of Staff | clawd | Orchestrator, memory guardian |
+| **Derek** | Founder / CEO | N/A | Final decisions, vision, strategy, direction |
+| **Ted** | President & COO / Head Coach | clawd-ted | **ADDED Mar 13** — Day-to-day operating leader, team coordination, execution rhythm |
+| **Milo** | Senior Advisor, Systems & Institutional Memory | clawd | **ROLE CHANGE Mar 13** — Institutional memory, system continuity, onboarding, advisory support |
+
+## Specialist Tier
+
+| Agent | Role | Workspace | Notes |
+|-------|------|-----------|-------|
 | **Bobby** | Trading Advisor | clawd-bobby | Markets, options, futures |
 | **Wendy** | Personal Assistant/Therapist | clawd-wendy | Personal matters, family context |
 | **Anders** | IT Director & Security | clawd-anders | **REBORN Feb 18** — Credentials, DevOps, security |
@@ -11,9 +20,10 @@
 | **Dwight** | Intel & Weather | clawd-dwight | News, weather, briefs |
 | **Remy** | Restaurant Ops+Marketing | clawd-remy | Unified Feb 17 (absorbed Tony) |
 
-**Routing rule:** Milo ROUTES, doesn't RELAY. Each bot speaks in their own lane.
+**Routing rule:** Ted owns operating coordination. Specialists speak in their own lanes. Milo provides memory, systems knowledge, and advisory support.
 
 ## Recent Agent Changes
+- **Mar 13, 2026:** **TED ADDED** as President & COO / Head Coach. Milo transitions from Chief of Staff to Senior Advisor, Systems & Institutional Memory. Ted owns day-to-day operations. Agent count 8 → 9.
 - **Feb 18:** Anders reborn as IT Director/Security Gatekeeper (credentials vault, DevOps, error recovery, audits). Paula inherited all coding.
 - **Feb 17:** Tony merged into Remy (token efficiency, operational clarity). Agent count 10 → 8.
 - **Feb (earlier):** Dax replaced by Jim (Social Media, Office vibes).

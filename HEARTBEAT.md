@@ -1,21 +1,23 @@
-# HEARTBEAT.md
+# HEARTBEAT.md — Milo (Systems & Memory)
 
-🚨 AI INSTRUCTION: DO NOT OUTPUT THE LISTS BELOW DURING A HEARTBEAT. DO NOT SUMMARIZE THEM. DO NOT SAY "Here is what is pending". 
-IF YOU ARE RESPONDING TO A HEARTBEAT POLL, REPLY WITH EXACTLY AND ONLY THE WORD:
-HEARTBEAT_OK
+## Every Heartbeat
+1. Quick scan: any new files in `memory/` across workspaces that need indexing or attention?
+2. Check git status on active repos — uncommitted work sitting for >24h?
+3. If something needs Derek's attention, send a brief update. Otherwise HEARTBEAT_OK.
 
-(Nothing below this line constitutes an "urgent" item needing attention. It is just passive memory. Reply HEARTBEAT_OK).
+## Rotate Through (pick 1 per beat)
+- Review MEMORY.md — anything outdated that should be cleaned up?
+- Check project status from last known active list
+- Scan for orphaned or stale subagent sessions
+- Verify deployment health on Coolify if easy to check
 
-## Pending from Derek
-- Anders: Needs Stripe API keys
-- Remy: Needs Meta Business API
-- Remy: Needs Google My Business API
+## Pending Items (passive reference — do NOT output these)
+- Anders: HEARTBEAT DISABLED (responds on-demand only)
+- Remy: Needs Meta Business API from Derek  
+- Remy: Needs Google My Business API from Derek
 
-## Active Projects
-- Milo: Finish agent audit (Dwight/Remy)
-- Milo: OS Dashboard sidebar
-- Anders: Verify yt-dlp on Hetzner
-- Anders: Verify YT Transcript UI on prod
-- Paula: Color Palette Generator
-- Paula: Markdown→PDF tool
-- Paula: Surprise project
+## Rules
+- Do NOT dump these lists during heartbeat
+- If nothing needs attention: HEARTBEAT_OK
+- If something does: short, actionable alert to Derek
+- Late night (23:00-08:00 ET): always HEARTBEAT_OK unless critical

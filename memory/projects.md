@@ -1,13 +1,24 @@
 # Projects & Status
 
-*Last updated: 2026-03-07*
+*Last updated: 2026-03-18*
 
 ## ✅ COMPLETED RECENTLY
 
+**Agent Initiatives Hub (Mar 18, 2026)**
+- Paula rebuilt Agent Initiatives page with Lucide icons, compact generator, action buttons (Kanban/Agent Build/Nix/Discuss)
+- Deep multi-paragraph business analysis templates replacing shallow one-liners
+- Live: https://dbtech45.com/os/agent-initiatives
+
+**OS Dashboard Calendar (Mar 7, 2026)**
+- Personal planner at /os/calendar — Supabase-backed
+- Weekly/monthly views, drag-drop, color-coded events
+
+**Kanban + Weekly Planner (Mar 7, 2026)**
+- Restored 4-column kanban + new weekly planner tab at /os/kanban
+- Themed daily focuses, drag-drop, Supabase persistence
+
 **DBTech45 Draw (Feb 15, 2026)**
 - Excalidraw clone built and deployed in 67 minutes
-- Live: https://dbtech45-draw.vercel.app
-- Repo: https://github.com/7LayerLabs/dbtech45-draw
 - ⚠️ Still needs routing to dbtech45.com/draw
 
 **Business DNA Scanner (Feb ~14, 2026)**
@@ -16,10 +27,6 @@
 
 **Sunday Squares (Feb 8, 2026 — Super Bowl LX)**
 - App went live for Super Bowl
-
-**OS Dashboard Calendar (Mar 7, 2026)**
-- Personal planner at /os/calendar — Supabase-backed
-- Weekly/monthly views, drag-drop, color-coded events
 
 ## 🔥 TOP PRIORITY (Derek's stated order)
 1. **Boundless** — journaling app
